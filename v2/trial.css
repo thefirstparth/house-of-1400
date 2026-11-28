@@ -39,11 +39,7 @@ html.look-trial .tsrcline .tdate::before{content:"";display:inline-block;width:3
   html.look-trial .p1 a:hover,html.look-trial .p1 button[data-head]:hover{text-decoration-color:var(--acc,var(--d))}
 }
 
-/* ---------- (11) the masthead: the dotted 1400 stays; "The House of" in the grotesque, no blackletter ---------- */
-html.look-trial #bigplate .the{font:800 calc(var(--np) * .44)/1 var(--sans);letter-spacing:-.035em}
-html.look-trial #bigplate .hof{font:700 calc(var(--np) * .135)/1 var(--sans);letter-spacing:.3em;margin-right:-.3em}
-html.look-trial .np .the{font:800 21px/1 var(--sans);letter-spacing:-.03em}
-html.look-trial .np .hof{font:700 9px var(--sans);letter-spacing:.3em}
+/* ---------- (11) the masthead: unchanged, the blackletter "The" stays (Parth, 29 Nov 2026: "keep the old one") ---------- */
 
 /* ---------- (12) desk names big, in the desk's colour over a thick rule; section names in the grotesque; the lead
    larger with a drop cap ---------- */
