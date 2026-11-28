@@ -8,7 +8,7 @@ Live on the real site since 1 Oct 2026; **the default for everyone since 4 Oct 2
 - **Same paper, same data:** every section is drawn by the paper's own renderer from the same edition and the same live functions, with the same fallbacks and "as of" lines. Nothing the daily run writes changes.
 
 ## The new look on trial (/?trial, 27 Nov 2026)
-Behind /?trial only, on the Glass look, light only (DECISIONS.md, 27 Nov). v2/trial.js is a small registry: a module sets TRIAL_BLOCKS[key] to redraw a live block, pushes [key, query] to TRIAL_KEYS for its own feed, and pushes a function to TRIAL_PAINT to decorate after each paint; assemble.mjs adds the modules after the layer, their stylesheets after glass.css, and the switch after Glass's. Without the class look-trial nothing changes (tests/trial.test.mjs).
+Behind /?trial only, on the Glass look, light only (DECISIONS.md, 27 Nov). v2/trial.js is a small registry: a module sets TRIAL_BLOCKS[key] to redraw a live block, pushes [key, query] to TRIAL_KEYS for its own feed, and pushes a function to TRIAL_PAINT to decorate after each paint; assemble.mjs adds the modules after the layer, their stylesheets after glass.css, and the switch after Glass's. Without the class look-trial nothing changes (tests/trial.test.mjs). Round two (28 Nov) rebuilt the modules from the Daily Index's own repo (DECISIONS.md); new feeds stay in lib/look-*.js and are picked up through LOOK_*/LOOK_*_CACHE in api/live/[key].js.
 
 ## Files
 - `layer.js` also draws the Fixture List (`fixturesV2`, from 10 Oct: design/fixtures-v3, 3b).

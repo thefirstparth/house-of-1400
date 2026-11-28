@@ -245,3 +245,10 @@ test("match: the old fixture (no rosters) has no line-ups and still parses", () 
   assert.equal(m.lineups, null);
   assert.equal(m.form, null);
 });
+
+test("weekend: OpenF1's real answer for Qatar (28 Nov, after qualifying): the pole lap from Q3", () => {
+  const o = J("openf1-qatar-real.json"), of1 = openf1Sessions(o.sessions, o.results, o.drivers);
+  assert.deepEqual(of1.Qualifying.rows[0], { sur: "Russell", code: "RUS", colour: "#00D7B6", time: "1:21.695" });
+  assert.equal(of1["Practice 3"].rows[0].time, "1:22.400");
+  assert.equal(of1["Practice 1"].rows[0].code, "ANT");
+});

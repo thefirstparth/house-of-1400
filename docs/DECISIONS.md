@@ -1397,3 +1397,29 @@ missing. Both checked against the editions' snapshots of 3-9 Nov.
   the live feed now carries `settled: {winner, at}` (lib/live.js settlement: every runner closed and resolved, exactly
   one paid), and the page prints "Won" with the winner and the settle date; Since we printed lists it as a result. A
   market the feed answered without a price says "price at press time".
+
+## The trial, round two: rebuilt from the Daily Index's own repo (28 Nov 2026)
+- Parth's friend shared the Daily Index's source (github.com/RishabhRaj7/the-daily-index, read only from here). Parth: "make
+  the trial better by using the actual repo". Approaches, sources and design ideas were taken; code was rewritten in the
+  paper's own vanilla JS. Still behind /?trial only.
+- Paper-wide: the Daily Index's hand-picked 96 px outlet logos for 72 outlets (scripts/logos.mjs --curated, run after
+  every favicon pass), initials on a colour from the outlet's name otherwise; desk names in Big Shoulders 800 (OFL,
+  v2/fonts), rising word by word with the rule drawing across (none with reduced motion).
+- Market Pulse: RBI repo rate read live from the RBI home page and the Fed funds rate from the Fed's own statement (New
+  York Fed record, then the checked table, as backups), Polymarket odds on each next decision, FII/DII split bars with a
+  "who bought" sheet, India and US tabs with the publisher's mood gauge, the day's moves and breadth, index and commodity
+  cards with the day's line against the previous close, a "x a usual day" badge, a closing headline on a 1% move (only
+  when it goes the same way, never given as the cause), and a chart sheet (1D to 5Y). Not taken: AI "why" lines,
+  commodities converted to rupees with a guessed duty.
+- Betting: a lead card for the week's story (a settled market or the biggest move, with "Why it moved"), settled markets
+  as results, 1D/1W/1M/All ranges, the day-ago mark, settle date and rules. Kalshi stays retired (25 Sep).
+- Search Bar: Google's full trending list from its trending page (about 350 searches, with volume, related searches and
+  whether a search is still climbing), each row with a headline that names it or its related searches; X trends from
+  trends24 (getdaytrends backup); "In today's paper" tag. English and Hindi for India, World from US, UK and Spain, as
+  before. Sky Report: warnings first, the moon's phase on the night arc, fewer meters, quieter dry days.
+- Sport: Paddock Notes back through Arctic Shift (a free Reddit archive; Reddit's own JSON and RSS as backups); each
+  finished F1 session's quickest driver and Max's place, printed only when two of ESPN, OpenF1 and Jolpica agree; F1's
+  own track image when OpenF1 locks during a session; the match centre with Match, Stats (shot map), Line-ups (pitch)
+  and Commentary tabs, last-five form before kick-off.
+- Still open for Parth: the F1 countdown in seconds (against the 2 Oct minutes rule); the Search Bar's languages;
+  Ranchi/Prayagraj appearing twice in Sky & Streets; three settled markets in the window on a results day.
