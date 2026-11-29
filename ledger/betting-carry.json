@@ -1,64 +1,64 @@
 {
-  "date": "2026-11-28",
-  "from": "2026-11-27",
+  "date": "2026-11-29",
+  "from": "2026-11-28",
   "carry": [
     {
       "id": "pm:next-french-presidential-election",
       "title": "Next French Presidential Election",
       "since": "2026-10-09",
-      "reason": "#2 by 24h volume"
-    },
-    {
-      "id": "pm:next-prime-minister-of-spain-20260625005215443",
-      "title": "Next Prime Minister of Spain?",
-      "since": "2026-11-26",
-      "reason": "#3 by 24h volume"
+      "reason": "#1 by 24h volume"
     },
     {
       "id": "pm:uefa-champions-league-2027-champion-20260701202025549",
       "title": "UEFA Champions League: 2027 Champion",
       "since": "2026-09-25",
-      "reason": "#4 by 24h volume"
+      "reason": "#5 by 24h volume"
     },
     {
       "id": "pm:b200-average-rental-price-in-december-2026",
       "title": "B200 average rental price in December 2026?",
       "since": "2026-11-24",
-      "reason": "#5 by 24h volume"
-    },
-    {
-      "id": "pm:spain-general-election-winner",
-      "title": "Spain General Election Winner",
-      "since": "2026-11-27",
-      "reason": "#10 by 24h volume"
+      "reason": "#6 by 24h volume"
     },
     {
       "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
       "title": "Israel x Iran ceasefire continues through...?",
       "since": "2026-11-12",
-      "reason": "#11 by 24h volume"
+      "reason": "#9 by 24h volume"
+    },
+    {
+      "id": "pm:epl-mac-lee-2026-12-02",
+      "title": "Manchester City FC vs. Leeds United FC",
+      "since": "2026-11-28",
+      "reason": "next in line; #11 by 24h volume"
+    },
+    {
+      "id": "pm:jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "title": "Jensen Huang out as NVIDIA CEO again by...?",
+      "since": "2026-11-28",
+      "reason": "#14 by 24h volume"
     }
   ],
   "dropped": [
+    {
+      "id": "pm:next-prime-minister-of-spain-20260625005215443",
+      "title": "Next Prime Minister of Spain?",
+      "why": "ended or decided, no next market in the same line"
+    },
+    {
+      "id": "pm:spain-general-election-winner",
+      "title": "Spain General Election Winner",
+      "why": "ended or decided, no next market in the same line"
+    },
     {
       "id": "pm:taipei-mayor-election-winner-20260813125857100",
       "title": "Taipei Mayor Election Winner",
       "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406",
-      "title": "Next leader out of power before 2027?",
-      "why": "carry cap of 6"
-    },
-    {
-      "id": "pm:epl-hul-not-2026-12-02",
-      "title": "Hull City AFC vs. Nottingham Forest FC",
-      "why": "carry cap of 6"
-    },
-    {
-      "id": "pm:what-technical-failure-caused-the-faas-nationwide-ground-stop",
-      "title": "What technical failure caused the FAA's nationwide ground stop?",
-      "why": "carry cap of 6"
+      "id": "pm:taoyuan-mayor-election-winner-20260813125857300",
+      "title": "Taoyuan Mayor Election Winner",
+      "why": "ended or decided, no next market in the same line"
     }
   ]
 }
