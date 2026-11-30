@@ -1,36 +1,30 @@
 {
-  "date": "2026-11-29",
-  "from": "2026-11-28",
+  "date": "2026-11-30",
+  "from": "2026-11-29",
   "carry": [
     {
       "id": "pm:next-french-presidential-election",
       "title": "Next French Presidential Election",
       "since": "2026-10-09",
-      "reason": "#1 by 24h volume"
+      "reason": "#2 by 24h volume"
     },
     {
       "id": "pm:uefa-champions-league-2027-champion-20260701202025549",
       "title": "UEFA Champions League: 2027 Champion",
       "since": "2026-09-25",
-      "reason": "#5 by 24h volume"
+      "reason": "#3 by 24h volume"
     },
     {
-      "id": "pm:b200-average-rental-price-in-december-2026",
-      "title": "B200 average rental price in December 2026?",
+      "id": "pm:b200-average-rental-price-in-january-2027",
+      "title": "B200 average rental price in January 2027?",
       "since": "2026-11-24",
-      "reason": "#6 by 24h volume"
+      "reason": "next in line; #4 by 24h volume"
     },
     {
       "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
       "title": "Israel x Iran ceasefire continues through...?",
       "since": "2026-11-12",
-      "reason": "#9 by 24h volume"
-    },
-    {
-      "id": "pm:epl-mac-lee-2026-12-02",
-      "title": "Manchester City FC vs. Leeds United FC",
-      "since": "2026-11-28",
-      "reason": "next in line; #11 by 24h volume"
+      "reason": "#8 by 24h volume"
     },
     {
       "id": "pm:jensen-huang-out-as-nvidia-ceo-again-byptptpt",
@@ -40,6 +34,11 @@
     }
   ],
   "dropped": [
+    {
+      "id": "pm:epl-mac-lee-2026-12-02",
+      "title": "Manchester City FC vs. Leeds United FC",
+      "why": "cooled: outside the ranking by volume, moved 1.0 pts"
+    },
     {
       "id": "pm:next-prime-minister-of-spain-20260625005215443",
       "title": "Next Prime Minister of Spain?",
@@ -51,13 +50,13 @@
       "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:taipei-mayor-election-winner-20260813125857100",
-      "title": "Taipei Mayor Election Winner",
+      "id": "pm:2026-taiwanese-local-elections-party-winner",
+      "title": "2026 Taiwanese Local Elections: Party Winner",
       "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:taoyuan-mayor-election-winner-20260813125857300",
-      "title": "Taoyuan Mayor Election Winner",
+      "id": "pm:enl-ht-yeo-2026-11-28",
+      "title": "Harrogate Town AFC vs. Yeovil Town FC",
       "why": "ended or decided, no next market in the same line"
     }
   ]
