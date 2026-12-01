@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T08:46:49.812Z",
-  "last_edition": "2026-11-30",
+  "last_updated": "2026-12-01T08:46:29.095Z",
+  "last_edition": "2026-12-01",
   "threads": [
     {
       "thread_id": "tata-sons-listing-2026",
@@ -258,7 +258,7 @@
     },
     {
       "thread_id": "arsenal-2026",
-      "title": "Timber rescues a 2-2 draw for Arsenal against Manchester City, who twice led and felt robbed of a late penalty",
+      "title": "Manchester City are unhappy that referees' body PGMOL has not apologised for decisions in the 2-2 draw at Arsenal",
       "entities": [],
       "facts": {
         "score": "Arsenal 2-2 Manchester City",
@@ -272,17 +272,18 @@
         "last league win at Anfield": "2012",
         "goal": "Havertz, 16th minute",
         "shots": "30, four on target",
-        "gap": "six points"
+        "gap": "six points",
+        "grievance": "no apology from PGMOL"
       },
       "first_printed": "2026-10-14",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
         "down": 0
       },
-      "section": "pitch"
+      "section": "sidelines"
     },
     {
       "thread_id": "liverpool-2026",
@@ -433,44 +434,20 @@
       "section": "ai"
     },
     {
-      "thread_id": "ballon-dor-2026",
-      "title": "Mbappé lost the Ballon d'Or to Kane by just 28 points, the full voting shows, with Bellingham 11th",
-      "entities": [],
-      "facts": {
-        "when": "Mon 26 Oct, London",
-        "Kane": "1,055 points, 40 first places",
-        "goals": "73 for Bayern and England",
-        "last English winner": "Michael Owen, 2001",
-        "women's award": "Alexia Putellas, third time",
-        "club goals": "64 in 56",
-        "Bellingham": "11th",
-        "Mbappé": "1,027 points, 23 first places",
-        "Yamal": "881"
-      },
-      "first_printed": "2026-10-23",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "madrid"
-    },
-    {
       "thread_id": "bengaluru-metro-2026",
-      "title": "Namma Metro carries a donor heart 36km across Bengaluru in 64 minutes, from Goraguntepalya to Bommasandra",
+      "title": "Tejasvi Surya asks for platform screen doors at every Namma Metro station after 17 falls onto the tracks since January 2024",
       "entities": [],
       "facts": {
         "stretch": "7.5 km, Kalena Agrahara to Tavarekere",
         "speed limit": "80 km/h",
         "elevated ridership": "about 33,000 a day",
         "journeys": "310.49 million",
-        "time": "64 minutes"
+        "time": "64 minutes",
+        "incidents": "17 since January 2024"
       },
       "first_printed": "2026-10-23",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -650,24 +627,6 @@
       "section": "tech"
     },
     {
-      "thread_id": "ranchi-namkum-murder-2026",
-      "title": "Three members of a family are arrested for killing revenue official Lakshmikant Munda after he rejected their land claim",
-      "entities": [],
-      "facts": {
-        "arrested": "three members of one family",
-        "motive": "a rejected land transfer"
-      },
-      "first_printed": "2026-10-26",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
-    },
-    {
       "thread_id": "gold-2026",
       "title": "India's gold demand is set to fall to a six-year low of about 650 tonnes this year, the World Gold Council says",
       "entities": [],
@@ -830,24 +789,6 @@
       "section": "ai"
     },
     {
-      "thread_id": "space-2026",
-      "title": "A meteorite found in the Sahara in 2022 turns out to be a 4.1-billion-year-old piece of Mars's ancient crust",
-      "entities": [],
-      "facts": {
-        "meteorite": "Teghaza 001",
-        "age": "4.1 billion years"
-      },
-      "first_printed": "2026-10-29",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
       "thread_id": "djokovic-2026",
       "title": "Djokovic loses to qualifier Rinky Hijikata in Paris and misses the ATP Finals, while Alcaraz reaches the third round",
       "entities": [],
@@ -934,7 +875,7 @@
     },
     {
       "thread_id": "nvidia-china-2026",
-      "title": "Jensen Huang faces Congress behind closed doors on Tuesday over Megaspeed and whether Nvidia chips leaked to China",
+      "title": "Nvidia creates chief compliance and chief security officer posts and will make foreign cloud customers run chip-tracking software",
       "entities": [],
       "facts": {
         "alleged asset": "Alice Huang (Huang Le), Megaspeed",
@@ -972,11 +913,12 @@
         "Puri": "married Super Micro's Cenly Chen",
         "testimony": "1 December, closed doors",
         "hearing": "Tuesday 1 December, closed doors",
-        "reinstated": "11 days after resigning"
+        "reinstated": "11 days after resigning",
+        "new posts": "chief compliance and chief security officers"
       },
       "first_printed": "2026-10-30",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -1000,23 +942,6 @@
         "down": 0
       },
       "section": "pitch"
-    },
-    {
-      "thread_id": "mumbai-indians-2026",
-      "title": "Rohit Sharma is likely to replace Hardik Pandya as Mumbai Indians captain for IPL 2027, The Indian Express reports",
-      "entities": [],
-      "facts": {
-        "last season": "10 losses in 14, ninth"
-      },
-      "first_printed": "2026-10-30",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "sidelines"
     },
     {
       "thread_id": "f1-mexico-2026",
@@ -1062,167 +987,6 @@
       "section": "back"
     },
     {
-      "thread_id": "g20-2026",
-      "title": "The US scraps the G20 foreign ministers' family photo after Europeans refuse to pose with Russia's Lavrov",
-      "entities": [],
-      "facts": {
-        "where": "Atlanta",
-        "objection": "European ministers would not be photographed with Lavrov"
-      },
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "poland-court-2026",
-      "title": "Riot police guard Poland's top court after a judge suspends its president, and the president flies home to cries of a coup",
-      "entities": [],
-      "facts": {
-        "suspended": "Bogdan Święczkowski and Bartłomiej Sochański",
-        "announced by": "Judge Anna Korwin-Piotrowska",
-        "president": "Karol Nawrocki returned from a trip to Senegal"
-      },
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "bengaluru-conrad-2026",
-      "title": "A German and a Slovak die of electrocution in the pool of Bengaluru's Conrad hotel, and two rescuers are hurt",
-      "entities": [],
-      "facts": {
-        "dead": "Alexander Maximilian Theiss, 57; Juraj Horvat, 45",
-        "injured": "Mathew Desantis, 41; Rahul Tiwari, 28",
-        "where": "Conrad hotel, Ulsoor"
-      },
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "namma"
-    },
-    {
-      "thread_id": "isro-2026",
-      "title": "ISRO's GSLV puts the NVS-03 navigation satellite into orbit, restoring NavIC to its minimum four working satellites",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "theni-jailbreak-2026",
-      "title": "Seventeen prisoners escape Theni jail after attacking a guard, and chief minister Vijay suspends the jail's acting head",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-delhi-police-set-out-traffic-curbs",
-      "title": "Delhi Police set out traffic curbs for Sunday's INDIA bloc rally at Ramlila Maidan",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-aap-names-bhagwant-mann-and-39",
-      "title": "AAP names Bhagwant Mann and 39 others in its first list for Punjab's 2027 election, including a jailed minister",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-the-congress-hits-back-at-amit",
-      "title": "The Congress hits back at Amit Shah's charge that it sidelined Sardar Patel",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-film-director-sanjay-gupta-known-for",
-      "title": "Film director Sanjay Gupta, known for Kaante and Zinda, dies after a fall at home",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-ajay-devgn-challenges-a-maharashtra-fda",
-      "title": "Ajay Devgn challenges a Maharashtra FDA notice over his Vimal Elaichi advertisements in the Bombay High Court",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
       "thread_id": "us-iran-talks-2026",
       "title": "Trump says the US has struck Iran's Qeshm Island again, calling it 'minor', as Washington offers $20m for nuclear secrets",
       "entities": [],
@@ -1247,145 +1011,6 @@
       "section": "videsh"
     },
     {
-      "thread_id": "line-britains-prime-minister-andy-burnham-says",
-      "title": "Britain's prime minister Andy Burnham says he is open to apologising for the slave trade, but not to reparations",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-spains-train-crash-toll-rises-to",
-      "title": "Spain's train crash toll rises to 69, weeks before Pedro Sánchez's snap election",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-brazil-summons-an-argentine-diplomat-over",
-      "title": "Brazil summons an Argentine diplomat over Flávio Bolsonaro's flight to the US",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-ebola-deaths-in-dr-congo-pass",
-      "title": "Ebola deaths in DR Congo pass 5,000",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-pope-leo-becomes-the-first-pontiff",
-      "title": "Pope Leo becomes the first pontiff to vote in a US election",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "oil-majors-2026",
-      "title": "ExxonMobil's quarterly profit doubles to $15.4bn as its refineries run flat out on wartime diesel prices",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ledger"
-    },
-    {
-      "thread_id": "line-china-calls-the-reports-of-a",
-      "title": "China calls the reports of a spy targeting Nvidia's Jensen Huang 'groundless speculation'",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ledger"
-    },
-    {
-      "thread_id": "claude-code-extension-hack-2026",
-      "title": "A tampered Claude Code extension on Cursor's marketplace put a backdoor on up to 5,000 developers' machines for nearly 12 hours",
-      "entities": [],
-      "facts": {
-        "bad version": "2.1.313",
-        "users affected": "at most 5,000",
-        "fix": "2.1.314, hours later"
-      },
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ai"
-    },
-    {
-      "thread_id": "line-nasa-asks-again-for-ideas-to",
-      "title": "NASA asks again for ideas to save the Hubble telescope",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
       "thread_id": "aston-villa-2026",
       "title": "Brad Friedel calls Aston Villa's Zion Suzuki the 'signing of the season', a week after his own goal against Fulham",
       "entities": [],
@@ -1404,36 +1029,6 @@
       "section": "pitch"
     },
     {
-      "thread_id": "line-dhruv-jurels-unbeaten-99-rescues-india",
-      "title": "Dhruv Jurel's unbeaten 99 rescues India A after Padikkal's 80",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "sidelines"
-    },
-    {
-      "thread_id": "india-odi-squad-2026",
-      "title": "Auqib Nabi is added to India's squad for the first three ODIs in New Zealand",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "crease"
-    },
-    {
       "thread_id": "gba-2026",
       "title": "The second phase of Bengaluru's 'Ward One' clean-up covers 40 more wards after 90% of first-phase works are done",
       "entities": [],
@@ -1449,51 +1044,6 @@
         "down": 0
       },
       "section": "namma"
-    },
-    {
-      "thread_id": "namma-metro-filming-2026",
-      "title": "A man accused of secretly filming a woman on Namma Metro denies it and gets bail, as police send his phone for forensic tests",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "namma"
-    },
-    {
-      "thread_id": "prayagraj-events-2026",
-      "title": "A BJP Run for Unity in Naini descends into chaos as thousands of students break chairs and snatch certificates",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
-    },
-    {
-      "thread_id": "prayagraj-culture-2026",
-      "title": "The three-day International Prayagraj Film Festival opens at Hotel Prayag Inn in Ashok Nagar",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-10-31",
-      "last_printed": "2026-10-31",
-      "last_change": "2026-10-31",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
     },
     {
       "thread_id": "india-bloc-cec-2026",
@@ -1876,10 +1426,10 @@
     },
     {
       "thread_id": "markets-india-2026",
-      "title": "The Sensex rises 1.5% by 2pm to a three-month high, heading for its best month in six years on record foreign buying",
+      "title": "The Sensex falls 0.8% by 2pm on December's first day as 7.9% growth raises bets on a 50 basis point RBI rate rise this week",
       "entities": [],
       "facts": {
-        "Sensex, 2pm": "about 84,620, up 1.5%",
+        "Sensex, 2pm": "84,370, down 0.77%",
         "Brent": "down about 9% on Wednesday, near $94",
         "Reliance": "up more than 5%",
         "Monday close": "82,436, down 1.8%",
@@ -1907,7 +1457,7 @@
         "rise from October low": "about 15%",
         "rupee, 2pm": "about 92.77 a dollar",
         "gold, India": "₹1,23,580 per 10g",
-        "Nifty, 2pm": "about 25,935, up 1.3%",
+        "Nifty, 2pm": "25,894, down 0.98%",
         "investor losses": "over ₹3 lakh crore",
         "November rise": "7,976 points, 10.71%",
         "FII inflow": "₹1.27 trillion, a record",
@@ -1916,11 +1466,12 @@
         "forecasts": "90 to 91 (ANZ), 91 (ICICI)",
         "November inflow": "₹1.54 trillion, a record",
         "old record": "₹60,358 crore, November 2020",
-        "FPI November": "₹1.54 trillion"
+        "FPI November": "₹1.54 trillion",
+        "Q2 growth": "7.9%"
       },
       "first_printed": "2026-11-02",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -4758,7 +4309,7 @@
     },
     {
       "thread_id": "india-nz-tests-2026",
-      "title": "Aakash Chopra says India are doing Siraj \"a great disservice\" by not even picking him as a concussion substitute in Christchurch",
+      "title": "Rain washes out the last day in Christchurch, the series ends 0-0, and Gambhir's attack on former players draws a backlash",
       "entities": [],
       "facts": {
         "decision": "after the fourth ODI",
@@ -4776,11 +4327,13 @@
         "overs bowled": "241",
         "replacement": "Matt Fisher",
         "first-innings deficit": "110",
-        "Siraj": "left out of both Tests"
+        "Siraj": "left out of both Tests",
+        "series": "drawn 0-0",
+        "2nd Test": "drawn, last day lost to rain"
       },
       "first_printed": "2026-11-11",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -6950,7 +6503,7 @@
     },
     {
       "thread_id": "pochettino-man-utd-2026",
-      "title": "Brentford race away from Manchester United in the weekend's other big result, adding to Pochettino's troubles",
+      "title": "Manchester United sit 19th after a 4-0 home defeat by Brentford, and Opta gives them a 38% chance of relegation",
       "entities": [],
       "facts": {
         "score": "USA 2-0 Haiti",
@@ -6961,11 +6514,13 @@
         "Anfield": "heavy defeat, Yoro sent off",
         "Yoro": "red card overturned",
         "warning": "not too big to go down",
-        "result": "Brentford beat United"
+        "result": "Brentford beat United",
+        "position": "19th, 8 points from 12",
+        "relegation odds": "38.06%, Opta"
       },
       "first_printed": "2026-11-18",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8994,19 +8549,20 @@
     },
     {
       "thread_id": "north-korea-2026",
-      "title": "Kim Jong Un heads to China for his first state visit, hosted by Xi, two weeks before the US-China G20 summit",
+      "title": "Kim Jong Un arrives in Beijing on his armoured train with his wife, Ri Sol-ju, for talks and a banquet with Xi",
       "entities": [],
       "facts": {
         "deadline": "48 hours",
         "camp": "Songdowon International Children's Camp",
         "warhead designs shown": "five",
         "Kim's words": "\"never change\" nuclear status",
-        "visit": "state visit, Monday to Thursday",
-        "travel": "by train via Dandong"
+        "visit": "his seventh known trip to China",
+        "travel": "by train via Dandong",
+        "arrived": "Tuesday, about 2pm Beijing time"
       },
       "first_printed": "2026-11-25",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9399,12 +8955,14 @@
     },
     {
       "thread_id": "whatsapp-2026",
-      "title": "WhatsApp lets its 3 billion users schedule messages, from 10 minutes to two weeks ahead, in chats and groups",
+      "title": "WhatsApp warns iPhone users on old iOS versions about malware that can take over a phone through a website visit",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "minimum iOS": "15.5"
+      },
       "first_printed": "2026-11-26",
-      "last_printed": "2026-11-26",
-      "last_change": "2026-11-26",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9459,7 +9017,7 @@
     },
     {
       "thread_id": "f1-2026",
-      "title": "Antonelli wins in Qatar for his 10th victory of the season after passing a damaged Russell, and Verstappen secures second in the title race",
+      "title": "Toto Wolff clears new champion Kimi Antonelli to race with Verstappen on the Nürburgring Nordschleife next year",
       "entities": [],
       "facts": {
         "Russell": "\"quite amusing\"",
@@ -9467,11 +9025,12 @@
         "pole": "Russell",
         "winner": "Antonelli, 10th win of 2026",
         "podium": "Antonelli, Russell, Piastri",
-        "Verstappen": "second in the championship"
+        "Verstappen": "second in the championship",
+        "Wolff": "approves"
       },
       "first_printed": "2026-11-26",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9545,7 +9104,7 @@
     },
     {
       "thread_id": "delimitation-2026",
-      "title": "The delimitation bill is tabled in the Lok Sabha as the opposition protests, after Stalin and Pawar refuse to join the INDIA bloc's fight",
+      "title": "The Lok Sabha votes on the delimitation bill at 4pm, after Kanimozhi and Supriya Sule clash with Congress MPs chanting \"ED, ED\"",
       "entities": [],
       "facts": {
         "DMK condition": "Tamil Nadu keeps its 7.18% share",
@@ -9556,11 +9115,14 @@
         "petition": "34 signatories seek 30 days",
         "session": "opened Monday, protests in the Lok Sabha",
         "Stalin": "DMK stays with the bill",
-        "Pawar": "no commitment"
+        "Pawar": "no commitment",
+        "vote": "4pm Tuesday",
+        "threshold": "two-thirds of members present and voting",
+        "DMK, NCP-SP": "backing the bill"
       },
       "first_printed": "2026-11-27",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9600,16 +9162,17 @@
     },
     {
       "thread_id": "us-weather-2026",
-      "title": "A Thanksgiving storm cuts power to more than 900,000 US homes and businesses and postpones Macy's parade for the first time",
+      "title": "Los Angeles declares a state of emergency as a rare level-4 storm threatens life-threatening flash floods on Tuesday",
       "entities": [],
       "facts": {
         "without power": "over 900,000",
         "flights cancelled": "over 400",
-        "parade": "moved to Saturday"
+        "parade": "moved to Saturday",
+        "rain": "up to 4 inches"
       },
       "first_printed": "2026-11-27",
-      "last_printed": "2026-11-27",
-      "last_change": "2026-11-27",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9915,16 +9478,17 @@
     },
     {
       "thread_id": "openai-apple-2026",
-      "title": "OpenAI's countersuit against Apple runs to 81 pages and 12 claims, and asks the court for an injunction and damages",
+      "title": "Apple says OpenAI took at least 481 confidential items when it hired hundreds of its staff, and names its hardware chief",
       "entities": [],
       "facts": {
         "filed": "Friday, northern California",
         "claim": "trade secrets and pressure on suppliers",
-        "counterclaims": "12, in 81 pages"
+        "counterclaims": "12, in 81 pages",
+        "items": "at least 481"
       },
       "first_printed": "2026-11-28",
-      "last_printed": "2026-11-29",
-      "last_change": "2026-11-29",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10039,12 +9603,14 @@
     },
     {
       "thread_id": "uppsc-2026",
-      "title": "The Allahabad High Court quashes the UP PCS 2025 preliminary result and orders a fresh merit list, mains and interviews",
+      "title": "The Allahabad High Court now cancels the UP PCS 2024 result too, days after quashing the 2025 prelims, over reservation rules",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "cancelled": "UP PCS 2024 result"
+      },
       "first_printed": "2026-11-28",
-      "last_printed": "2026-11-28",
-      "last_change": "2026-11-28",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10054,12 +9620,14 @@
     },
     {
       "thread_id": "up-police-2026",
-      "title": "Mohit Agarwal moves from Varanasi to become Prayagraj's police commissioner in a reshuffle of 28 IPS officers",
+      "title": "Mohit Agarwal takes charge as Prayagraj's police commissioner, promising zero tolerance for crime and regular audits of station chiefs",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "priorities": "traffic, women's safety"
+      },
       "first_printed": "2026-11-28",
-      "last_printed": "2026-11-28",
-      "last_change": "2026-11-28",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10488,12 +10056,14 @@
     },
     {
       "thread_id": "ipl-2026",
-      "title": "South Africa's Marco Jansen retires from the IPL with immediate effect to protect his mental well-being",
+      "title": "Punjab Kings co-owner Ness Wadia says boards must take \"greater responsibility\" after Marco Jansen quit the IPL days after being retained",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "Wadia": "boards should take more responsibility"
+      },
       "first_printed": "2026-11-30",
-      "last_printed": "2026-11-30",
-      "last_change": "2026-11-30",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10539,6 +10109,271 @@
       "first_printed": "2026-11-30",
       "last_printed": "2026-11-30",
       "last_change": "2026-11-30",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "back"
+    },
+    {
+      "thread_id": "claude-cryptography-2026",
+      "title": "Anthropic says unreleased Claude models found a theoretical weakness in the encryption meant to survive quantum computers, and delays its next model",
+      "entities": [],
+      "facts": {
+        "standards": "ML-KEM and ML-DSA",
+        "practical risk today": "none, Anthropic says",
+        "model delay": "at least six weeks"
+      },
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ai"
+    },
+    {
+      "thread_id": "bengal-politics-2026",
+      "title": "Abhijit Gangopadhyay, the former Calcutta High Court judge who became the BJP's Tamluk MP, dies in Delhi",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "mp-crash-2026",
+      "title": "Congress MP Prashant Padole is badly hurt in a car crash near Nagpur on his way to vote in Parliament",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "line-oxford-names-slopaganda-its-word-of",
+      "title": "Oxford names \"slopaganda\" its word of the year for 2026",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "uk-ai-2026",
+      "title": "Burnham warns AI is reaching a \"tipping point\" and will push world leaders for new safeguards, after saying AI was likely used to hack the DWP",
+      "entities": [],
+      "facts": {
+        "warning": "AI at a \"tipping point\"",
+        "DWP attack": "likely used AI tools, Burnham says"
+      },
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "us-death-penalty-2026",
+      "title": "A US judge pauses the firing-squad execution of Fort Hood gunman Nidal Hasan, which would have been the military's first since 1961",
+      "entities": [],
+      "facts": {
+        "scheduled": "Thursday 3 December, firing squad",
+        "victims": "13, Fort Hood, 2009"
+      },
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "line-the-driver-who-killed-hockey-player",
+      "title": "The driver who killed hockey player Johnny Gaudreau and his brother pleads guilty to vehicular homicide",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "rupee-2026",
+      "title": "The rupee has its best month in eight years, rising 2.8% in November to 92.30 a dollar",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "mtar-2026",
+      "title": "MTAR Technologies jumps 20% after SpaceX picks Bloom Energy fuel cells, its biggest customer's product, for a $24 billion Texas data centre",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "line-oil-edges-up-to-about-9066",
+      "title": "Oil edges up to about $90.66 as Iran's attacks on tankers in the Strait of Hormuz continue",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "google-ai-training-2026",
+      "title": "Google drops a policy that forced users to give up search history to avoid having their data used for AI training",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "tech"
+    },
+    {
+      "thread_id": "line-apple-releases-a-red-collection-of",
+      "title": "Apple releases a (RED) collection of the Apple Watch Series 12 and AirPods Max 2 for World AIDS Day",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "tech"
+    },
+    {
+      "thread_id": "sweden-football-2026",
+      "title": "Sirius win the Swedish title for the first time in their 119-year history, on the last day, after blowing a 14-point lead",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "pitch"
+    },
+    {
+      "thread_id": "real-madrid-referees-2026",
+      "title": "Spain's referees' chief Fran Soto admits there is \"no relationship\" with Real Madrid, while ties with Barcelona are \"more fluid\"",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "madrid"
+    },
+    {
+      "thread_id": "bengaluru-welfare-2026",
+      "title": "The GBA hands out benefits under 10 schemes, including autorickshaws and two-wheelers for working women, to 17,771 people",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "namma"
+    },
+    {
+      "thread_id": "ranchi-auto-stand-2026",
+      "title": "Ranchi's municipal corporation builds a ₹1.80 crore stand for more than 300 autorickshaws at Naga Baba Khatal",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "back"
+    },
+    {
+      "thread_id": "ranchi-courts-2026",
+      "title": "A Ranchi POCSO court jails a couple for life for sexually exploiting their visually impaired daughter and forcing her to have an abortion",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-01",
+      "last_printed": "2026-12-01",
+      "last_change": "2026-12-01",
       "status": "active",
       "votes": {
         "up": 0,
