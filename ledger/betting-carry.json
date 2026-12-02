@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "from": "2026-11-30",
+  "date": "2026-12-02",
+  "from": "2026-12-01",
   "carry": [
     {
       "id": "pm:next-french-presidential-election",
@@ -15,50 +15,50 @@
       "reason": "#3 by 24h volume"
     },
     {
-      "id": "pm:us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-      "title": "US announces end of Iranian blockade by...?",
-      "since": "2026-11-30",
-      "reason": "#5 by 24h volume"
-    },
-    {
       "id": "pm:b200-average-rental-price-in-january-2027",
       "title": "B200 average rental price in January 2027?",
       "since": "2026-11-24",
-      "reason": "#7 by 24h volume"
+      "reason": "#4 by 24h volume"
+    },
+    {
+      "id": "pm:us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+      "title": "US announces end of Iranian blockade by...?",
+      "since": "2026-11-30",
+      "reason": "#8 by 24h volume"
     },
     {
       "id": "pm:which-math-problems-will-ai-solve-in-2026",
       "title": "Which math problems will AI labs announce solving in 2026?",
       "since": "2026-11-30",
-      "reason": "#10 by 24h volume; Riemann Hypothesis moved 15.5 pts since printed"
+      "reason": "#10 by 24h volume"
     },
     {
-      "id": "pm:2026-world-chess-championship-winner",
-      "title": "2026 World Chess Championship: Winner",
-      "since": "2026-11-30",
-      "reason": "#11 by 24h volume; Javokhir Sindarov moved 8.0 pts since printed"
+      "id": "pm:us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+      "since": "2026-12-01",
+      "reason": "#11 by 24h volume"
     }
   ],
   "dropped": [
     {
-      "id": "pm:next-prime-minister-of-spain-20260625005215443",
-      "title": "Next Prime Minister of Spain?",
+      "id": "pm:2026-world-chess-championship-winner",
+      "title": "2026 World Chess Championship: Winner",
+      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
+    },
+    {
+      "id": "pm:uefa-europa-league-league-phase-winner",
+      "title": "UEFA Europa League: League Phase Winner",
+      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
+    },
+    {
+      "id": "pm:who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "title": "Prime Minister of Israel after the next election?",
       "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:next-israeli-government-formed-by",
-      "title": "Next Israeli government formed by...?",
-      "why": "carry cap of 6"
-    },
-    {
-      "id": "pm:jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-      "title": "Jensen Huang out as NVIDIA CEO again by...?",
-      "why": "carry cap of 6"
-    },
-    {
-      "id": "pm:uefa-champions-league-2027-champion-20260701202025549",
-      "title": "UEFA Champions League: 2027 Champion",
-      "why": "carry cap of 6"
+      "id": "pm:largest-company-end-of-december-2026",
+      "title": "Largest Company end of December 2026?",
+      "why": "cooled: #27 by volume, moved 0.1 pts"
     }
   ]
 }
