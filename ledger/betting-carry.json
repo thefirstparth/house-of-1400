@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "from": "2026-12-05",
+  "date": "2026-12-07",
+  "from": "2026-12-06",
   "carry": [
     {
       "id": "pm:next-french-presidential-election",
@@ -9,56 +9,56 @@
       "reason": "#1 by 24h volume"
     },
     {
-      "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-      "title": "Israel x Iran ceasefire continues through...?",
-      "since": "2026-11-12",
-      "reason": "#4 by 24h volume"
-    },
-    {
-      "id": "pm:us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-      "since": "2026-12-01",
-      "reason": "#6 by 24h volume"
+      "id": "pm:russia-military-action-against-eu-country-byptptpt",
+      "title": "Russia military action against EU country by...?",
+      "since": "2026-12-05",
+      "reason": "#3 by 24h volume; By December 31, 2026 moved 38.3 pts since printed"
     },
     {
       "id": "pm:jensen-huang-out-as-nvidia-ceo-again-byptptpt",
       "title": "Jensen Huang out as NVIDIA CEO again by...?",
       "since": "2026-12-02",
-      "reason": "#7 by 24h volume"
+      "reason": "#5 by 24h volume; By December 31, 2026 moved 5.1 pts since printed"
     },
     {
-      "id": "pm:russia-military-action-against-eu-country-byptptpt",
-      "title": "Russia military action against EU country by...?",
-      "since": "2026-12-05",
-      "reason": "#9 by 24h volume; By December 31, 2026 moved 17.0 pts since printed"
+      "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "title": "Israel x Iran ceasefire continues through...?",
+      "since": "2026-11-12",
+      "reason": "#6 by 24h volume"
     },
     {
       "id": "pm:b200-average-rental-price-in-january-2027",
       "title": "B200 average rental price in January 2027?",
       "since": "2026-11-24",
-      "reason": "#11 by 24h volume"
+      "reason": "#8 by 24h volume"
+    },
+    {
+      "id": "pm:uefa-europa-league-league-phase-winner",
+      "title": "UEFA Europa League: League Phase Winner",
+      "since": "2026-12-06",
+      "reason": "#9 by 24h volume"
     }
   ],
   "dropped": [
-    {
-      "id": "pm:will-the-iranian-regime-fall-by-the-end-of-2026",
-      "title": "Will the Iranian regime fall before 2027?",
-      "why": "cooled: outside the ranking by volume, moved 0.1 pts"
-    },
     {
       "id": "pm:who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
       "title": "Prime Minister of Israel after the next election?",
       "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:putin-out-before-2027",
-      "title": "Putin out as President of Russia by...?",
-      "why": "cooled: outside the ranking by volume, moved 1.4 pts"
+      "id": "pm:hr1-sla-haj-2026-12-05",
+      "title": "NK Slaven Belupo vs. HNK Hajduk Split",
+      "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:will-the-us-invade-iran-before-2027",
-      "title": "Will the U.S. invade Iran before 2027?",
-      "why": "cooled: #26 by volume, moved 1.1 pts"
+      "id": "pm:atp-srisen-delane-2026-12-06",
+      "title": "Nonthaburi 3: Tri Srisen vs Jesse Delaney",
+      "why": "ended or decided, no next market in the same line"
+    },
+    {
+      "id": "pm:us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+      "why": "carry cap of 6"
     }
   ]
 }
