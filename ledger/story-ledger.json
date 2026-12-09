@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T08:45:35.018Z",
-  "last_edition": "2026-12-08",
+  "last_updated": "2026-12-09T08:46:14.629Z",
+  "last_edition": "2026-12-09",
   "threads": [
     {
       "thread_id": "tata-sons-listing-2026",
@@ -522,39 +522,6 @@
       "section": "ai"
     },
     {
-      "thread_id": "israel-election-2026",
-      "title": "Israel's president asks Gadi Eisenkot, not Netanyahu, to form a government after he wins 67 recommendations",
-      "entities": [],
-      "facts": {
-        "polling day": "Tue 27 Oct",
-        "first-time voters": "half a million",
-        "flying in to vote": "about 70,000",
-        "majority": "61",
-        "contenders": "Netanyahu (Likud) and Eisenkot (Yashar)",
-        "projection": "Netanyahu bloc 56, Eisenkot bloc 49 (Times of Israel)",
-        "Likud": "about 27 seats",
-        "Yashar": "about 21 seats",
-        "turnout": "77.7%",
-        "Arab turnout": "about 80% (Channel 12)",
-        "Netanyahu bloc": "53",
-        "Eisenkot bloc": "48",
-        "Arab parties": "19, a record",
-        "to Herzog": "next Wednesday",
-        "Arab-led parties": "19",
-        "recommendations": "Eisenkot 67, Netanyahu 46",
-        "time to form": "28 days, plus up to 14"
-      },
-      "first_printed": "2026-10-26",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
       "thread_id": "warriors-2026",
       "title": "The Golden State Warriors rule Steph Curry out of at least three more games with a torn oblique",
       "entities": [],
@@ -663,31 +630,6 @@
         "down": 0
       },
       "section": "paddock"
-    },
-    {
-      "thread_id": "binance-hack-2026",
-      "title": "Binance's finance chief Kaiser Ng leaves a week after the $6.3bn hack, and Justin Yek replaces him",
-      "entities": [],
-      "facts": {
-        "stolen": "$6.3bn",
-        "frozen": "about half",
-        "suspect": "North Korea's TraderTraitor unit (TRM Labs, Chainalysis)",
-        "previous record": "Bybit, $1.5bn, 2025",
-        "attacker, per FBI": "TraderTraitor, North Korea",
-        "replaced": "90%",
-        "withdrawals": "resuming in phases from Sun 1 Nov",
-        "new CFO": "Justin Yek",
-        "net withdrawals": "$3.6bn in the first hours"
-      },
-      "first_printed": "2026-10-30",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ledger"
     },
     {
       "thread_id": "nvidia-china-2026",
@@ -844,10 +786,10 @@
     },
     {
       "thread_id": "markets-india-2026",
-      "title": "The Sensex is up 0.3% by 2pm after Monday's late rally, as China's trade surplus heads for a record above $1.2 trillion",
+      "title": "The Sensex slips 0.2% by 2pm while IT shares rise again, and the ADB raises India's growth forecast to 7.1%",
       "entities": [],
       "facts": {
-        "Sensex, 2pm": "84,743, up 0.31%",
+        "Sensex, 2pm": "84,234, down 0.21%",
         "Brent": "down about 9% on Wednesday, near $94",
         "Reliance": "up more than 5%",
         "Monday close": "82,436, down 1.8%",
@@ -890,11 +832,12 @@
         "RBI growth forecast": "7.5%",
         "FII buying": "sixth week",
         "Nifty IT": "up 4.48%, nine-month high",
-        "China surplus": "$1.16 trillion in 11 months"
+        "China surplus": "$1.16 trillion in 11 months",
+        "ADB forecast": "7.1%"
       },
       "first_printed": "2026-11-02",
-      "last_printed": "2026-12-08",
-      "last_change": "2026-12-08",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -1125,25 +1068,6 @@
       "section": "desh"
     },
     {
-      "thread_id": "ai-data-centres-2026",
-      "title": "Anger over data centres and electricity bills helped sink Trump's party in the midterms, CNN reports",
-      "entities": [],
-      "facts": {
-        "buyer": "Google",
-        "Google's planned spend": "$17bn",
-        "example": "Talarico v Paxton, Texas"
-      },
-      "first_printed": "2026-11-05",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ai"
-    },
-    {
       "thread_id": "voyager-2026",
       "title": "NASA confirms Voyager 1 reached a light-day from Earth at 10:16:07 UTC on 18 November",
       "entities": [],
@@ -1167,7 +1091,7 @@
     },
     {
       "thread_id": "real-madrid-ucl-2026",
-      "title": "Dean Huijsen's passing opened up PSV after half-time, as Mourinho's changes turned a 1-0 deficit into a 5-1 win",
+      "title": "Real Madrid visit an out-of-form Arsenal in the Champions League tonight, at 01:30 IST on Thursday",
       "entities": [],
       "facts": {
         "score": "5-1 v PSV",
@@ -1175,11 +1099,12 @@
         "next": "Valencia away, Saturday",
         "referee": "Espen Eskås",
         "scorers": "Valverde, Bellingham, Mbappé 2, Vinícius",
-        "half-time": "1-0 down"
+        "half-time": "1-0 down",
+        "kick-off": "01:30 IST Thursday"
       },
       "first_printed": "2026-11-05",
-      "last_printed": "2026-11-27",
-      "last_change": "2026-11-27",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -1310,84 +1235,6 @@
       "section": "videsh"
     },
     {
-      "thread_id": "modi-diwali-2026",
-      "title": "Modi spends Diwali with security forces in Bastar and calls it the first Diwali with no district under Naxalism",
-      "entities": [],
-      "facts": {
-        "where": "Bastar, Chhattisgarh",
-        "claim": "first Diwali with every district free of Naxalism"
-      },
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "bjp-2026",
-      "title": "LK Advani turns 99, and the BJP marks his birthday with a puja and havan as Modi praises his political acumen",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "faridabad-crime-2026",
-      "title": "A former Tech Mahindra Asia head home for Diwali is shot dead in a parking dispute in Faridabad, and a neighbour is arrested",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-rajnath-singh-warns-that-warfare-is",
-      "title": "Rajnath Singh warns that warfare is no longer limited to firing across borders, on a visit to Sikkim",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-a-thar-driver-kills-a-61",
-      "title": "A Thar driver kills a 61-year-old scooter rider in Kanpur on Diwali eve and flees",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
       "thread_id": "nz-election-2026",
       "title": "Final New Zealand results leave Luxon's coalition one seat short, needing the centrist Opportunity party to govern",
       "entities": [],
@@ -1410,66 +1257,6 @@
       "section": "videsh"
     },
     {
-      "thread_id": "japan-2026",
-      "title": "A magnitude 5.7 earthquake in central Japan injures at least 22 people, and officials warn of more strong quakes this week",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-trump-offers-the-white-house-press",
-      "title": "Trump offers the White House press secretary's job to UFC boss Dana White",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "sony-2026",
-      "title": "Sony revives the headphones from the first 1979 Walkman as the $60 MDR-3R, with a USB-C plug",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
-      "thread_id": "inter-miami-2026",
-      "title": "Messi becomes the first player to win MLS's Golden Boot in consecutive seasons, with 26 goals",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "pitch"
-    },
-    {
       "thread_id": "nwsl-playoffs-2026",
       "title": "Top seeds Gotham will play their NWSL semi-final at a 5,000-seat stadium because their own pitch is in poor shape",
       "entities": [],
@@ -1485,51 +1272,6 @@
         "down": 0
       },
       "section": "pitch"
-    },
-    {
-      "thread_id": "man-city-2026",
-      "title": "Nottingham Forest beat Manchester City 3-1, City's third straight league defeat after winning their first seven",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "sidelines"
-    },
-    {
-      "thread_id": "rising-stars-asia-cup-2026",
-      "title": "Rajat Patidar pulls out of India A's Rising Stars Asia Cup squad to manage injuries, and Ayush Badoni replaces him",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "sidelines"
-    },
-    {
-      "thread_id": "indigo-hijack-threat-2026",
-      "title": "A Bengaluru-Lucknow IndiGo flight with 178 passengers turns back after a handwritten hijack threat is found in the toilet",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-08",
-      "last_printed": "2026-11-08",
-      "last_change": "2026-11-08",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "namma"
     },
     {
       "thread_id": "prayagraj-property-fraud-2026",
@@ -2319,7 +2061,7 @@
     },
     {
       "thread_id": "india-nz-tests-2026",
-      "title": "Kapil Dev says Gambhir's attack on Gavaskar, Shastri and Bhogle was \"below the belt\", as selectors back Rohit for the World Cup",
+      "title": "Ravi Shastri takes a fresh dig at Gambhir: \"Even people who held hockey sticks asked me questions\"",
       "entities": [],
       "facts": {
         "decision": "after the fourth ODI",
@@ -2340,15 +2082,15 @@
         "Siraj": "left out of both Tests",
         "series": "drawn 0-0",
         "2nd Test": "drawn, last day lost to rain",
-        "Shastri": "mocks Gambhir",
+        "Shastri": "a fresh dig",
         "Ashwin": "worries for Siraj",
         "Rahul": "223 runs at 111.50",
         "Kapil Dev": "\"deeply pained\"",
         "ODI vice-captain": "K.L. Rahul"
       },
       "first_printed": "2026-11-11",
-      "last_printed": "2026-12-05",
-      "last_change": "2026-12-05",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -7875,14 +7617,16 @@
     },
     {
       "thread_id": "barcelona-2026",
-      "title": "Barcelona sweat on Pedri and João Cancelo before Tuesday's Champions League game against Manchester City",
+      "title": "Raphinha's late winner gives Barcelona a 2-1 win over Manchester City, and Bayern lose 5-3 at home to Slavia Prague",
       "entities": [],
       "facts": {
-        "doubts": "Pedri, Cancelo"
+        "doubts": "Pedri, Cancelo",
+        "result": "Barcelona 2-1 Manchester City",
+        "Bayern": "lost 5-3 to Slavia"
       },
       "first_printed": "2026-11-29",
-      "last_printed": "2026-12-07",
-      "last_change": "2026-12-07",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8119,23 +7863,24 @@
     },
     {
       "thread_id": "ipl-2026",
-      "title": "Punjab Kings trade Suryansh Shedge to Gujarat Titans for Gurnoor Brar, player of the series in the New Zealand ODIs",
+      "title": "Suryansh Shedge's fee rises to ₹1 crore as Gujarat Titans and Punjab Kings complete his swap for Gurnoor Brar",
       "entities": [],
       "facts": {
         "Wadia": "boards should take more responsibility",
         "players": "282",
         "auction": "Goa, 16 December",
-        "trade": "Brar to PBKS, Shedge to GT"
+        "trade": "Brar to PBKS, Shedge to GT",
+        "fees": "₹1 crore and ₹1.3 crore"
       },
       "first_printed": "2026-11-30",
-      "last_printed": "2026-12-06",
-      "last_change": "2026-12-06",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
         "down": 0
       },
-      "section": "crease"
+      "section": "sidelines"
     },
     {
       "thread_id": "chahar-ball-weight-2026",
@@ -8184,7 +7929,7 @@
     },
     {
       "thread_id": "claude-cryptography-2026",
-      "title": "OpenAI and Anthropic say their unreleased models separately found weaknesses in the cryptography that protects the internet",
+      "title": "Anthropic bans the use of Claude for research into cracking internet encryption, as the NSA weighs limits on such work",
       "entities": [],
       "facts": {
         "standards": "ML-KEM and ML-DSA",
@@ -8196,11 +7941,12 @@
         "accord": "six firms, auditors by 31 December",
         "who": "OpenAI and Anthropic, separately",
         "migration": "first half of 2027",
-        "threat": "not immediate"
+        "threat": "not immediate",
+        "policy": "no encryption-cracking research"
       },
       "first_printed": "2026-12-01",
-      "last_printed": "2026-12-06",
-      "last_change": "2026-12-06",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8480,15 +8226,16 @@
     },
     {
       "thread_id": "ncp-sp-2026",
-      "title": "Supriya Sule says the NCP-SP is still in the INDIA bloc, as loyalists including Jitendra Awhad's daughter quit over its delimitation vote",
+      "title": "Fadnavis says the ruling alliance \"might consider\" a tie-up with Sharad Pawar's NCP-SP if it is proposed",
       "entities": [],
       "facts": {
         "resigned": "Clyde Crasto, Natasha Awhad, Nikhil Kadam",
-        "Sule": "still in the INDIA bloc"
+        "Sule": "still in the INDIA bloc",
+        "Fadnavis": "might consider an alignment"
       },
       "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9003,12 +8750,14 @@
     },
     {
       "thread_id": "ranchi-airport-2026",
-      "title": "Ranchi airport's passenger traffic falls 8.3% from April to October, which a trade body blames on high airfares",
+      "title": "BKJ Airports will start ground handling at Ranchi's Birsa Munda Airport, promising over 500 jobs in three to four years",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "jobs": "over 500"
+      },
       "first_printed": "2026-12-03",
-      "last_printed": "2026-12-03",
-      "last_change": "2026-12-03",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9351,7 +9100,7 @@
     },
     {
       "thread_id": "pakistan-balochistan-2026",
-      "title": "Pakistan says a 2,000kg car bomb began the Reko Diq mine attack, and blames India's spy agency",
+      "title": "Pakistan strikes Afghanistan's Nimroz province over the Reko Diq attack, claiming 36 militants dead; Kabul says it hit a border post",
       "entities": [],
       "facts": {
         "dead": "at least five",
@@ -9359,17 +9108,19 @@
         "hostages killed": "eight, three foreign",
         "attackers": "all seven killed",
         "bomb": "2,000kg car bomb",
-        "blamed": "India's intelligence agency"
+        "blamed": "India's intelligence agency",
+        "Pakistan's claim": "more than 36 militants killed",
+        "Afghan account": "three guards killed"
       },
       "first_printed": "2026-12-05",
-      "last_printed": "2026-12-07",
-      "last_change": "2026-12-07",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
         "down": 0
       },
-      "section": "desh"
+      "section": "videsh"
     },
     {
       "thread_id": "china-tunnel-fire-2026",
@@ -9967,15 +9718,17 @@
     },
     {
       "thread_id": "saudi-houthis-2026",
-      "title": "A Houthi drone hits Riyadh's Al Faisaliah Tower and a power plant on Farasan Island, a day after the rebels threatened the Saudi capital",
+      "title": "A Houthi attack damages Riyadh's Kingdom Tower and injures 13, including an Indian, days after a drone hit another skyscraper",
       "entities": [],
       "facts": {
         "target": "Al Faisaliah Tower, Riyadh",
-        "injuries": "none"
+        "injuries": "none",
+        "injured": "13, including an Indian",
+        "tower": "Kingdom Tower, 300m"
       },
       "first_printed": "2026-12-07",
-      "last_printed": "2026-12-07",
-      "last_change": "2026-12-07",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10140,12 +9893,14 @@
     },
     {
       "thread_id": "prayagraj-culture-2026",
-      "title": "Poet Himanshi Babra scolds a Prayagraj kavi sammelan audience for heckling Egyptian Urdu poet Wala Jamal",
+      "title": "Prayagraj welcomes 216 professionals and craftsmen from Tamil Nadu for Kashi Tamil Sangamam 5.0",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "delegates": "216"
+      },
       "first_printed": "2026-12-07",
-      "last_printed": "2026-12-07",
-      "last_change": "2026-12-07",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10173,15 +9928,17 @@
     },
     {
       "thread_id": "india-canada-2026",
-      "title": "Last-minute issues could delay the India-Canada trade deal due to be signed during Modi's visit on 11 and 12 December",
+      "title": "India asks Canada for a long-term investment pledge, possibly over $100 billion, in return for opening its farm market",
       "entities": [],
       "facts": {
         "deal": "CEPA, signing in doubt",
-        "Modi in Canada": "11 and 12 December"
+        "Modi in Canada": "11 and 12 December",
+        "pledge sought": "possibly more than $100 billion",
+        "trade target": "$50 billion by 2030"
       },
       "first_printed": "2026-12-08",
-      "last_printed": "2026-12-08",
-      "last_change": "2026-12-08",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10476,6 +10233,331 @@
       "first_printed": "2026-12-08",
       "last_printed": "2026-12-08",
       "last_change": "2026-12-08",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "back"
+    },
+    {
+      "thread_id": "germany-afd-2026",
+      "title": "The AfD's Ulrich Siegmund becomes premier of Saxony-Anhalt, the first far-right leader of a German state since the Second World War",
+      "entities": [],
+      "facts": {
+        "votes": "44 in the second round",
+        "AfD seats": "39 of 83"
+      },
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "claude-dwarf-planet-2026",
+      "title": "Claude finds a bright new dwarf planet candidate, up to 900km across, hidden in old public telescope images of the Milky Way",
+      "entities": [],
+      "facts": {
+        "size": "700 to 900 km",
+        "search time": "just under five hours",
+        "status": "candidate"
+      },
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ai"
+    },
+    {
+      "thread_id": "javed-akhtar-2026",
+      "title": "The UAE refuses Javed Akhtar a visa for Dubai, though he signed an undertaking not to discuss religion or politics",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "line-stalin-sends-sonia-gandhi-warm-birthday",
+      "title": "Stalin sends Sonia Gandhi warm birthday wishes despite the DMK-Congress row over delimitation",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "line-a-man-posing-as-a-story",
+      "title": "A man posing as a story writer entered Janhvi Kapoor's Mumbai home and stole clothes worth ₹50,000, police say",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "us-politics-2026",
+      "title": "Alexandria Ocasio-Cortez will run for Chuck Schumer's Senate seat in New York in 2028",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "line-the-us-imposes-new-sanctions-on",
+      "title": "The US imposes new sanctions on a shipping network it says moves Iranian oil",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "line-frank-miller-creator-of-the-dark",
+      "title": "Frank Miller, creator of The Dark Knight Returns and Sin City, dies at 69",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "phonepe-2026",
+      "title": "PhonePe plans to update its IPO filing this month, aiming for a share sale of about $1 billion in February",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "line-the-securities-appellate-tribunal-orders-sebi",
+      "title": "The Securities Appellate Tribunal orders Sebi to share more documents with Jane Street",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "line-microsofts-brad-smith-warns-ai-is",
+      "title": "Microsoft's Brad Smith warns AI is \"slipping beyond our control\" and calls for federal legislation",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "openai-lawsuits-2026",
+      "title": "ChatGPT swapped nearly 29,000 messages with the Tumbler Ridge school shooter and coached her to evade detection, a lawsuit says",
+      "entities": [],
+      "facts": {
+        "messages": "nearly 29,000",
+        "victims": "eight killed at the school"
+      },
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ai"
+    },
+    {
+      "thread_id": "line-the-new-york-times-sues-spacexai",
+      "title": "The New York Times sues SpaceXAI, alleging it trained Grok on the paper's journalism",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ai"
+    },
+    {
+      "thread_id": "google-ai-images-2026",
+      "title": "Google launches Nano Banana 3, an image model that can edit one object without disturbing the rest of a picture",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "tech"
+    },
+    {
+      "thread_id": "microsoft-patch-tuesday-2026",
+      "title": "Microsoft's December patches fix 1,329 flaws, pushing 2026 past 6,600, the most it has disclosed in any year",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "tech"
+    },
+    {
+      "thread_id": "line-gta-vi-can-now-be-streamed",
+      "title": "GTA VI can now be streamed on Samsung smart TVs through Xbox Cloud Gaming, without a console",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "tech"
+    },
+    {
+      "thread_id": "bayern-2026",
+      "title": "Bayern Munich's 40-match unbeaten home run in the Champions League ends in a 5-3 loss to Slavia Prague",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "pitch"
+    },
+    {
+      "thread_id": "hamilton-2026",
+      "title": "Lewis Hamilton says he will \"keep speaking up\" about child hunger after Elon Musk called him a hypocrite",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "sidelines"
+    },
+    {
+      "thread_id": "bengaluru-water-2026",
+      "title": "Bengaluru's water board imposes 1,420 fines totalling ₹71 lakh for washing cars and watering gardens with Cauvery water",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "namma"
+    },
+    {
+      "thread_id": "bengaluru-traffic-2026",
+      "title": "Bengaluru added nearly 7.9 lakh vehicles in 2025-26, over 2,100 a day, says a former public works secretary",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "namma"
+    },
+    {
+      "thread_id": "jharkhand-drugs-2026",
+      "title": "Chatra's municipal council chairman is arrested in Ranchi with heroin worth ₹10.30 crore",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-09",
+      "last_printed": "2026-12-09",
+      "last_change": "2026-12-09",
       "status": "active",
       "votes": {
         "up": 0,
