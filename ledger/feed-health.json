@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Written by scripts/pool.mjs. A feed failing 7 days in a row is rested (tried again on Mondays).",
  "resting": [
   "autocar-india",
@@ -10,309 +10,307 @@
  "feeds": {
   "gn-in-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-nation": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-business": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-sports": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-tech": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-us-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-us-business": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-us-tech": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-us-science": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "hindu-national": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ie-india": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ht-india": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ndtv-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "toi-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "scroll": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "pib": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "pib-gnews": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "trai": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bbc-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "guardian-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "aljazeera": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "reuters": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ap": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ht-explainers": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ie-explained": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "rbi-press": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "rbi-notifications": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "rbi-speeches": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "sebi": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "et-wealth": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "mint-money": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "mint-insurance": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bs-pf": {
-   "fails": 6,
-   "last_ok": "2026-12-03",
-   "error": "403 https://www.business-standard.com/rss/finance/personal-finance-10317.rss"
+   "fails": 0,
+   "last_ok": "2026-12-10"
   },
   "et-markets": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "mint-markets": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bs-markets": {
-   "fails": 6,
-   "last_ok": "2026-12-03",
-   "error": "403 https://www.business-standard.com/rss/markets-106.rss"
+   "fails": 0,
+   "last_ok": "2026-12-10"
   },
   "bl-markets": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ndtv-profit": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "marketwatch": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-tax": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-gst": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-cards": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "lfal": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "managing-madrid": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-madrid": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "athletic-madrid": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bbc-football": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "guardian-football": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "espn-fc": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "athletic-football": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "f1-com": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "motorsport-f1": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "the-race": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "racefans": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "sbn-f1": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "athletic-f1": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "fia": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "cricinfo": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "cricinfo-india": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bbc-cricket": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "tennis-majors": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bbc-tennis": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "athletic-tennis": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gsom": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "athletic-warriors": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bbc-sport": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "sportstar": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-indian-sport": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "techmeme": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "verge": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "techcrunch": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gsmarena": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ars": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "restofworld": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "axios": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "autocar-india": {
    "fails": 12,
@@ -321,135 +319,135 @@
   },
   "openai": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "deepmind": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-ai-labs": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "hindu-bengaluru": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "toi-bengaluru": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ht-bengaluru": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-blr-civic": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-ranchi": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-prayagraj": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "variety": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "deadline": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ie-entertainment": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bollywood-hungama": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-ai": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "nyt-tech": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "nyt-science": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "nyt-well": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bbc-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "dw": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "france24": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "abc-intl": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "cbs-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "independent-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "sky-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "hindu-intl": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ie-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ht-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-us-world": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-gb-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "guardian-intl": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "politico-eu": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "hindu-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ie-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "news18-india": {
    "fails": 8,
@@ -458,7 +456,7 @@
   },
   "indiatoday": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "firstpost-india": {
    "fails": 8,
@@ -467,52 +465,51 @@
   },
   "mint-news": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "barandbench": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "et-top": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bs-top": {
-   "fails": 6,
-   "last_ok": "2026-12-03",
-   "error": "403 https://www.business-standard.com/rss/home_page_top_stories.rss"
+   "fails": 0,
+   "last_ok": "2026-12-10"
   },
   "mint-companies": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bl-economy": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "cnbctv18": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "reuters-biz": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-business-search": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "9to5mac": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "9to5google": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "macrumors": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "androidpolice": {
    "fails": 14,
@@ -521,151 +518,151 @@
   },
   "androidauthority": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "engadget": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "wired": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bbc-tech": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "guardian-tech": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "hn": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "theregister": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "zdnet": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "mittr": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "techradar": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gadgets360": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "fonearena": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "beebom": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "inc42": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "medianama": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "bleeping": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "thehackernews": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "krebs": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "google-blog": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "nvidia-blog": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "simonw": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "the-decoder": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "nasa": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "spacecom": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "sciencedaily": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-anthropic": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "saastr": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-saas": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "guardian-sport": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ie-sports": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "ht-cricket": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "autosport-f1": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "thr": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-entertainment": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-science": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-in-health": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "gn-us-sports": {
    "fails": 0,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   }
  }
 }
