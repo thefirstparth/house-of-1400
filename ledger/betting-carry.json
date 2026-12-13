@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "from": "2026-12-11",
+  "date": "2026-12-13",
+  "from": "2026-12-12",
   "carry": [
     {
       "id": "pm:next-french-presidential-election",
@@ -9,54 +9,56 @@
       "reason": "#1 by 24h volume"
     },
     {
-      "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-      "title": "Israel x Iran ceasefire continues through...?",
-      "since": "2026-12-11",
-      "reason": "#2 by 24h volume"
+      "id": "pm:iran-full-airspace-closure-byptptpt-20260625195253028",
+      "title": "Iran full airspace closure by...?",
+      "since": "2026-12-12",
+      "reason": "#3 by 24h volume; By December 15, 2026 moved 30.2 pts since printed"
     },
     {
-      "id": "pm:uefa-champions-league-2027-champion-20260701202025549",
-      "title": "UEFA Champions League: 2027 Champion",
-      "since": "2026-12-09",
+      "id": "pm:venezuela-leader-end-of-2026",
+      "title": "Venezuela leader end of 2026?",
+      "since": "2026-12-12",
       "reason": "#5 by 24h volume"
     },
     {
       "id": "pm:jensen-huang-out-as-nvidia-ceo-again-byptptpt",
       "title": "Jensen Huang out as NVIDIA CEO again by...?",
       "since": "2026-12-02",
-      "reason": "#15 by 24h volume"
+      "reason": "#7 by 24h volume"
+    },
+    {
+      "id": "pm:russia-x-ukraine-ceasefire-by",
+      "title": "Russia x Ukraine Ceasefire by...?",
+      "since": "2026-12-12",
+      "reason": "#13 by 24h volume"
+    },
+    {
+      "id": "pm:which-ai-companies-default-before-2028",
+      "title": "Which AI companies default before 2028?",
+      "since": "2026-12-12",
+      "reason": "Nscale moved 9.0 pts since printed"
     }
   ],
   "dropped": [
     {
-      "id": "pm:next-general-secretary-of-the-chinese-communist-party",
-      "title": "Next General Secretary of the Chinese Communist Party?",
-      "why": "cooled: #28 by volume, moved 0.4 pts"
-    },
-    {
-      "id": "pm:will-the-us-invade-iran-before-2027",
-      "title": "Will the U.S. invade Iran before 2027?",
-      "why": "cooled: #23 by volume, moved 1.0 pts"
-    },
-    {
-      "id": "pm:will-the-iranian-regime-fall-by-the-end-of-2026",
-      "title": "Will the Iranian regime fall before 2027?",
-      "why": "cooled: outside the ranking by volume, moved 0.2 pts"
-    },
-    {
-      "id": "pm:atp-cina-schwaer-2026-12-09",
-      "title": "Next Gen ATP Finals, Group A: Federico Cina vs Joel Schwaerzler",
+      "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "title": "Israel x Iran ceasefire continues through...?",
       "why": "cooled: outside the ranking by volume, moved 0.0 pts"
     },
     {
-      "id": "pm:zuffa-fury-joshu-2026-12-11",
-      "title": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+      "id": "pm:uefa-champions-league-2027-champion-20260701202025549",
+      "title": "UEFA Champions League: 2027 Champion",
+      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
+    },
+    {
+      "id": "pm:jap-gam-fct1-2026-12-12",
+      "title": "Gamba Ōsaka vs. Tōkyō Verdy",
       "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-      "why": "cooled: #24 by volume, moved 4.3 pts"
+      "id": "pm:what-will-gold-gc-hit-by-end-of-december",
+      "title": "What will Gold (GC) hit__ by end of December?",
+      "why": "cooled: outside the ranking by volume, moved 0.2 pts"
     }
   ]
 }
