@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T08:36:21.715Z",
-  "last_edition": "2026-12-18",
+  "last_updated": "2026-12-19T08:36:08.249Z",
+  "last_edition": "2026-12-19",
   "threads": [
     {
       "thread_id": "tata-sons-listing-2026",
@@ -296,7 +296,7 @@
     },
     {
       "thread_id": "bengaluru-metro-2026",
-      "title": "Tejasvi Surya asks BMRCL to extend Namma Metro's 120-minute journey limit and cut its ₹50 overstay penalty",
+      "title": "BMRCL says it will consider a detailed project report for a 37.8km inner ring metro line, but funding is a hurdle",
       "entities": [],
       "facts": {
         "stretch": "7.5 km, Kalena Agrahara to Tavarekere",
@@ -309,11 +309,12 @@
         "trials": "to Pottery Town",
         "pending": "power supply, drainage",
         "Blue Line": "trial runs since 24 November",
-        "limit": "120 minutes"
+        "limit": "120 minutes",
+        "length": "37.8km"
       },
       "first_printed": "2026-10-23",
-      "last_printed": "2026-12-17",
-      "last_change": "2026-12-17",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -571,18 +572,19 @@
     },
     {
       "thread_id": "gba-2026",
-      "title": "The Supreme Court tells Karnataka's election body to stop delaying Bengaluru's civic polls and file a schedule by 16 December",
+      "title": "The GBA holds an e-khata mela today at all 64 revenue offices across Bengaluru's five city corporations",
       "entities": [],
       "facts": {
         "phase two": "about 40 wards",
         "hearing": "9 December",
         "GBA": "ready for polls",
         "wards": "369",
-        "schedule": "due 16 December"
+        "schedule": "due 16 December",
+        "venues": "64 revenue offices"
       },
       "first_printed": "2026-10-31",
-      "last_printed": "2026-12-15",
-      "last_change": "2026-12-15",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -1208,24 +1210,6 @@
       "section": "ledger"
     },
     {
-      "thread_id": "india-asean-2026",
-      "title": "\"Peace, stability and predictability\" is what the world needs, Modi tells the ASEAN, East Asia and Quad summits in Manila",
-      "entities": [],
-      "facts": {
-        "summits": "23rd ASEAN-India, 21st East Asia, 17 November",
-        "Quad": "seventh leaders' summit"
-      },
-      "first_printed": "2026-11-16",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
       "thread_id": "bilkis-bano-2026",
       "title": "The Supreme Court throws out a Bilkis Bano convict's review plea, citing an unexplained delay of 1,431 days",
       "entities": [],
@@ -1271,25 +1255,6 @@
       "section": "videsh"
     },
     {
-      "thread_id": "kulgam-militancy-2026",
-      "title": "Security forces kill LeT militant Lateef Bhat in a Kulgam mosque after he refuses to surrender",
-      "entities": [],
-      "facts": {
-        "age": "22",
-        "reward": "₹15 lakh",
-        "place": "Zangalpora, Kulgam"
-      },
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
       "thread_id": "rahul-gandhi-us-2026",
       "title": "Rahul Gandhi posts a photo of the Shenzhen summit and says a \"compromised PM can never sit at this table\"",
       "entities": [],
@@ -1307,51 +1272,6 @@
       "section": "desh"
     },
     {
-      "thread_id": "line-prince-william-tells-young-people-in",
-      "title": "Prince William tells young people in Mumbai that they are \"the torchbearers of the global movement for change\"",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-india-will-launch-its-first-home",
-      "title": "India will launch its first home-made vaccine against H5N1 bird flu in Bhopal on 20 November",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-jeff-bezos-says-he-was-heavily",
-      "title": "Jeff Bezos says he was \"heavily involved\" in choosing Robert Pattinson as the next James Bond",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
       "thread_id": "us-outages-2026",
       "title": "The White House fires national cyber director Sean Cairncross after weeks of outages across the US",
       "entities": [],
@@ -1367,21 +1287,6 @@
         "down": 0
       },
       "section": "videsh"
-    },
-    {
-      "thread_id": "line-sebis-chief-says-linking-margin-trading",
-      "title": "SEBI's chief says linking margin trading limits to a stock's free float is being considered, but nothing is decided",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ledger"
     },
     {
       "thread_id": "us-chip-controls-2026",
@@ -1402,69 +1307,6 @@
         "down": 0
       },
       "section": "videsh"
-    },
-    {
-      "thread_id": "ai-cyber-2026",
-      "title": "Google says attackers are now using AI to find and exploit software flaws with no human involved",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ai"
-    },
-    {
-      "thread_id": "line-google-widens-access-to-gemini-tasks",
-      "title": "Google widens access to Gemini Tasks, which can call businesses and make purchases for users",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ai"
-    },
-    {
-      "thread_id": "waymo-2026",
-      "title": "Waymo pulls its driverless taxis off freeways across the US after California calls them an imminent hazard",
-      "entities": [],
-      "facts": {
-        "California ban": "from 11 November",
-        "also paused": "Phoenix, Austin, Miami"
-      },
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
-      "thread_id": "line-google-wallet-arrives-on-the-iphone",
-      "title": "Google Wallet arrives on the iPhone in the US, though it cannot be used to tap and pay in shops",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
     },
     {
       "thread_id": "pochettino-man-utd-2026",
@@ -1498,51 +1340,6 @@
       "section": "pitch"
     },
     {
-      "thread_id": "norway-football-2026",
-      "title": "Haaland scores twice, including a last-minute penalty, as Norway come from 2-0 down to win 3-2 in Denmark",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "pitch"
-    },
-    {
-      "thread_id": "brazil-football-2026",
-      "title": "Vinícius Júnior scores a 12-minute hat-trick as Brazil beat Singapore 7-0 in a friendly",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "sidelines"
-    },
-    {
-      "thread_id": "atp-finals-2026",
-      "title": "Zverev beats Shelton 6-2, 7-6 to reach the ATP Finals semi-finals, and Alcaraz plays Medvedev tonight",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "deuce"
-    },
-    {
       "thread_id": "real-madrid-signings-2026",
       "title": "Manchester United are ready to take legal action if JJ Gabriel was illegally approached, ESPN reports",
       "entities": [],
@@ -1560,36 +1357,6 @@
       "section": "pitch"
     },
     {
-      "thread_id": "alonso-2026",
-      "title": "Fernando Alonso will race the Dakar Rally for Aston Martin in January, seven years after his first attempt",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "paddock"
-    },
-    {
-      "thread_id": "girinagar-attack-2026",
-      "title": "A ragpicker is tied up and set on fire in the middle of a road in Bengaluru's Girinagar, and is critical",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "namma"
-    },
-    {
       "thread_id": "rims-land-2026",
       "title": "The ACB raids 11 homes of seven officials arrested in the RIMS land scam, including the Bermo SDO",
       "entities": [],
@@ -1599,21 +1366,6 @@
       "first_printed": "2026-11-18",
       "last_printed": "2026-11-21",
       "last_change": "2026-11-21",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
-    },
-    {
-      "thread_id": "bhushan-bara-2026",
-      "title": "BJP workers protest in Ranchi to demand the arrest of Congress MLA Bhushan Bara, accused of raping a 14-year-old",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-18",
-      "last_printed": "2026-11-18",
-      "last_change": "2026-11-18",
       "status": "active",
       "votes": {
         "up": 0,
@@ -2994,12 +2746,15 @@
     },
     {
       "thread_id": "ai-safety-2026",
-      "title": "OpenAI's chief scientist Jakub Pachocki proposes measuring AI progress by perplexity, so that a speed limit could be set",
+      "title": "Neel Nanda quits Google DeepMind, where he ran interpretability, warning the industry could cause an \"AI Chernobyl\"",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "role": "ran DeepMind's interpretability team for three years",
+        "warning": "an AI Chernobyl"
+      },
       "first_printed": "2026-11-23",
-      "last_printed": "2026-11-23",
-      "last_change": "2026-11-23",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -3685,12 +3440,14 @@
     },
     {
       "thread_id": "india-pakistan-cricket-2026",
-      "title": "Harbhajan Singh asks the ICC and the boards to step in after a run of ugly clashes between young Indian and Pakistani players",
+      "title": "Shoaib Akhtar calls the India-Pakistan players' behaviour at the Under-19 Asia Cup final \"unacceptable\"",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "Shoaib": "behaviour unacceptable"
+      },
       "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -4006,7 +3763,7 @@
     },
     {
       "thread_id": "f1-2026",
-      "title": "Verstappen wipes away tears watching a video of his years with Lambiase, which brought 75 wins and four titles",
+      "title": "Verstappen skips the FIA awards for the second year running, saying after losing the title that \"only one thing counts\"",
       "entities": [],
       "facts": {
         "Russell": "\"quite amusing\"",
@@ -4026,11 +3783,12 @@
         "late run": "five wins in eight races",
         "youngest polesitter": "19y 6m 18d",
         "McLaren": "from July",
-        "partnership": "75 wins, four titles"
+        "partnership": "75 wins, four titles",
+        "video": "34 seconds"
       },
       "first_printed": "2026-11-26",
-      "last_printed": "2026-12-18",
-      "last_change": "2026-12-18",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9184,15 +8942,16 @@
     },
     {
       "thread_id": "india-sl-odis-2026",
-      "title": "Rohit Sharma's 179 levels the series as India beat Sri Lanka by 96 runs in Bengaluru, despite Wellalage's 94",
+      "title": "Rohit Sharma can become the first Indian to score centuries in all three matches of an ODI series in today's decider",
       "entities": [],
       "facts": {
         "result": "India won by 96 runs",
-        "Kohli": "136 off 96 balls"
+        "Kohli": "136 off 96 balls",
+        "record": "first Indian to three hundreds in a series"
       },
       "first_printed": "2026-12-14",
-      "last_printed": "2026-12-17",
-      "last_change": "2026-12-17",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9460,12 +9219,14 @@
     },
     {
       "thread_id": "psl-2026",
-      "title": "The ECB rejects Harry Brook's request to pursue a $10 million multi-year PSL deal with Multan Sultans",
+      "title": "The PSL owner who signed Mitchell Marsh says he would offer Virat Kohli $50 million for three years, all upfront",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "offer": "$50 million over three years"
+      },
       "first_printed": "2026-12-15",
-      "last_printed": "2026-12-15",
-      "last_change": "2026-12-15",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9520,14 +9281,15 @@
     },
     {
       "thread_id": "jharkhand-jobs-protest-2026",
-      "title": "Police detain more than 100 students marching to Morabadi Ground in Ranchi to protest against recruitment exam irregularities",
+      "title": "Detained JPSC-JSSC protesters in Ranchi begin a hunger strike, demanding their unconditional release",
       "entities": [],
       "facts": {
-        "detained": "more than 100 students"
+        "detained": "more than 100 students",
+        "protest": "hunger strike"
       },
       "first_printed": "2026-12-15",
-      "last_printed": "2026-12-18",
-      "last_change": "2026-12-18",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9552,17 +9314,18 @@
     },
     {
       "thread_id": "india-eu-trade-2026",
-      "title": "Goyal hails three trade deals in six days as India and the EU sign theirs in Brussels, after Canada and the US",
+      "title": "India will let EU banks open 15 branches over four years under the free trade agreement signed on 16 December",
       "entities": [],
       "facts": {
         "people covered": "about two billion",
         "market": "nearly $27 trillion",
         "signed": "16 December in Brussels",
-        "deals in six days": "three: Canada, US, EU"
+        "deals in six days": "three: Canada, US, EU",
+        "EU bank branches": "15 over four years"
       },
       "first_printed": "2026-12-16",
-      "last_printed": "2026-12-17",
-      "last_change": "2026-12-17",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9864,17 +9627,19 @@
     },
     {
       "thread_id": "epstein-files-2026",
-      "title": "Congress overrides Trump for the first time in his second term, and the Epstein files bill becomes law",
+      "title": "Attorney General Todd Blanche says he will fight parts of the new Epstein law in court, as accusers sue him over the files",
       "entities": [],
       "facts": {
         "veto": "20 minutes before the deadline",
         "override": "needs two-thirds of each chamber",
         "Senate vote": "98-1",
-        "House vote": "415-5"
+        "House vote": "415-5",
+        "Blanche": "will fight parts of the law in court",
+        "accusers": "sue Blanche"
       },
       "first_printed": "2026-12-17",
-      "last_printed": "2026-12-18",
-      "last_change": "2026-12-18",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10186,15 +9951,16 @@
     },
     {
       "thread_id": "real-madrid-copa-2026",
-      "title": "Endrick says he wants to leave Real Madrid for more playing time, after setting up a goal in the 3-1 win at Ávila",
+      "title": "Real Madrid draw CE Europa, a Barcelona club founded in 1907, in the Copa del Rey last 16",
       "entities": [],
       "facts": {
         "result": "Real Ávila 1-3 Real Madrid",
-        "Endrick": "wants to leave"
+        "Endrick": "wants to leave",
+        "opponent": "CE Europa"
       },
       "first_printed": "2026-12-17",
-      "last_printed": "2026-12-18",
-      "last_change": "2026-12-18",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10219,12 +9985,14 @@
     },
     {
       "thread_id": "jharkhand-politics-2026",
-      "title": "Jharkhand's transport minister Deepak Birua is airlifted to a Mumbai hospital for advanced treatment",
+      "title": "Jharkhand minister Deepak Birua dies of cancer at 58 in Mumbai, and his body is brought back to Ranchi",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "died": "multiple organ failure, aged 58"
+      },
       "first_printed": "2026-12-17",
-      "last_printed": "2026-12-17",
-      "last_change": "2026-12-17",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10540,6 +10308,264 @@
         "down": 0
       },
       "section": "back"
+    },
+    {
+      "thread_id": "us-korea-2026",
+      "title": "Trump threatens to pull US troops out of South Korea unless Seoul pays more and cuts its trade surplus, and says he will meet Kim next year",
+      "entities": [],
+      "facts": {
+        "threat": "troop pullout unless Seoul pays more",
+        "Kim meeting": "sometime next year"
+      },
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "mangione-2026",
+      "title": "Luigi Mangione is sentenced to 35 years in federal prison for killing UnitedHealthcare executive Brian Thompson",
+      "entities": [],
+      "facts": {
+        "sentence": "more than 35 years",
+        "state trial": "still pending"
+      },
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "indian-ocean-security-2026",
+      "title": "The Indian Navy and Mauritius seize 360kg of crystal meth worth about ₹540 crore at sea, Mauritius's biggest ever haul",
+      "entities": [],
+      "facts": {
+        "seized": "360kg of crystal meth",
+        "value": "about ₹540 crore"
+      },
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "punjab-crime-2026",
+      "title": "A minor is arrested in Ghaziabad as one of the two shooters who killed Mohali Congress chief Kamal Kishore Sharma",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "jk-security-2026",
+      "title": "Police bust a terror hideout in a cave near the LoC in Rajouri, and seize a pistol and two grenades",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "line-delhi-police-limit-protests-at-ramlila",
+      "title": "Delhi Police limit protests at Ramlila Maidan to one day, between 10am and 5pm, under a new SOP",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "polymarket-maduro-2026",
+      "title": "A US special forces soldier is convicted of wire fraud over $400,000 in Polymarket bets on the Maduro raid",
+      "entities": [],
+      "facts": {
+        "winnings": "more than $400,000",
+        "verdict": "guilty of wire fraud, acquitted on four counts"
+      },
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "indusind-2026",
+      "title": "The RBI lets Kotak Mahindra Bank buy up to 9.99% of IndusInd Bank, a significant minority stake",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "iran-sanctions-2026",
+      "title": "The US sanctions two Indian firms and three executives for facilitating trade in Iranian petroleum products",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "ai-aviation-2026",
+      "title": "FAA officials are exploring letting AI direct aircraft at high altitudes, with humans stepping in for emergencies",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ledger"
+    },
+    {
+      "thread_id": "google-models-2026",
+      "title": "Google launches Gemini Helium, a lightweight model that replaces Hydrogen, codes up to twice as fast and costs the same",
+      "entities": [],
+      "facts": {
+        "index score": "55, five points above Hydrogen",
+        "price": "unchanged"
+      },
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "ai"
+    },
+    {
+      "thread_id": "space-science-2026",
+      "title": "Astronomers find methanimine, a precursor of amino acids and DNA bases, in the upper atmosphere of Saturn's moon Titan",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "tech"
+    },
+    {
+      "thread_id": "games-2026",
+      "title": "IO Interactive confirms a sequel to 007 First Light, which has sold five million copies",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "tech"
+    },
+    {
+      "thread_id": "mls-2026",
+      "title": "Vancouver Whitecaps win their first MLS Cup, beating New England 1-0, as fans plead with owners to keep the club in the city",
+      "entities": [],
+      "facts": {
+        "score": "Whitecaps 1-0 Revolution",
+        "crowd": "54,620"
+      },
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "pitch"
+    },
+    {
+      "thread_id": "man-united-2026",
+      "title": "Pochettino says Manchester United, 19th, do not need to spend up to £300m in January to stay up",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "pitch"
+    },
+    {
+      "thread_id": "line-real-madrid-will-pay-manchester-united",
+      "title": "Real Madrid will pay Manchester United far more than the €350,000 training fee for 16-year-old JJ Gabriel, The Athletic reports",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-19",
+      "last_printed": "2026-12-19",
+      "last_change": "2026-12-19",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "madrid"
     }
   ]
 }
