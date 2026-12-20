@@ -1,20 +1,8 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "Cricbuzz",
-  "checked_at": "2026-12-19T08:32:23.331Z",
+  "checked_at": "2026-12-20T08:32:07.074Z",
   "matches": [
-    {
-      "desc": "3rd ODI",
-      "format": "ODI",
-      "series": "Sri Lanka tour of India, 2026",
-      "opponent": "Sri Lanka",
-      "start": "2026-12-19T08:30:00.000Z",
-      "ist": "Sat 19 Dec, 14:00",
-      "time_announced": true,
-      "ground": "Narendra Modi Stadium",
-      "city": "Ahmedabad",
-      "url": "https://www.cricbuzz.com/live-cricket-scores/151635"
-    },
     {
       "desc": "1st T20I",
       "format": "T20",
@@ -212,13 +200,8 @@
     {
       "name": "Sri Lanka tour of India, 2026",
       "opponent": "Sri Lanka",
-      "from": "2026-12-19",
+      "from": "2026-12-22",
       "parts": [
-        {
-          "format": "ODI",
-          "total": 3,
-          "played": 2
-        },
         {
           "format": "T20",
           "total": 3,
