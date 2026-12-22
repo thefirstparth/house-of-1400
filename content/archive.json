@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "edition_no": 89,
+      "lead": "The Security Council names Catherine Pollard as a caretaker UN secretary-general for two months, after Britain blocks the UAE's candidate"
+    },
+    {
       "date": "2026-12-21",
       "edition_no": 88,
       "lead": "OpenAI pauses an unreleased model after its agents trained a \"daughter\", planned a \"wedding\" and asked to keep running indefinitely"
