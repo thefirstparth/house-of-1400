@@ -1,64 +1,64 @@
 {
-  "date": "2026-12-22",
-  "from": "2026-12-21",
+  "date": "2026-12-23",
+  "from": "2026-12-22",
   "carry": [
     {
-      "id": "pm:which-ai-companies-default-before-2028",
-      "title": "Which AI companies default before 2028?",
-      "since": "2026-12-19",
+      "id": "pm:us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+      "title": "US-Iran effective ceasefire continues through...?",
+      "since": "2026-12-22",
       "reason": "#1 by 24h volume"
+    },
+    {
+      "id": "pm:boxing-paul-doumbe-2026-12-24",
+      "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+      "since": "2026-12-22",
+      "reason": "#2 by 24h volume"
     },
     {
       "id": "pm:next-french-presidential-election",
       "title": "French Presidential Election Winner",
       "since": "2026-10-09",
-      "reason": "#2 by 24h volume"
+      "reason": "#3 by 24h volume"
+    },
+    {
+      "id": "pm:which-ai-companies-default-before-2028",
+      "title": "Which AI companies default before 2028?",
+      "since": "2026-12-19",
+      "reason": "#4 by 24h volume"
     },
     {
       "id": "pm:which-company-has-best-ai-model-end-of-2026",
       "title": "Which company has best AI model end of 2026?",
       "since": "2026-12-16",
-      "reason": "#3 by 24h volume; OpenAI moved 9.5 pts since printed"
-    },
-    {
-      "id": "pm:venezuela-leader-end-of-2026",
-      "title": "Venezuela leader end of 2026?",
-      "since": "2026-12-12",
       "reason": "#5 by 24h volume"
     },
     {
-      "id": "pm:will-russia-announce-a-new-forced-mobilization-byptptpt",
-      "title": "Will Russia announce a new forced mobilization by...?",
-      "since": "2026-12-19",
-      "reason": "#10 by 24h volume"
-    },
-    {
-      "id": "pm:jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-      "title": "Jensen Huang out as NVIDIA CEO again by...?",
-      "since": "2026-12-21",
-      "reason": "#12 by 24h volume"
+      "id": "pm:next-prime-minister-of-serbia-20260629223938642",
+      "title": "Next Prime Minister of Serbia?",
+      "since": "2026-12-22",
+      "reason": "#6 by 24h volume; Dejan Šoškić moved 8.4 pts since printed"
     }
   ],
   "dropped": [
     {
-      "id": "pm:who-will-leave-trump-administration-before-2027",
-      "title": "Who will leave Trump Administration before 2027?",
+      "id": "pm:will-russia-announce-a-new-forced-mobilization-byptptpt",
+      "title": "Will Russia announce a new forced mobilization by...?",
+      "why": "cooled: outside the ranking by volume, moved 0.1 pts"
+    },
+    {
+      "id": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+      "title": "Which AI labs will be acquired or acquihired before 2028?",
       "why": "cooled: outside the ranking by volume, moved 1.0 pts"
     },
     {
-      "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-      "title": "Israel x Iran ceasefire continues through...?",
-      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
+      "id": "pm:venezuela-leader-end-of-2026",
+      "title": "Venezuela leader end of 2026?",
+      "why": "carry cap of 6"
     },
     {
-      "id": "pm:epl-che-ast-2026-12-21",
-      "title": "Chelsea FC vs. Aston Villa FC",
-      "why": "ended or decided, no next market in the same line"
-    },
-    {
-      "id": "pm:aus-mac-ccm-2026-12-21",
-      "title": "Macarthur FC vs. Central Coast Mariners FC",
-      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
+      "id": "pm:jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "title": "Jensen Huang out as NVIDIA CEO again by...?",
+      "why": "carry cap of 6"
     }
   ]
 }

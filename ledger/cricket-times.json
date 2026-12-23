@@ -1,20 +1,8 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "Cricbuzz",
-  "checked_at": "2026-12-22T08:32:26.800Z",
+  "checked_at": "2026-12-23T08:32:25.525Z",
   "matches": [
-    {
-      "desc": "1st T20I",
-      "format": "T20",
-      "series": "Sri Lanka tour of India, 2026",
-      "opponent": "Sri Lanka",
-      "start": "2026-12-22T13:30:00.000Z",
-      "ist": "Tue 22 Dec, 19:00",
-      "time_announced": true,
-      "ground": "Niranjan Shah Stadium, Khandheri",
-      "city": "Rajkot",
-      "url": "https://www.cricbuzz.com/live-cricket-scores/151646"
-    },
     {
       "desc": "2nd T20I",
       "format": "T20",
@@ -200,12 +188,12 @@
     {
       "name": "Sri Lanka tour of India, 2026",
       "opponent": "Sri Lanka",
-      "from": "2026-12-22",
+      "from": "2026-12-24",
       "parts": [
         {
           "format": "T20",
           "total": 3,
-          "played": 0
+          "played": 1
         }
       ],
       "now": true
