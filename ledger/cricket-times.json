@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "Cricbuzz",
-  "checked_at": "2026-12-23T08:32:25.525Z",
+  "checked_at": "2026-12-24T08:32:29.689Z",
   "matches": [
     {
       "desc": "2nd T20I",
@@ -206,6 +206,19 @@
         {
           "format": "ODI",
           "total": 3,
+          "played": 0
+        }
+      ],
+      "now": true
+    },
+    {
+      "name": "Australia tour of India, 2027",
+      "opponent": "Australia",
+      "from": "2027-01-21",
+      "parts": [
+        {
+          "format": "TEST",
+          "total": 5,
           "played": 0
         }
       ],
