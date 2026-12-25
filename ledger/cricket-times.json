@@ -1,20 +1,8 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "source": "Cricbuzz",
-  "checked_at": "2026-12-24T08:32:29.689Z",
+  "checked_at": "2026-12-25T08:32:23.520Z",
   "matches": [
-    {
-      "desc": "2nd T20I",
-      "format": "T20",
-      "series": "Sri Lanka tour of India, 2026",
-      "opponent": "Sri Lanka",
-      "start": "2026-12-24T13:30:00.000Z",
-      "ist": "Thu 24 Dec, 19:00",
-      "time_announced": true,
-      "ground": "Barabati Stadium",
-      "city": "Cuttack",
-      "url": "https://www.cricbuzz.com/live-cricket-scores/151657"
-    },
     {
       "desc": "3rd T20I",
       "format": "T20",
@@ -188,12 +176,12 @@
     {
       "name": "Sri Lanka tour of India, 2026",
       "opponent": "Sri Lanka",
-      "from": "2026-12-24",
+      "from": "2026-12-27",
       "parts": [
         {
           "format": "T20",
           "total": 3,
-          "played": 1
+          "played": 2
         }
       ],
       "now": true
