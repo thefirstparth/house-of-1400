@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "from": "2026-12-24",
+  "date": "2026-12-26",
+  "from": "2026-12-25",
   "carry": [
     {
       "id": "pm:next-french-presidential-election",
@@ -9,55 +9,55 @@
       "reason": "#1 by 24h volume"
     },
     {
-      "id": "pm:which-company-has-best-ai-model-end-of-2026",
-      "title": "Which company has best AI model end of 2026?",
-      "since": "2026-12-16",
-      "reason": "#2 by 24h volume; OpenAI moved 12.2 pts since printed"
-    },
-    {
       "id": "pm:us-strike-on-cuba-by",
-      "title": "US military action against Cuba by...?",
+      "title": "US strike on Cuba by...?",
       "since": "2026-12-24",
-      "reason": "#4 by 24h volume"
+      "reason": "#3 by 24h volume; Yes moved 7.1 pts since printed"
     },
     {
       "id": "pm:us-iran-effective-ceasefire-continues-throughptptpt-20261130",
       "title": "US-Iran effective ceasefire continues through...?",
       "since": "2026-12-22",
-      "reason": "#5 by 24h volume; Through December 31, 2026 moved 8.0 pts since printed"
+      "reason": "#5 by 24h volume"
     },
     {
       "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20261126",
       "title": "Israel x Iran ceasefire continues through...?",
       "since": "2026-12-23",
-      "reason": "#9 by 24h volume"
+      "reason": "#7 by 24h volume"
     },
     {
       "id": "pm:russia-x-ukraine-ceasefire-by",
       "title": "Russia x Ukraine Ceasefire by...?",
       "since": "2026-12-24",
+      "reason": "#10 by 24h volume"
+    },
+    {
+      "id": "pm:which-company-has-best-ai-model-end-of-2026",
+      "title": "Which company has best AI model end of 2026?",
+      "since": "2026-12-16",
       "reason": "#12 by 24h volume"
     }
   ],
   "dropped": [
     {
-      "id": "pm:which-ai-companies-default-before-2028",
-      "title": "Which AI companies default before 2028?",
-      "why": "cooled: #29 by volume, moved 0.0 pts"
+      "id": "pm:jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "title": "Jensen Huang out as NVIDIA CEO again by...?",
+      "why": "cooled: #30 by volume, moved 0.2 pts"
     },
     {
-      "id": "pm:boxing-paul-doumbe-2026-12-24",
-      "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-      "why": "ended or decided, no next market in the same line"
+      "id": "pm:bkkbl-seo-seo2-2026-12-25",
+      "title": "Seoul Knights vs. Seoul Thunders",
+      "why": "cooled: outside the ranking by volume, moved 4.0 pts"
     },
     {
-      "id": "pm:itf-chaudh1-bednar1-2026-12-24",
-      "title": "W35 Pune: Vaidehee Chaudhari vs Zuzanna Bednarz",
-      "why": "ended or decided, no next market in the same line"
+      "id": "pm:russia-military-action-against-eu-country-byptptpt",
+      "title": "Russia military action against EU country by...?",
+      "why": "carry cap of 6"
     },
     {
-      "id": "pm:b300-average-rental-price-in-january-2027",
-      "title": "B300 average rental price in January 2027?",
+      "id": "pm:bkkbl-lg-goy-2026-12-27",
+      "title": "LG Sakers vs. Goyang",
       "why": "carry cap of 6"
     }
   ]

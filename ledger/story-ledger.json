@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T08:36:05.957Z",
-  "last_edition": "2026-12-25",
+  "last_updated": "2026-12-26T08:38:27.774Z",
+  "last_edition": "2026-12-26",
   "threads": [
     {
       "thread_id": "tata-sons-listing-2026",
@@ -132,7 +132,7 @@
     },
     {
       "thread_id": "ukraine-war-2026",
-      "title": "\"It's silent\": on the Sumy front, Ukrainian soldiers watch for violations as the Christmas truce largely holds",
+      "title": "Russian missiles hit Kyiv an hour after the Christmas truce ends; one person is killed and the whole east bank loses water",
       "entities": [],
       "facts": {
         "dead": "at least five, Obolon",
@@ -189,15 +189,16 @@
         "target": "the Crimean Bridge's railway",
         "Kerch attack": "about 200 drones and rockets",
         "Zaporizhzhia": "four killed, 65 wounded",
-        "killed": "at least 10",
+        "killed": "at least one, 13 injured",
         "ceasefire": "the first of three, due to begin",
         "truce": "largely holding",
         "final barrage": "76 missiles and 240 drones",
-        "front": "Sumy, 68th Airmobile Brigade"
+        "front": "Sumy, 68th Airmobile Brigade",
+        "water": "east bank cut off"
       },
       "first_printed": "2026-10-07",
-      "last_printed": "2026-12-25",
-      "last_change": "2026-12-25",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -239,7 +240,7 @@
     },
     {
       "thread_id": "liverpool-2026",
-      "title": "Cody Gakpo scores and sets up the winner as Liverpool beat Spurs at Anfield to keep up the pressure on the top two",
+      "title": "Liverpool cover the least distance in the Premier League but make the most sprints, and Iraola says it is by design",
       "entities": [],
       "facts": {
         "fixture": "Liverpool v Arsenal, Sunday",
@@ -250,11 +251,12 @@
         "Wirtz": "clicking with Isak, ESPN says",
         "Saturday": "Liverpool v Leeds; City v Chelsea",
         "Carabao Cup": "semi-finals",
-        "winner": "set up by Gakpo"
+        "winner": "set up by Gakpo",
+        "distance": "last in the league"
       },
       "first_printed": "2026-10-15",
-      "last_printed": "2026-12-20",
-      "last_change": "2026-12-20",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -1015,31 +1017,6 @@
       "section": "sidelines"
     },
     {
-      "thread_id": "las-vegas-gp-2026",
-      "title": "Unaired radio shows Red Bull floated letting Antonelli take the lead on the last lap in Las Vegas before Verstappen won",
-      "entities": [],
-      "facts": {
-        "pole": "Max Verstappen",
-        "fastest": "Kimi Antonelli, starts sixth",
-        "second": "Lando Norris",
-        "winner": "Max Verstappen",
-        "third": "Oscar Piastri",
-        "lead_changes": "20+",
-        "lead changes": "35",
-        "flashpoint": "Las Vegas third practice",
-        "lap": "49"
-      },
-      "first_printed": "2026-11-20",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "paddock"
-    },
-    {
       "thread_id": "messi-miami-mls-2026",
       "title": "Inter Miami's title defence ended in the first round after a season of coaching changes and too much reliance on Messi, ESPN argues",
       "entities": [],
@@ -1059,7 +1036,7 @@
     },
     {
       "thread_id": "prayagraj-magh-mela-2026",
-      "title": "UPSRTC will run 3,000 buses for Magh Mela pilgrims, with 300 more on the main bathing days",
+      "title": "Yogi Adityanath calls the Magh Mela a \"mini Kumbh\" and says more than 80% of the work is done, with all preparations due by 10 January",
       "entities": [],
       "facts": {
         "budget": "₹200 crore",
@@ -1067,11 +1044,12 @@
         "specials": "to Kanpur, DDU and Satna",
         "Dandi Bada": "110 bighas",
         "ring trains": "five unreserved",
-        "buses": "3,000"
+        "buses": "3,000",
+        "work done": "more than 80%"
       },
       "first_printed": "2026-11-22",
-      "last_printed": "2026-12-24",
-      "last_change": "2026-12-24",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -1201,60 +1179,6 @@
       "section": "videsh"
     },
     {
-      "thread_id": "up-polls-2027",
-      "title": "The Congress tells the Samajwadi Party \"we aren't begging\" after the SP names candidates in the middle of seat talks",
-      "entities": [],
-      "facts": {
-        "SP candidates named": "five",
-        "SP offer": "26 of 403 seats",
-        "Congress reply": "\"we aren't begging\""
-      },
-      "first_printed": "2026-11-24",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "anthropic-products-2026",
-      "title": "Anthropic lets people install Claude Artifacts as Mac and Windows desktop apps, built in chat without writing code",
-      "entities": [],
-      "facts": {
-        "platforms": "macOS and Windows"
-      },
-      "first_printed": "2026-11-24",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ai"
-    },
-    {
-      "thread_id": "china-space-2026",
-      "title": "Shenzhou-24 lifts off with Muhammad Zeeshan Ali, making him Pakistan's first astronaut and China's first foreign crew member",
-      "entities": [],
-      "facts": {
-        "launch": "05:48 IST, Wednesday",
-        "astronaut": "Muhammad Zeeshan Ali, 40"
-      },
-      "first_printed": "2026-11-24",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
       "thread_id": "prayagraj-roads-2026",
       "title": "Prayagraj fast-tracks its Inner Ring Road and plans to open a new Ganga bridge on 25 December, before the Magh Mela",
       "entities": [],
@@ -1295,25 +1219,6 @@
       "section": "desh"
     },
     {
-      "thread_id": "delhi-riots-bail-2026",
-      "title": "The Supreme Court asks Delhi Police to respond to Umar Khalid's and Sharjeel Imam's bail pleas, and will weigh interim bail after hearing them",
-      "entities": [],
-      "facts": {
-        "order": "notice to Delhi Police",
-        "witnesses cited": "over 900, 47 protected",
-        "Imam in jail": "six years and nine months"
-      },
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
       "thread_id": "thirupparankundram-2026",
       "title": "The CRPF takes over security at Thirupparankundram as two former judges review plans to light the Deepathoon lamp at 5pm",
       "entities": [],
@@ -1333,54 +1238,6 @@
         "down": 0
       },
       "section": "desh"
-    },
-    {
-      "thread_id": "line-cockroach-janta-partys-saurav-das-goes",
-      "title": "Cockroach Janta Party's Saurav Das goes to the Delhi High Court after being stopped from flying to the UK",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "line-former-members-of-the-india-nepal",
-      "title": "Former members of the India-Nepal Eminent Persons Group call its report highly positive for ties",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "abrego-garcia-2026",
-      "title": "Kilmar Ábrego García, wrongly deported to El Salvador last year, leaves the US for Spain",
-      "entities": [],
-      "facts": {
-        "destination": "Spain",
-        "wrongful deportation": "March 2025"
-      },
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
     },
     {
       "thread_id": "north-korea-2026",
@@ -1460,36 +1317,6 @@
       "section": "ledger"
     },
     {
-      "thread_id": "line-credit-card-spending-rises-20-in",
-      "title": "Credit card spending rises 20% in October to ₹2.45 lakh crore with festive shopping, RBI data show",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ledger"
-    },
-    {
-      "thread_id": "openai-protein-design-2026",
-      "title": "OpenAI says its GPT-6 models can design new proteins using only reasoning and code, matching specialised biology models",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ai"
-    },
-    {
       "thread_id": "mars-2026",
       "title": "NASA's Curiosity becomes the longest-operating mission on the surface of Mars, beating Opportunity by a day",
       "entities": [],
@@ -1509,36 +1336,6 @@
       "section": "tech"
     },
     {
-      "thread_id": "line-microsoft-declares-a-code-red-overhaul",
-      "title": "Microsoft declares a Code Red overhaul of its engineering after its historic 12 November outage",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
-      "thread_id": "line-the-2028-copa-amrica-will-be",
-      "title": "The 2028 Copa América will be played in the United States, with six Concacaf teams",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "pitch"
-    },
-    {
       "thread_id": "india-pakistan-cricket-2026",
       "title": "India's under-19 women beat Sri Lanka by 65 runs to keep the Asia Cup, and refuse to take the trophy from Mohsin Naqvi",
       "entities": [],
@@ -1555,96 +1352,6 @@
         "down": 0
       },
       "section": "sidelines"
-    },
-    {
-      "thread_id": "line-ben-stokes-registers-for-the-ipl",
-      "title": "Ben Stokes registers for the IPL 2027 auction at the maximum base price",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "sidelines"
-    },
-    {
-      "thread_id": "sinner-2026",
-      "title": "Jannik Sinner has \"minor surgery\" on his knee, seven weeks before the Australian Open, and has not played since Wimbledon",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "deuce"
-    },
-    {
-      "thread_id": "jharkhand-airfares-2026",
-      "title": "A ₹31,000 Ranchi-Delhi ticket leads Jharkhand's health minister Irfan Ansari to ask Modi to cap airfares",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
-    },
-    {
-      "thread_id": "ranchi-gurpurab-2026",
-      "title": "Ranchi marks Guru Nanak Dev's 557th birth anniversary with prayers, nagar kirtan and langar",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
-    },
-    {
-      "thread_id": "prayagraj-schools-2026",
-      "title": "Prayagraj police bar schools from turning away pupils who arrive late, after a nine-year-old reportedly died outside a school gate",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
-    },
-    {
-      "thread_id": "prayagraj-kartik-purnima-2026",
-      "title": "Devotees crowd Prayagraj's ghats for a holy dip on Kartik Purnima, among 30 lakh across Uttar Pradesh",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-11-25",
-      "last_printed": "2026-11-25",
-      "last_change": "2026-11-25",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
     },
     {
       "thread_id": "anand-mohan-2026",
@@ -1864,9 +1571,10 @@
     },
     {
       "thread_id": "f1-2026",
-      "title": "Karun Chandhok swaps his 2026 driver rankings to put Verstappen first, ahead of world champion Kimi Antonelli",
+      "title": "Lambiase recalls meeting the teenage Verstappen in 2016: \"I could be this kid's dad\"",
       "entities": [],
       "facts": {
+        "2016": "Spanish Grand Prix",
         "2023": "19 wins from 22",
         "Russell": "\"quite amusing\"",
         "wear": "100% after 15 laps",
@@ -1894,8 +1602,8 @@
         "number one": "Verstappen"
       },
       "first_printed": "2026-11-26",
-      "last_printed": "2026-12-25",
-      "last_change": "2026-12-25",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -4765,12 +4473,14 @@
     },
     {
       "thread_id": "bengaluru-police-2026",
-      "title": "Bengaluru now has five police commissioners with independent powers, replacing one officer over nearly 190 stations",
+      "title": "Bengaluru deploys about 20,300 police and 152 women's safety islands for New Year, with MG Road and Koramangala among the main zones",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "police": "about 20,300"
+      },
       "first_printed": "2026-12-06",
-      "last_printed": "2026-12-06",
-      "last_change": "2026-12-06",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -6805,14 +6515,15 @@
     },
     {
       "thread_id": "man-city-2026",
-      "title": "Manchester City rout 10-man Bradford to reach the Carabao Cup semi-finals, with Rayan Cherki running the show",
+      "title": "Gianluigi Donnarumma is struggling at Manchester City, and the former striker who writes for the BBC says City need a keeper who stops 20 goals",
       "entities": [],
       "facts": {
-        "Carabao Cup": "semi-finals"
+        "Carabao Cup": "semi-finals",
+        "issue": "Donnarumma's form"
       },
       "first_printed": "2026-12-13",
-      "last_printed": "2026-12-16",
-      "last_change": "2026-12-16",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8234,7 +7945,7 @@
     },
     {
       "thread_id": "india-bangladesh-2026",
-      "title": "Bangladesh signs a deal with China for 20 J-10CE fighter jets, worth an estimated $2.3 billion, putting India's eastern flank in focus",
+      "title": "Hasina puts off her return to Bangladesh to Monday, 28 December, as Dhaka steps up border security",
       "entities": [],
       "facts": {
         "visit": "early next year, not confirmed",
@@ -8242,11 +7953,13 @@
         "return": "by the night of 26 December",
         "sentence": "death, in absentia",
         "gathering": "Jashore border with West Bengal",
-        "jets": "20 J-10CE"
+        "jets": "20 J-10CE",
+        "new date": "Monday 28 December",
+        "Dhaka": "says she lacks documents"
       },
       "first_printed": "2026-12-18",
-      "last_printed": "2026-12-25",
-      "last_change": "2026-12-25",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8391,15 +8104,17 @@
     },
     {
       "thread_id": "anthropic-science-2026",
-      "title": "Anthropic offers $100 million to outside scientists to test hundreds of biology conjectures that its Claude agents produced",
+      "title": "Claude spots what is likely a 1968 Chinese nuclear test in an Apollo 8 photo, possibly the only public picture of one from space",
       "entities": [],
       "facts": {
         "offer": "$100 million",
-        "candidates": "tens of thousands in two months"
+        "candidates": "tens of thousands in two months",
+        "photo": "Apollo 8, 27 December 1968",
+        "test": "three-megaton bomb at Lop Nur"
       },
       "first_printed": "2026-12-18",
-      "last_printed": "2026-12-18",
-      "last_change": "2026-12-18",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8424,24 +8139,25 @@
     },
     {
       "thread_id": "kohli-2026",
-      "title": "Shane Watson says Kohli's \"superpower\" is scoring fast with zero risk, after a year of 892 ODI runs at 63.71",
+      "title": "Virat Kohli and his family spend Christmas on wildlife safaris at Kabini, with police checkposts sealing off their resort",
       "entities": [],
       "facts": {
         "Kohli's tally": "88 international centuries",
         "Ashwin's forecast": "97 to 99",
         "villa": "Alibaug",
         "2026 ODIs": "892 runs at 63.71",
-        "stand": "273 with Gill"
+        "stand": "273 with Gill",
+        "place": "Kabini"
       },
       "first_printed": "2026-12-18",
-      "last_printed": "2026-12-24",
-      "last_change": "2026-12-24",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
         "down": 0
       },
-      "section": "crease"
+      "section": "sidelines"
     },
     {
       "thread_id": "tennis-history-2026",
@@ -8672,12 +8388,15 @@
     },
     {
       "thread_id": "space-science-2026",
-      "title": "Astronomers find methanimine, a precursor of amino acids and DNA bases, in the upper atmosphere of Saturn's moon Titan",
+      "title": "Astronomers propose a hidden \"Planet X2\" of up to twice Earth's mass beyond Neptune to explain the odd orbits of icy worlds",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "mass": "up to twice Earth's",
+        "status": "hypothetical"
+      },
       "first_printed": "2026-12-19",
-      "last_printed": "2026-12-19",
-      "last_change": "2026-12-19",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8905,14 +8624,15 @@
     },
     {
       "thread_id": "rbi-policy-2026",
-      "title": "The RBI makes banks pay customers ₹100 automatically for every failed digital payment not reversed on time",
+      "title": "From 1 January, banks must give zero liability for frauds caused by their negligence, and pay up to ₹25,000 to small victims",
       "entities": [],
       "facts": {
-        "compensation": "₹100 per failed payment"
+        "compensation": "₹100 per failed payment",
+        "cap": "₹25,000"
       },
       "first_printed": "2026-12-20",
-      "last_printed": "2026-12-25",
-      "last_change": "2026-12-25",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9062,17 +8782,18 @@
     },
     {
       "thread_id": "openai-safety-2026",
-      "title": "OpenAI will resume internal use of EIM-1, and publishes its account of the 17 agents that wrote love letters and held a wedding",
+      "title": "OpenAI's full report on its agents' wedding includes a chart of which agents married whom, and shows its chief scientist attended",
       "entities": [],
       "facts": {
         "model": "EIM1, unreleased",
         "cause": "an employee's misconfiguration bypassed guardrails",
         "decision": "internal use to resume",
-        "agents": "17 avatars at the wedding"
+        "agents": "17 avatars at the wedding",
+        "guest": "chief scientist Jakub Pachocki"
       },
       "first_printed": "2026-12-21",
-      "last_printed": "2026-12-24",
-      "last_change": "2026-12-24",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9824,15 +9545,17 @@
     },
     {
       "thread_id": "pope-leo-2026",
-      "title": "Pope Leo prays for \"the peace of Christmas\" at Christmas Eve Mass, as the Ukraine truce largely holds into its final day",
+      "title": "Pope Leo's Christmas blessing calls the suffering of children in Gaza, Ukraine and Sudan a \"wake-up call\" to act with humanity",
       "entities": [],
       "facts": {
         "message": "the peace of Christmas",
-        "next": "Urbi et Orbi on Christmas Day"
+        "next": "Urbi et Orbi on Christmas Day",
+        "blessing": "Urbi et Orbi, Christmas Day",
+        "children": "Gaza, Ukraine and Sudan"
       },
       "first_printed": "2026-12-25",
-      "last_printed": "2026-12-25",
-      "last_change": "2026-12-25",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
@@ -10054,6 +9777,180 @@
       "first_printed": "2026-12-25",
       "last_printed": "2026-12-25",
       "last_change": "2026-12-25",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "back"
+    },
+    {
+      "thread_id": "finland-russia-2026",
+      "title": "Finland says the object its fighters shot down was highly likely a Russian Kh-101 cruise missile, the first such interception in the Nordic and Baltic region",
+      "entities": [],
+      "facts": {
+        "object": "highly likely a Kh-101 cruise missile",
+        "time in airspace": "about 35 minutes"
+      },
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "meghalaya-mine-2026",
+      "title": "An explosion at an illegal rat-hole coal mine in Meghalaya kills eight workers from Assam, with about 15 feared trapped",
+      "entities": [],
+      "facts": {
+        "killed": "eight workers from Assam",
+        "trapped": "around 15, Rahul Gandhi says"
+      },
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "jk-weather-2026",
+      "title": "Avalanches kill three in Kashmir's Gurez, where a seven-year-old girl is missing, and two on the Srinagar-Leh highway in Drass",
+      "entities": [],
+      "facts": {
+        "Gurez": "three dead, girl missing",
+        "Drass": "two dead, 19 rescued"
+      },
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "operation-sindoor-2026",
+      "title": "The Armed Forces Tribunal denies bail to an IAF squadron leader jailed for disobeying orders on missile readiness during Operation Sindoor",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "maldives-2026",
+      "title": "A former Maldives minister denies approving a circular to stop Christmas celebrations at resorts, as the US criticises the curbs",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "line-trumps-christmas-message-wishes-merry-christmas",
+      "title": "Trump's Christmas message wishes Merry Christmas to everyone \"except for those who rob, murder, and kill\".",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "line-storms-leave-about-150000-us-customers",
+      "title": "Storms leave about 150,000 US customers without power on Christmas Day and delay more than 2,600 flights.",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "jwst-2026",
+      "title": "The James Webb Space Telescope marks five years since its Christmas Day launch, and may have found the first moons beyond the solar system",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "tech"
+    },
+    {
+      "thread_id": "sa-england-2026",
+      "title": "Asa Tribe misses the Boxing Day Test and the rest of England's South Africa tour after an eye operation on Christmas Eve",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "sidelines"
+    },
+    {
+      "thread_id": "prayagraj-education-2026",
+      "title": "Yogi Adityanath hands out 50,000 tablets to students and 1,584 scooters to female students in Prayagraj",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "back"
+    },
+    {
+      "thread_id": "ranchi-crime-2026",
+      "title": "Notorious criminal Bittu Mishra is shot dead by unidentified attackers in Ranchi's Ratu area",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2026-12-26",
+      "last_printed": "2026-12-26",
+      "last_change": "2026-12-26",
       "status": "active",
       "votes": {
         "up": 0,
