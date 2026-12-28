@@ -1,20 +1,8 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "source": "Cricbuzz",
-  "checked_at": "2026-12-27T08:32:13.799Z",
+  "checked_at": "2026-12-28T08:32:12.701Z",
   "matches": [
-    {
-      "desc": "3rd T20I",
-      "format": "T20",
-      "series": "Sri Lanka tour of India, 2026",
-      "opponent": "Sri Lanka",
-      "start": "2026-12-27T13:30:00.000Z",
-      "ist": "Sun 27 Dec, 19:00",
-      "time_announced": true,
-      "ground": "Maharashtra Cricket Association Stadium",
-      "city": "Pune",
-      "url": "https://www.cricbuzz.com/live-cricket-scores/151668"
-    },
     {
       "desc": "1st ODI",
       "format": "ODI",
@@ -173,19 +161,6 @@
     }
   ],
   "series": [
-    {
-      "name": "Sri Lanka tour of India, 2026",
-      "opponent": "Sri Lanka",
-      "from": "2026-12-27",
-      "parts": [
-        {
-          "format": "T20",
-          "total": 3,
-          "played": 2
-        }
-      ],
-      "now": true
-    },
     {
       "name": "Zimbabwe tour of India, 2027",
       "opponent": "Zimbabwe",
