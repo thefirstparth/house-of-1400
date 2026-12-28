@@ -1,14 +1,10 @@
 /* ================================================================ THE NEW LOOK, ON TRIAL (/?trial, 27 Nov 2026)
    Every rule under html.look-trial (v2/trial.js explains the picks). It sits on the Glass look, light only. */
 
-/* ---------- (1) the faces: Newsreader for reading and headlines, Schibsted Grotesk for labels, figures and the bar.
-   The page's own font tokens are redefined, so every rule that already reads them follows. ---------- */
+/* ---------- (1) the faces: rolled back to the Glass faces on 28 Dec 2026 (Parth: "roll back the font to the old one
+   for now and keep everything as it is"): Source Serif 4 for reading, Newsreader for headlines, Libre Franklin for
+   labels and figures, the blackletter "The". The trial keeps its own reading size. ---------- */
 html.look-trial:root,html.look-trial:root[data-theme]{
-  --serif:"Newsreader","Source Serif 4",Georgia,serif;
-  --hl:"Newsreader","Source Serif 4",Georgia,serif;
-  --sans:"Schibsted Grotesk","Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f1font:"Schibsted Grotesk","Titillium Web",system-ui,sans-serif;
-  --black:"Schibsted Grotesk",system-ui,sans-serif;
   --t-read:1.06;
 }
 html.look-trial body{font-family:var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
@@ -39,16 +35,13 @@ html.look-trial .tsrcline .tdate::before{content:"";display:inline-block;width:3
   html.look-trial .p1 a:hover,html.look-trial .p1 button[data-head]:hover{text-decoration-color:var(--acc,var(--d))}
 }
 
-/* ---------- (11) the masthead: the dotted 1400 stays; "The House of" in the grotesque, no blackletter ---------- */
-html.look-trial #bigplate .the{font:800 calc(var(--np) * .44)/1 var(--sans);letter-spacing:-.035em}
-html.look-trial #bigplate .hof{font:700 calc(var(--np) * .135)/1 var(--sans);letter-spacing:.3em;margin-right:-.3em}
-html.look-trial .np .the{font:800 21px/1 var(--sans);letter-spacing:-.03em}
-html.look-trial .np .hof{font:700 9px var(--sans);letter-spacing:.3em}
+/* ---------- (11) the masthead: the trial's grotesque "The House of" was rolled back on 28 Dec 2026; Glass's
+   blackletter masthead shows ---------- */
 
-/* ---------- (12) desk names big, in the desk's colour over a thick rule; section names in the grotesque; the lead
+/* ---------- (12) desk names big, in the desk's colour over a thick rule (Glass's Newsreader since 28 Dec 2026); the lead
    larger with a drop cap ---------- */
 html.look-trial .dopen{background:transparent;color:var(--ink);border-radius:0;padding:18px 0 14px;border-bottom:6px solid var(--d);margin-top:18px}
-html.look-trial .dopen h1{font:800 clamp(72px,10vw,150px)/.84 "Big Shoulders",var(--sans);letter-spacing:-.01em;color:var(--d);margin-left:-.04em}
+html.look-trial .dopen h1{font:600 clamp(72px,10vw,150px)/.9 var(--hl);letter-spacing:-.03em;color:var(--d);margin-left:-.04em}
 /* the desk's name rises word by word and its rule draws across when the desk scrolls in (v2/trial.js trialRise) */
 html.look-trial .dopen h1 .trw{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.04em}
 html.look-trial .dopen h1 .trw>span{display:inline-block;transform:translateY(105%);transition:transform .7s cubic-bezier(.2,.7,.1,1) calc(var(--i,0) * 70ms)}
@@ -60,7 +53,6 @@ html.look-trial .dopen .asub{color:var(--ink2)}
 html.look-trial .dopen .jump a,html.look-trial .dopen .jump button{background:var(--sheet);color:var(--ink);border-color:var(--rule)}
 html.look-trial .dopen .jump{margin-left:0;margin-right:0}
 html.look-trial .dopen .jump a:hover,html.look-trial .dopen .jump button:hover{border-color:var(--d);color:var(--d)}
-html.look-trial .sechead h2{font:750 clamp(26px,2.6vw,38px)/1.05 var(--sans);letter-spacing:-.025em}
 html.look-trial .lead-story h2,html.look-trial .lead-story h2 button{font-size:clamp(34px,4.2vw,62px);line-height:1.04;letter-spacing:-.02em}
 html.look-trial .lead-story .body p.first::first-letter{font:700 4.1em/.8 var(--hl);float:left;margin:.06em .1em 0 0;color:var(--acc,var(--d))}
 /* Page One's lead: a step larger */
@@ -76,6 +68,3 @@ html.look-trial #treadline i{display:block;height:3px;margin-top:env(safe-area-i
 html:not(.look-trial) #treadline{display:none}
 @media (prefers-reduced-motion:reduce){html.look-trial .dopen h1 .trw>span,html.look-trial .dopen::after{transition:none;transform:none}html.look-trial #treadline i{transition:none}html.look-trial [id^="s-"] :is(h2,h3,h4,[data-head]){transition:none}}
 
-/* Schibsted Grotesk's tabular figures give the comma, point and colon a digit's width ("84 , 329", "14 : 25"), so the
-   trial sets figures proportionally everywhere and keeps tabular figures only in columns that line up */
-html.look-trial *{font-variant-numeric:lining-nums proportional-nums!important}

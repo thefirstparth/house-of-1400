@@ -1423,3 +1423,17 @@ missing. Both checked against the editions' snapshots of 3-9 Nov.
   and Commentary tabs, last-five form before kick-off.
 - Still open for Parth: the F1 countdown in seconds (against the 2 Oct minutes rule); the Search Bar's languages;
   Ranchi/Prayagraj appearing twice in Sky & Streets; three settled markets in the window on a results day.
+
+## The trial look goes back to the Glass fonts (28 Dec 2026)
+- Parth, after the side-by-side review of Glass and the trial: "I just want to roll back the font to the old one for now
+  and keep everything as it is." He named the House of 1400 logo first: he prefers the antique blackletter "The".
+- Under /?trial every font is Glass's again: Source Serif 4 for reading, Newsreader for headlines and desk names, Libre
+  Franklin for labels, figures, the bar and Market Pulse, Titillium for F1, and the blackletter "The" in the masthead and
+  the bar. Taken out: the font tokens the trial redefined (pick 1), its grotesque masthead (pick 11), Big Shoulders for
+  desk names and the grotesque section names (pick 12), the hard-coded Schibsted Grotesk in Market Pulse, and the
+  page-wide proportional figures that only existed to fix Schibsted's wide commas (tables line up with tabular figures
+  again, as in Glass). The trial preloads Glass's two fonts.
+- Kept, unchanged: everything else in the trial (sizes, the large desk name over its rule rising word by word, the
+  larger lead and drop cap, source logos, hover underline, reading line, Sky Report, Market Pulse, betting cards, match
+  centre and title race, Search Bar, race weekend card). The Schibsted Grotesk and Big Shoulders files stay in v2/fonts
+  (declared, never downloaded unless used), so the change is one revert away. Glass and the default design are untouched.
