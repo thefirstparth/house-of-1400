@@ -145,7 +145,8 @@
       "fix": "lib/pool.js tennis leads include match reports (kind match); the validator makes each one answered as last_match or next_match (outlet, link; a time only with two outlets) or skipped, and refuses a note copied from yesterday when a match report exists; lib/trial.js tennis_players takes the paper's match where ESPN has none, so The Fixture List, the TV and the Sport app show it. DESK.md and EDITORIAL.md, Deuce.",
       "owed": {
         "what": "Deuce: Alcaraz's 28 Dec Six Kings Slam semi-final loss to Musetti as his last_match and note, and Djokovic's final v Musetti (Wednesday 30 Dec) as his next_match, or its result if played, with the note no longer saying his season is over",
-        "until": "2026-12-31"
+        "until": "2026-12-31",
+        "printed_on": "2026-12-29"
       }
     }
   ]

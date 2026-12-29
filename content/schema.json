@@ -699,6 +699,12 @@
                       },
                       "when_utc": {
                         "type": "string"
+                      },
+                      "time_sources": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
                       }
                     }
                   }
@@ -724,6 +730,33 @@
               },
               "note": {
                 "$ref": "#/definitions/text"
+              },
+              "last_match": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "required": [
+                      "text"
+                    ],
+                    "properties": {
+                      "text": {
+                        "$ref": "#/definitions/text"
+                      },
+                      "won": {
+                        "type": "boolean"
+                      },
+                      "when_utc": {
+                        "type": "string"
+                      },
+                      "date": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                ]
               }
             }
           }

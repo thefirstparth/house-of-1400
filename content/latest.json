@@ -765,6 +765,13 @@
   "tennis": {
     "events": [
       {
+        "name": "Six Kings Slam",
+        "place": "Riyadh",
+        "dates": "to Wed 30 Dec",
+        "level": "Exhibition",
+        "note": "Djokovic v Musetti in the final"
+      },
+      {
         "name": "Davis Cup Final",
         "place": "Bologna",
         "dates": "29 Nov",
@@ -781,24 +788,44 @@
     "players": [
       {
         "name": "Carlos Alcaraz",
-        "note": "Beat Cobolli in the Davis Cup final, but Italy won the doubles decider.",
+        "note": "Lost to Lorenzo Musetti 6-4, 7-5 in the Six Kings Slam semi-final in Riyadh on Monday, an exhibition.",
         "next_event": {
           "text": "Australian Open, from Sunday 17 January; he headlines the singles entry list.",
           "event": "Australian Open",
           "starts": "2027-01-17",
           "source": "Sportstar",
           "url": "https://sportstar.thehindu.com/tennis/australian-open-2027-singles-draw-alcaraz-zverev-rybakina/article71794110.ece"
+        },
+        "last_match": {
+          "text": "Lost to Lorenzo Musetti 6-4, 7-5, Six Kings Slam semi-final (exhibition)",
+          "event": "Six Kings Slam",
+          "round": "Semi-final",
+          "opponent": "Lorenzo Musetti",
+          "won": false,
+          "score": "6-4 7-5",
+          "date": "2026-12-28",
+          "source": "Tennis Majors",
+          "url": "https://www.tennismajors.com/atp/musetti-never-faces-a-break-point-beats-alcaraz-and-reaches-the-six-kings-slam-final-868551.html"
         }
       },
       {
         "name": "Novak Djokovic",
-        "note": "Lost to Rinky Hijikata in the Paris second round; his season is over.",
+        "note": "Beat Alexander Zverev 6-3, 6-4 in the Six Kings Slam semi-final in Riyadh without facing a break point.",
         "next_event": {
           "text": "Australian Open, from Sunday 17 January; he is entered, after splitting with coach Viktor Troicki.",
           "event": "Australian Open",
           "starts": "2027-01-17",
           "source": "Tennis Majors",
           "url": "https://www.tennismajors.com/atp/novak-djokovic-who-he-really-is-79752.html"
+        },
+        "next_match": {
+          "text": "Six Kings Slam final v Lorenzo Musetti in Riyadh, Wednesday 30 December, time TBC",
+          "event": "Six Kings Slam",
+          "round": "Final",
+          "opponent": "Lorenzo Musetti",
+          "date": "2026-12-30",
+          "source": "Tennis Majors",
+          "url": "https://www.tennismajors.com/atp/zverev-loses-to-djokovic-again-the-serbian-beats-the-world-no-1-and-meets-musetti-in-the-six-kings-slam-final-868563.html"
         }
       }
     ]
@@ -12001,6 +12028,12 @@
         "where": "headline:everton-empty-seats",
         "figure": "1.4 million",
         "means": "views of the empty-seats video"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "2026-12-28-six-kings-alcaraz",
+        "action": "Corrected in Deuce on 29 Dec: Alcaraz's semi-final loss to Musetti and Djokovic's final v Musetti, with the Six Kings Slam in the table"
       }
     ]
   },

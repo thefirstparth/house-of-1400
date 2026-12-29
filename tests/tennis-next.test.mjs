@@ -81,3 +81,10 @@ test("tennis (29 Dec 2026): the validator answers every match report and refuses
   const desk = readFileSync(new URL("../docs/DESK.md", import.meta.url), "utf8");
   assert.match(desk, /Matches from the news, exhibitions included/);
 });
+
+test("tennis (29 Dec 2026): the schema takes a last_match and a next_match from the news", () => {
+  const E = JSON.parse(readFileSync(new URL("../content/editions/2026-12-29.json", import.meta.url), "utf8"));
+  assert.ok(E.tennis.players.some(p => p.last_match) && E.tennis.players.some(p => p.next_match?.source));
+  E.tennis.players[1].next_match.time_sources = ["Tennis Majors", "Sky Sports"];
+  assert.deepEqual(validateEdition(E).errors.filter(e => /^schema/.test(e)), []);
+});
