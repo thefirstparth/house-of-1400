@@ -89,7 +89,7 @@ export function viewHome() {
   const C = val("crease");
   for (const X of [C?.main, ...(C?.also || [])].filter(Boolean)) tours.push(li(`<span class="tile sp-cricket">${ICON.cricket}</span>`, esc(X.name.replace(/,? \d{4}$/, "")), esc((X.formats || []).map(f => (f.score ? `${f.label} ${f.score}` : null)).filter(Boolean).join(" · ") || span(X.first, X.last)), "", "#cricket"));
   const ST = val("f1_standings");
-  if (ST?.drivers?.length) { const me = ST.drivers.find(d => same(d.name, favDriver())), lead = ST.drivers[0]; tours.push(li(`<span class="tile sp-f1">${ICON.f1}</span>`, "Drivers’ championship", esc(`${last(lead.shown || lead.name)} leads on ${lead.points}${me && me !== lead ? ` · ${last(favDriver())} ${ordinal(me.pos)}, ${lead.points - me.points} behind` : ""}`), "", "#f1/standings")); }
+  if (ST?.drivers?.length) { const me = ST.drivers.find(d => same(d.name, favDriver())), lead = ST.drivers[0]; tours.push(li(`<span class="tile sp-f1">${ICON.f1}</span>`, "Drivers’ championship", esc(val("f1_next")?.season_over ? `${ST.season || ""} champion ${last(lead.shown || lead.name)} on ${lead.points}${me && me !== lead ? ` · ${last(favDriver())} finished ${ordinal(me.pos)}` : ""}`.trim() : `${last(lead.shown || lead.name)} leads on ${lead.points}${me && me !== lead ? ` · ${last(favDriver())} ${ordinal(me.pos)}, ${lead.points - me.points} behind` : ""}`), "", "#f1/standings")); }
   const TB = (val("club_stats")?.comps || []).find(c => c.key === "liga")?.rows?.find(r => same(r.team, club()));
   if (TB) tours.push(li(`<span class="tile sp-football">${ICON.football}</span>`, "La Liga", esc(`Madrid ${ordinal(TB.rank)}, ${TB.points} points from ${TB.played}`), "", "#football/table"));
   return `<div class="page">${head}${missLine}${dayRail(all, null)}

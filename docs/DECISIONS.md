@@ -1496,3 +1496,12 @@ missing. Both checked against the editions' snapshots of 3-9 Nov.
   Six Kings Slam · Wed 30 Dec, time TBC"; the Fixture List's Wednesday column "TBC · Djokovic v Lorenzo Musetti"; the
   Sport app's Alcaraz result (4-6 3-6 Musetti) and Djokovic's final "TBC, Tomorrow"; the TV's first sport line, tbc.
 - Lesson 2026-12-28-six-kings-alcaraz owes both lines until 31 Dec.
+
+## Seasons: nothing about a competition that is over (29 Dec 2026)
+Parth, 29 Dec 2026, after the podcast said "Max Verstappen sits second in the drivers' championship" three weeks after the F1 season ended: "it should not keep talking about something that is already over or finished", for F1, La Liga, the Champions League, Madrid knocked out, and the IPL's start and end.
+
+- **One engine:** `lib/season.js` gives each followed competition a stage, from the feeds the paper already reads, with no dates written in: F1 from Jolpica's `season_over` and the last race; La Liga from the table (every side has played every game: finished; nought played: build-up); a cup from Madrid's own ties (`club_knockouts`: lost a tie is out; won the final is done); the NBA from ESPN's regular-season flag (a preseason game is no end); the IPL from Cricbuzz's league schedule (new live key `cricket_leagues`, cached six hours).
+- **Stages, Parth's numbers:** build-up for the last 14 days before a start; past tense for 3 days after an end or a knockout; then off-season (config `seasons`).
+- **Who reads it:** the podcast's rundown (no present-tense table out of season; the final result in the 3 days after) and its checker (a hard fault); the paper's validator (from the 30 Dec edition; it found nothing to refuse in the 90 editions since October); prep prints a line per competition for the editor; the TV's "Where you stand" shows a finished season as a past result ("Verstappen 2026: 2nd · Antonelli champion", Parth's choice) and nothing from an old table in the build-up; the Sport app's drivers' tile says "2026 champion Antonelli on 442 · Verstappen finished 2nd" in the off-season.
+- **The IPL, Parth's choice: RCB and the league.** `follows.cricket_leagues` names RCB; their name and "RCB" count as a follow in the pool's ranking. In season The Crease carries RCB first and a line on the league; India's matches come first when they play.
+- **Not built yet:** RCB's own fixtures and results as live data (Cricbuzz lists the 2027 matches only once they are scheduled). They are needed before the build-up starts on 13 March 2027.

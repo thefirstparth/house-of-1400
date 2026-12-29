@@ -62,6 +62,14 @@ Every pool story marked **TOP** or **ANSWER** (a source's own place: Ranchi, Pra
 - **After yesterday's paper (from 15 Oct):** the market closes at 15:30, after the 14:00 paper. When prep (and the validator) says the Sensex or Nifty moved 0.5% or more from yesterday's print to the close, find why in the pool (the market stories and their text name the cause) and print it in the Ledger as a story, brief or Also in line, then record `checks.after_close` {`why`, `covered_by`}. On 13 Oct the Sensex closed up 1,100 points on Sitharaman's LTCG remarks and the paper never said so.
 - **`sections.paddock.data`:** in race week, the preview and `max_note`.
 - **`sections.crease.data.rows`:** the series rows, including "After this".
+- **Seasons (from 30 Dec; Parth, 29 Dec 2026: "it should not keep talking about something that is already over"):** prep prints where each followed competition is in its year (lib/season.js, from the feeds). Write to its stage:
+  - *in season:* results, fixtures and the table, in the present tense.
+  - *build-up* (the last 14 days before a start): the start date, squads, the auction or the first fixture; never last season's table.
+  - *just finished* (3 days after it ends): past tense only ("Verstappen finished second", "Barcelona won La Liga"), and the champion.
+  - *knocked out* (a followed team is out, the competition goes on): one past-tense line within those 3 days, then nothing on its table, odds or fixtures; only its final, as a news line.
+  - *off-season:* no standings, gaps or title race in any copy; only real news (contracts, transfers, launches).
+  - The validator refuses a present-tense table line ("sits second", "101 behind the leader", "title race") for a competition out of season.
+- **The IPL (Parth, 29 Dec 2026: follow RCB and the league):** in season The Crease carries RCB first (each match with its result and where to watch, their table place, Kohli's runs), then one line a day on the league (the day's big result and the top four). India's own matches still come first when they play. Out of season, RCB news (retentions, the auction, a captain) is a brief when it is real news. RCB out: one line, then only the playoffs and the final, as news lines.
 - **`art_scores` (Bunty draws from these; without them there is no art):** every printed story and brief as `{story_id, importance 0-3, relevance 0-2, drawable 0-3}`. Importance is its rank in today's paper, relevance is how much it matters to Parth, drawable is whether there is one clear idea for a satirical cartoon. Drawable 0 for death, disaster, violence or anything in poor taste. Code picks the orders from the scores when you publish.
 - **`letters`:** when a letter deserves a public answer, `{letter_id, quote, reply}`: a short quote and two or three sentences in Bhide's voice (dry, exact, courteous). Most days there is none.
 - **`checks`:**

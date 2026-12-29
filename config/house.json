@@ -525,7 +525,21 @@
       "Van de Zandschulp",
       "Del Potro",
       "De Minaur"
+    ],
+    "cricket_leagues": [
+      {
+        "key": "ipl",
+        "league": "Indian Premier League",
+        "team": "Royal Challengers Bengaluru",
+        "short": "RCB",
+        "note": "Parth, 29 Dec 2026: follow RCB (Kohli's team) and the league; in season RCB's matches, results and table place, and one line a day on the league"
+      }
     ]
+  },
+  "seasons": {
+    "note": "Where each followed competition is in its year (lib/season.js; Parth, 29 Dec 2026): build-up for the last buildup_days before it starts, past tense only for wrap_days after it ends or a followed team is knocked out, then off-season with no standings.",
+    "wrap_days": 3,
+    "buildup_days": 14
   },
   "beats": {
     "primary": [

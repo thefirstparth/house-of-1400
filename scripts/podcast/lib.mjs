@@ -2,6 +2,8 @@
 // numbers and symbols turned into spoken words, the checks a script must pass before it is voiced, a plain script made
 // by code when the writer fails, and the podcast feed. Parth, 12-13 Oct 2026: two hosts, free, automatic.
 
+import { seasonsOf, talksTable, staleTalk, stageWords } from "../../lib/season.js";
+
 const TZ = "Asia/Kolkata";
 const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
 const TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
@@ -334,22 +336,31 @@ export function rundown(E, P = {}, now, paper = {}) {
   // place, the driver's championship place and India's series score, from the paper's own snapshot and Crease rows, so
   // the extra Sport time says what a result means. (A longer results window was tried: it brought Sunday's results back
   // on Wednesday, already told on Monday.)
+  // (29 Dec 2026, Parth: "it should not keep talking about something that is already over") each competition's stage
+  // (lib/season.js): a table in the present tense only in season; past tense for the three days after it ends; then
+  // nothing ("Max Verstappen sits second" went out on 29 Dec, three weeks after the season ended)
+  const SE = seasonsOf(E.snapshot || {}, { follows: paper.follows, seasons: paper.seasons }, Date.parse(`${E.date}T08:30:00Z`)), stage = k => SE.find(x => x.key === k);
   const standings = [], ord = n => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"}`;
   const club = paper.follows?.football_club?.name, table = ok("laliga_table")?.rows || [], me = table.find(r => r.team === club), top = table[0];
-  if (me && top) standings.push(`${club}: ${ord(me.rank)} in La Liga on ${me.points} points after ${me.played} games${me.rank === 1 ? `, ${me.points - (table[1]?.points ?? me.points)} clear at the top` : `, ${top.points - me.points} behind the leaders ${top.team} (on ${top.points})`}`);
+  const LL = stage("laliga"), FO = stage("f1");
+  if (LL?.stage === "wrap" && LL.final) standings.push(`La Liga, the season just ended: ${LL.final} (past tense only)`);
+  if (me && top && talksTable(LL?.stage)) standings.push(`${club}: ${ord(me.rank)} in La Liga on ${me.points} points after ${me.played} games${me.rank === 1 ? `, ${me.points - (table[1]?.points ?? me.points)} clear at the top` : `, ${top.points - me.points} behind the leaders ${top.team} (on ${top.points})`}`);
   // (26 Nov 2026 audit: on 22 Nov the table was from before the Las Vegas race the paper reported) when the paper's last
   // race is later than the live results feed's, the live table has not caught up: it is left out
   const f1Last = Date.parse(E.chronology?.f1?.last?.when_utc || E.chronology?.max?.last?.when_utc), feedLast = Date.parse(ok("f1_last")?.date);
   const f1Stale = Number.isFinite(f1Last) && Number.isFinite(feedLast) && f1Last > feedLast + 3 * 36e5;
   const drv = paper.follows?.f1_driver?.name, ds = f1Stale ? [] : ok("f1_standings")?.drivers || [], dv = ds.find(d => d.name === drv), d1 = ds[0];
-  if (dv && d1) standings.push(`${drv}: ${ord(dv.pos)} in the drivers' championship on ${dv.points} points${dv.pos === 1 ? `, ${dv.points - (ds[1]?.points ?? dv.points)} ahead` : `, ${d1.points - dv.points} behind the leader ${d1.shown || d1.name}`}`);
+  if (FO?.stage === "wrap" && FO.final) standings.push(`Formula One, the season just ended: ${FO.final} (past tense only)`);
+  if (dv && d1 && talksTable(FO?.stage)) standings.push(`${drv}: ${ord(dv.pos)} in the drivers' championship on ${dv.points} points${dv.pos === 1 ? `, ${dv.points - (ds[1]?.points ?? dv.points)} ahead` : `, ${d1.points - dv.points} behind the leader ${d1.shown || d1.name}`}`);
   for (const r of E.sections?.crease?.data?.rows || []) if (/\b(lead|leads|level|won|lost|drawn)\b/i.test(r.text || "")) standings.push(`India's cricket, ${r.label}: ${sayTimes(String(r.text).replace(/ · /g, ", "))}`);
+  // knocked out within wrap_days: one past-tense line; a build-up: when it starts
+  for (const x of SE) if (x.stage === "out" && x.line) standings.push(`${x.line} (past tense, said once)`); else if (x.stage === "build_up" && x.start) standings.push(`${x.label} starts on ${x.start}${x.team ? `; we follow ${x.team}` : ""}`);
   if (results.length || coming.length || standings.length) Object.assign(groups.sport ||= { desk: named("sport"), items: [] }, { results, coming, ...(standings.length ? { standings } : {}) });
   if (weather) (groups.home ||= { desk: named("home"), items: [] }).weather = weather;
   if (ahead.length) groups.week = { desk: "The Week Ahead", items: [], coming: ahead };
   const page1 = [...seconds.map(x => item(x, "deep")), ...fbriefs.map(x => item(x, "quick"))];
   const segments = [...(page1.length ? [{ desk: "Page One", items: page1 }] : []), ...[...ORDER, ...Object.keys(groups).filter(k => !ORDER.includes(k))].filter(k => groups[k]).map(k => groups[k])];
-  return { date: E.date, day: longDate(E.date), editor: lastName(P.author || "T. A. Bhide"), lead: lead ? { ...item(lead, "deep"), desk: "Lead" } : null, segments, market_expects: marketsExpect(E, paper, P.betting_max ?? 1), house_note: E.house_note || null, editor_note: E.big_day ? E.editor_note || null : null };
+  return { date: E.date, day: longDate(E.date), editor: lastName(P.author || "T. A. Bhide"), lead: lead ? { ...item(lead, "deep"), desk: "Lead" } : null, segments, market_expects: marketsExpect(E, paper, P.betting_max ?? 1), house_note: E.house_note || null, editor_note: E.big_day ? E.editor_note || null : null, seasons: SE.map(({ key, label, stage }) => ({ key, label, stage })) };
 }
 export const deepItems = R => [R.lead, ...(R.segments || []).flatMap(s => s.items.filter(i => i.depth === "deep"))].filter(Boolean);
 
@@ -395,7 +406,8 @@ THE SHOW, in this order, the way the paper is laid out (everything comes from th
 4. Then the desk segments in the order given. Items marked "deep" get a real back-and-forth of about 80 to 140 words: one host tells it, the other reacts and asks what a listener would ask (what does it mean for us, why now, who is this), answered from "why" and the text. Items marked "quick" get one or two sentences each; several quick ones can run together briskly. Mention every item.
 5. Move from part to part the way two friends do, with a spoken bridge in your own words ("Right, money now...", "Something from here in Bengaluru...", "And in sport..."), never by reading out the paper's section names: never "On Page One today", "In News today", "In Money today", "In Close to Home", "In Tech and AI today", "the Betting Window" or "the House Note" (Parth, 26 Nov 2026: it sounded like reading the paper). The one name the show keeps is "Fixture Watch", said once as the coming matches begin. A Bengaluru story is "here"; a Prayagraj story is "back home in Prayagraj"; a Ranchi story is "over in Ranchi" (Ranchi is not the hosts' home). A story from Delhi or anywhere else is never "close to home" or "here". If a front-page story was about sport, the hosts can say there is more in sport later.
 6. Sport gets real energy${(P.weights || []).some(x => x.desk === "sport" && x.factor > 1) ? `, and about ${Math.round(((P.weights.find(x => x.desk === "sport").factor) - 1) * 100)}% more airtime than you would naturally give it (its stories, the results, "standings", Fixture Watch and the betting line together): a line more on what a result means or where they stand, ONLY from the rundown, with the time taken from quick items elsewhere; on a quiet sport day it stays short, never padded. "standings", if given: weave each in once, where it gives a result or a coming match its meaning ("that keeps Madrid fourth, six behind Barcelona"), never as a list` : ""}: every sport item, the recent results (skip a result a story already covered; never give a result's clock time), and EVERY match in "coming" (Fixture Watch: two or three matches that matter, already chosen), even when no story covers it (say each day and time EXACTLY as written, e.g. "on Thursday at twelve thirty a m, late on Wednesday night"; match times must be precise). Share the fixtures out as a back-and-forth: never more than three matches in one turn.
-7. Money: the listener hears these, so every figure needs its meaning. For each of the "markets" lines say the level (rounded), the move today, how the week or month went, and, only when its line says so, that it is close to a three-month high or low (in words; never read out a range). Numbers are welcome (Parth likes them), two at most in a turn, rounded the way people say them ("just above seventy-two and a half thousand", "down about three per cent this month"). Each market (${(P.indices || ["Sensex", "Nifty 50", "Nasdaq-100"]).map(n => `the ${n}`).join(", ")}, the rupee, gold) comes up in ONE place only, with ONE level, the one in its "markets" line: if a Money story is about the same market (say, the rupee firming), tell its story in that same moment and never give the level a second time.
+${(R.seasons || []).some(x => !["in_season", "build_up"].includes(x.stage)) ? `   - SEASONS (Parth, 29 Dec 2026: never talk about something already over): ${R.seasons.filter(x => !["in_season", "build_up"].includes(x.stage)).map(x => `${x.label} is ${x.stage === "off" ? "in its off-season: no standings, no title race, no points gaps; only real news in the rundown" : x.stage === "out" ? "over for our team: say once, in the past tense, that they went out, and nothing else about it" : "just finished: past tense only ('finished second', never 'sits second')"}`).join("; ")}.
+` : ""}7. Money: the listener hears these, so every figure needs its meaning. For each of the "markets" lines say the level (rounded), the move today, how the week or month went, and, only when its line says so, that it is close to a three-month high or low (in words; never read out a range). Numbers are welcome (Parth likes them), two at most in a turn, rounded the way people say them ("just above seventy-two and a half thousand", "down about three per cent this month"). Each market (${(P.indices || ["Sensex", "Nifty 50", "Nasdaq-100"]).map(n => `the ${n}`).join(", ")}, the rupee, gold) comes up in ONE place only, with ONE level, the one in its "markets" line: if a Money story is about the same market (say, the rupee firming), tell its story in that same moment and never give the level a second time.
    - Only the indices in the "markets" lines${(P.indices || []).includes("Nifty 50") ? "" : ": the Nifty 50 is not part of the show, so never give a Nifty figure"}.
    - "market_open", if given: the Indian markets are STILL OPEN as you speak. Say "so far today" or "as of two o'clock"; NEVER say the Sensex or Nifty closed, finished, ended or settled today.
    - "after_close", if given: yesterday, after the last paper went to press, an index moved a lot before the close. Tell it first, in the SAME turn as that index's figure, with its "why" ("Yesterday, after our paper, the Sensex shot up eleven hundred points by the close, after the Finance Minister said..."), then today's move.
@@ -486,6 +498,9 @@ export function checkScript(turns, R, P = {}) {
   if (!Array.isArray(turns) || turns.length < 8) return [{ hard: true, msg: "fewer than 8 turns" }];
   const n = turns.reduce((a, t) => a + words(t.text).length, 0);
   if (n < W.min * 0.7 || n > W.max * 1.3) hard(`${n} words (needs ${W.min} to ${W.max})`); else if (n < W.min || n > W.max) soft(`${n} words (needs ${W.min} to ${W.max})`);
+  // a finished competition's table in the present tense (lib/season.js staleTalk; 29 Dec 2026: "Max Verstappen sits
+  // second in the drivers' championship", three weeks after the season ended)
+  turns.forEach((t, i) => { for (const x of staleTalk(t?.text, R.seasons)) hard(`turn ${i + 1}: ${x.label} is ${stageWords(x.stage)}, but "${x.sentence.slice(0, 120)}" talks of it as if it were still on; say it in the past tense or leave it out`); });
   const sad = new Set(deepItems(R).concat((R.segments || []).flatMap(s => s.items)).filter(s => s?.tone === "bad").flatMap(s => String(s.headline).toLowerCase().match(/[a-z]{5,}/g) || []));
   turns.forEach((t, i) => {
     const txt = String(t.text || "");

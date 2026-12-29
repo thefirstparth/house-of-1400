@@ -34,6 +34,13 @@ run("India's cricket times", ["scripts/cricket-times.mjs"]);
 run("Betting Window candidates", ["scripts/betting-candidates.mjs"]);
 if (!existsSync(file)) writeFileSync(file, JSON.stringify({ date: today }, null, 2) + "\n");
 run(`Live snapshot into ${file}`, ["scripts/snapshot.mjs", file]);
+// Where each followed competition is in its year (lib/season.js; Parth, 29 Dec 2026): what may be said about each
+try {
+  const { seasonsOf, seasonLines } = await import("../lib/season.js");
+  const cfg = JSON.parse(readFileSync("config/house.json", "utf8")), E = JSON.parse(readFileSync(file, "utf8"));
+  const lines = seasonLines(seasonsOf(E.snapshot || {}, cfg));
+  if (lines.length) { hr("Seasons: what may be said about each competition"); for (const l of lines) console.log(l); console.log("A table, standings or a title race in the present tense only for a competition in season (DESK.md, Seasons)."); }
+} catch (e) { console.log(`(season check skipped: ${e.message})`); }
 // After yesterday's paper (from 15 Oct): a big move between the last print and the close, which the paper owes a reason
 try {
   const C = JSON.parse(readFileSync("config/house.json", "utf8")).pool || {};

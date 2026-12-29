@@ -44,7 +44,9 @@ const prevEdition = date => { try { return read(`content/editions/${date}.json`)
 
 export { afterClose } from "../lib/after-close.js";
 import { afterClose } from "../lib/after-close.js";
+import { seasonsOf, staleTalk, stageWords } from "../lib/season.js";
 
+export const SEASONS_FROM = "2026-12-30";
 export function allItems(E) {
   const items = [];
   if (E.front) {
@@ -742,6 +744,14 @@ export function validateEdition(E, { ledger = null, schema = read("content/schem
     const y = Number(String(E.date).slice(0, 4)), has = yr => HD.some(h => String(h.date).startsWith(String(yr)));
     if (y && !has(y)) warnings.push(`config: markets.hours.India.holidays has no ${y} dates; a build session should add NSE's list (DATA.md, nse holidays)`);
     else if (y && String(E.date).slice(5) >= "12-01" && !has(y + 1)) warnings.push(`config: markets.hours.India.holidays has no ${y + 1} dates yet; a build session should add NSE's list when it is out`); }
+  // Seasons (Parth, 29 Dec 2026: "it should not keep talking about something that is already over"): a competition's
+  // table, standings or title race in the present tense only while it is in season (lib/season.js)
+  if (E.date >= SEASONS_FROM && E.snapshot) {
+    let C = {}; try { C = read("config/house.json"); } catch {}
+    const SE = seasonsOf(E.snapshot, C, Date.parse(`${E.date}T08:30:00Z`)), said = new Set();
+    const texts = [...allItems(E).map(it => [it._where, [it.headline, it.dek, it.text, it.more].filter(Boolean).join(" ")]), ...(E.glance || []).map((g, i) => [`glance[${i}]`, typeof g === "string" ? g : g?.text]), ["house_note", E.house_note?.text || E.house_note], ["editor_note", E.editor_note?.text || E.editor_note]];
+    for (const [where, t] of texts) for (const x of staleTalk(typeof t === "string" ? t : "", SE)) if (!said.has(where + x.key) && said.add(where + x.key)) errors.push(`seasons: ${where} says "${x.sentence.slice(0, 140)}", but ${x.label} is ${stageWords(x.stage)}; put it in the past tense ("finished second") or leave it out (DESK.md, Seasons)`);
+  }
   return { errors, warnings };
 }
 

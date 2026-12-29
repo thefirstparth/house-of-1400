@@ -49,6 +49,8 @@ Before ranking, build one ordered timeline per followed entity (club, national t
 
 Tennis: if no match is confirmed, print NEXT EVENT (tournament, dates, "match TBD"). Also list the big upcoming tournaments regardless of who plays.
 
+**Seasons (Parth, 29 Dec 2026).** A competition has a year: build-up, in season, just finished, knocked out, off-season (docs/DESK.md, Seasons; lib/season.js works it out from the feeds). Write like a sports editor who knows the calendar: a table and a title race only while there is one; the three days after the end in the past tense; then quiet until the build-up. Madrid out of the Champions League means one line on the day and nothing on its table after; the final still runs as news. The IPL is followed through RCB and the league (late March to late May): RCB first, the league in a line, India's own matches ahead of both.
+
 ## Lessons from misses
 `ledger/lessons.json` lists stories the paper missed, why, and what changed so it cannot happen again. Read it in step 2 and apply every lesson. When a lesson still `owes` a story (for example a rule that takes effect soon), print it (normally as a brief in its natural section, with its age clear) and record `{id, covered_by}` in `checks.lessons`; if it is no longer news, record `{id, action}` saying why. The validator asks until it is done, and publishing marks it settled. When Parth reports a miss, a build session adds the lesson and puts the fix into config or this guide, so it applies every day after.
 

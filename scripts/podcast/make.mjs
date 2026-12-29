@@ -495,7 +495,7 @@ async function main() {
     const AC = cfg.pool?.after_close;
     if (prev && AC?.from && date >= AC.from) { const moves = afterClose(E, JSON.parse(readFileSync(`${H}content/editions/${prev}`, "utf8")), cfg.pool); if (moves.length) after_close = { moves, why: E.checks?.after_close?.why || null }; }
   } catch (e) { log("after-close: skipped,", e.message); }
-  const R = rundown(E, P, undefined, { desks: cfg.desks_v2?.desks, sections: cfg.sections, follows: cfg.follows, betting: cfg.betting, after_close });
+  const R = rundown(E, P, undefined, { desks: cfg.desks_v2?.desks, sections: cfg.sections, follows: cfg.follows, seasons: cfg.seasons, betting: cfg.betting, after_close });
   R.on_air = onAir(); // the radio time check, from the clock as the script is written
   if (!R.lead) { log("the edition has no lead; nothing to say"); return; }
   const KOKORO = process.env.PODCAST_VOICE === "kokoro", saved = existsSync(`${OUT}/script.json`) ? JSON.parse(readFileSync(`${OUT}/script.json`, "utf8")) : null;
