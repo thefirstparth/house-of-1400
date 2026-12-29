@@ -3466,7 +3466,13 @@
         "factor": 1.07
       }
     ],
-    "first_writer_waits": 10,
+    "first_writer": {
+      "until": "14:45",
+      "every_s": 240,
+      "budget": 13,
+      "evening_from": "18:00",
+      "evening_budget": 3
+    },
     "writer_budget": 15,
     "text_models": [
       "gemini-4-hydrogen",

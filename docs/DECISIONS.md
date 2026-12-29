@@ -1437,3 +1437,38 @@ missing. Both checked against the editions' snapshots of 3-9 Nov.
   larger lead and drop cap, source logos, hover underline, reading line, Sky Report, Market Pulse, betting cards, match
   centre and title race, Search Bar, race weekend card). The Schibsted Grotesk and Big Shoulders files stay in v2/fonts
   (declared, never downloaded unless used), so the change is one revert away. Glass and the default design are untouched.
+
+## The podcast: Hydrogen side by side with the backups, and an evening second chance (29 Dec 2026)
+- Parth: "Why is Hydrogen not running it on a daily basis?" The logs of every episode run since 26 Nov: Gemini 4
+  Hydrogen wrote 14 of 17 episodes from 28 Nov to 14 Dec and 3 of 14 from 15 to 28 Dec. On the other days it answered
+  503 ("high demand") on all ten tries, a minute apart, from about 14:10 to 14:35 IST, so a Flash model wrote the
+  script (10 to 19 checker faults, against 1 to 3 for Hydrogen). Not our free allowance: every refusal was a 503, none a
+  429. On 17 days Hydrogen got through, always within its first five tries; tries 6 to 10 never once worked, because a
+  busy spell at 14:10 lasts the whole half hour.
+- Parth: "Yes, go ahead, and send a Telegram when it replaces." Three changes:
+  1. Afternoon: Hydrogen and the backups run at the same time (scripts/podcast/make.mjs writeScript). Hydrogen is asked
+     every 4 minutes until 14:45 IST (`podcast.first_writer`: until, every_s), about ten tries over 35 minutes instead of
+     ten over 15 to 25; meanwhile 3.8, 3.7, 3.6 and 3.5 Flash rotate as before and write their own script. Hydrogen's
+     script goes out if it has one that passes the hard checks; else the backup's. Once a backup script is ready,
+     Hydrogen starts nothing after 14:45, so the episode still goes out before 15:45. Flash Lite, then the code's plain
+     script, only when no strong writer answered.
+  2. Evening: the 18:45 and 21:45 runs (often started hours late by GitHub; still counted until noon the next day) ask
+     Hydrogen alone again when the day's episode was written by a backup. Its script replaces the episode, as a new take,
+     only if it passes every hard check, is not over length and has fewer fault points (the writers' own weighted
+     ranking, now saved in each episode's record as `faults`; an older record without it is replaced by any clean
+     Hydrogen script). Never in the afternoon (`first_writer.evening_from`, 18:00). A replacement sends Telegram
+     "A better take ... rewritten by Gemini 4 Hydrogen" (api/notify.js `better=1`), once per take.
+  3. The order after Hydrogen stays 3.8, 3.7, 3.6, 3.5 Flash, then 3.5 Flash-Lite. Weighed and kept: 3.6 answers more
+     often (14 of 36 asks, 3.7 5 of 38), but a busy 3.7 refuses in about 2 seconds, so asking it first costs nothing and
+     its scripts had fewer faults (8.5 against 11.2, small samples).
+- Requests: refused requests count against a model's free twenty a day (12-13 Oct), so Hydrogen has 13 in the
+  afternoon (`first_writer.budget`, its rewrites included) and 3 in each evening run (`evening_budget`); 19 at most.
+  This is why it is asked every 4 minutes, not every minute.
+- Not changed: the nine-minute limit on a single call. A cap of 90 seconds, or eight minutes, was considered: 22 of
+  Hydrogen's 26 good answers took over 90 seconds and its slowest took 478 s. Running the backups at the same time is
+  what stops a slow Hydrogen call from holding up the episode.
+- Checked with a simulated Gemini (time sped up 60 times): Hydrogen answering at 14:28 wins over a ready 3.6 script;
+  Hydrogen never answering, 3.6's script goes out with Hydrogen's last try at 14:44; everything busy, the plain script
+  by about 14:55; a rehearsal still makes two writer requests.
+- No entry in ledger/lessons.json: that list is of stories the paper missed, read by every daily run; this was the
+  podcast's pipeline, not the paper.

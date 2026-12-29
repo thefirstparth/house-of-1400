@@ -2,8 +2,10 @@
 // automatic, for his phone and his wife's in Apple Podcasts). Runs on GitHub Actions when an edition is pushed
 // (.github/workflows/podcast.yml):
 //   1. the running order from the edition (lib.mjs rundown), by the paper's desks, nothing outside it;
-//   2. Gemini (free tier, always the main writer first; "busy" is waited out) writes the conversation; checked and sent
-//      back up to twice; the best script that passes the hard checks is voiced; else Flash Lite; else a plain script;
+//   2. Gemini (free tier; the main writer, Hydrogen, asked until 14:45 IST while the backup writers try beside it)
+//      writes the conversation; checked and sent back up to twice; the best script that passes the hard checks is
+//      voiced, Hydrogen's first; else Flash Lite; else a plain script; the evening runs ask Hydrogen again over a
+//      backup's take;
 //   3. Gemini TTS (free tier) voices it: each host alone in one take, cut into lines (solo), else one take of both;
 //      if every Gemini voice fails or comes back cut short, Kokoro (open source) voices the same script ("kokoro" job);
 //   4. the studio (studio.mjs) makes it a radio show and an MP3; it goes to Vercel Blob with the feed, episodes older
@@ -41,6 +43,10 @@ const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" 
 const yesterday = new Date(Date.now() - 864e5).toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
 const beforeNoon = Number(new Date().toLocaleTimeString("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", hour12: false })) < 12;
 const upgradable = d => d === today || (d === yesterday && beforeNoon);
+// (29 Dec 2026, Parth) the evening retries also give the main writer (Gemini 4 Hydrogen) another chance when the day's
+// episode went out on a backup writer: from first_writer.evening_from IST (18:00) until noon the next day, never in
+// the afternoon, when the 14:10 run has just spent its tries
+const nowHM = new Date().toLocaleTimeString("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hour12: false });
 const latest = JSON.parse(readFileSync(`${H}content/latest.json`, "utf8"));
 const date = args.find(a => /^\d{4}-\d{2}-\d{2}$/.test(a)) || latest.edition || latest.date || today;
 const file = `${H}content/editions/${date}.json`;
@@ -88,81 +94,97 @@ async function gemini(model, body, tries = 2, waitMs = 300000) {
 }
 
 // 2. The script. Gemini's free models are often all "busy" at once, and a refused request still counts against the
-// day's free twenty (12-13 Oct). The first writer (3.8 Flash) is waited for, a minute at a time, up to ten minutes
-// (14 Oct); then the first answer rotates: one request to each strong writer in turn (3.8, 3.7, 3.6,
-// 3.5 Flash), a minute between rounds, up to five rounds; a writer out of free requests for the day is skipped. The
-// writer that answers does the rewrites (up to three tries in all, each refusal's reasons sent back), and its best
-// script that passes the hard checks is used. Flash Lite only when no strong writer answered; the plain code script
-// only when nothing usable came back.
-async function writeScript(R) {
+// day's free twenty (12-13 Oct). Two paths run side by side (29 Dec 2026, Parth: "why can we not really try Hydrogen
+// more times"): the main writer (Gemini 4 Hydrogen) is asked again every `first_writer.every_s` until
+// `first_writer.until` IST, and meanwhile the backup writers (3.8, 3.7, 3.6, 3.5 Flash, in that order) take one
+// request each in turn, a minute between rounds, as before. Each path has its own rewrites (up to three tries in all,
+// each refusal's reasons sent back) and keeps its best script that passes the hard checks. Hydrogen's goes out if it has
+// one by its deadline; else the backup path's. Flash Lite only when no strong writer answered; the plain code script
+// only when nothing usable came back. `only` limits the writers (the evening retry asks Hydrogen alone).
+async function writeScript(R, { only = null, headBudget = null } = {}) {
   const base = writerPrompt(R, P), all = P.text_models || ["gemini-3.8-flash"], strong = all.filter(m => !/lite/.test(m)), lite = all.filter(m => /lite/.test(m));
   // at most `writer_budget` requests to any one writer in a run (busy refusals count against its free twenty a day too),
-  // so a redo the same day still has requests left
-  const used = {}, budget = P.writer_budget ?? 15, cap = REHEARSE ? 2 : Infinity;
+  // so a redo the same day still has requests left; the main writer has its own cap (first_writer.budget), so the
+  // evening retries keep theirs
+  const FW = P.first_writer || {}, head = strong[0], used = {}, budget = P.writer_budget ?? 15, cap = REHEARSE ? 2 : Infinity;
+  const budgetOf = m => m === head ? (headBudget ?? FW.budget ?? budget) : budget;
   let total = 0;
   const ask = (model, prompt, tries) => {
     const left = STOP - Date.now();
     if (left < 45000) return Promise.reject(Object.assign(new Error(`${model}: out of time for the writers`), { http: 0 }));
     if (total >= cap) return Promise.reject(Object.assign(new Error(`${model}: the rehearsal's ${cap} writer requests are used`), { http: 0 }));
     total++;
-    if ((used[model] || 0) >= budget) return Promise.reject(Object.assign(new Error(`${model}: ${budget} requests used in this run; the rest of its day is kept for a redo`), { http: 0 }));
+    if ((used[model] || 0) >= budgetOf(model)) return Promise.reject(Object.assign(new Error(`${model}: ${budgetOf(model)} requests used in this run; the rest of its day is kept for a redo`), { http: 0, spent: true }));
     used[model] = (used[model] || 0) + 1;
+    // a single call stops at nine minutes (Hydrogen's slowest good answer, Nov-Dec 2026: 478 s)
     return gemini(model, { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.9 } }, tries, Math.min(540000, left));
   };
   const turnsOf = j => { const text = j.candidates?.[0]?.content?.parts?.map(p => p.text || "").join("") || "", body = text.replace(/^```(?:json)?|```$/g, "").trim(); return JSON.parse(body.slice(body.indexOf("{"), body.lastIndexOf("}") + 1)).turns; };
   const busy = e => [500, 503].includes(e.http) || (e.http === 429 && !/retry in \d+h|limit: 0\b|PerDay|day's free requests/i.test(e.message));
-  let first = null, last = [];
   const out = new Set();
-  // Waiting for the first writer (Parth, 14 Oct: "more tries under the limit for 3.8"; on 14 Oct 3.8 was busy once
-  // and 3.7 wrote the script): while 3.8 is busy it is asked again a minute later, up to `first_writer_waits` (ten)
-  // times, before the next writer is tried. The wait ends at once when 3.8 is out of its day's free requests (a final
-  // refusal is never waited for), at the run's budget for it, or when fewer than ten minutes are left before WRITE_BY,
-  // so the other writers still get their turn.
-  const head = strong[0], waits = REHEARSE ? 0 : P.first_writer_waits ?? 10;
-  let waited = 0;
-  for (let k = 0; head && k <= waits && !first; k++) {
-    if (k) {
-      if (WRITE_BY - Date.now() < 10 * 60000) { log(`${head}: no more waiting, ten minutes to the writing deadline`); break; }
-      log(`${head} busy; asking again in a minute (${k} of ${waits})`); await sleep(60000); waited++;
-    }
-    try { first = { model: head, j: await ask(head, base, 1) }; }
-    catch (e) { last = [e.message]; log(`writer ${head}:`, e.message.split("\n")[0].slice(0, 160)); if (!busy(e)) { out.add(head); break; } }
-  }
-  // then the rotation: five rounds at least, then more while there is time before WRITE_BY (13 Oct redo: every writer
-  // busy for minutes); 3.8, just asked, sits out the first round
-  for (let round = 0; (round < 5 || (round < 12 && Date.now() < WRITE_BY)) && !first; round++) {
-    if (strong.every(m => out.has(m)) || total >= cap) break; // every strong writer out of free requests (or out of time), or the rehearsal's requests used
-    if (round) { log(`every strong writer busy; round ${round + 1} in a minute`); await sleep(60000); }
-    for (const m of strong) {
-      if (out.has(m) || (round === 0 && m === head)) continue;
-      try { first = { model: m, j: await ask(m, base, 1) }; break; }
-      catch (e) { last = [e.message]; log(`writer ${m}:`, e.message.split("\n")[0].slice(0, 160)); if (!busy(e)) out.add(m); }
-    }
-  }
-  // A rewrite goes to the writer that answered, else to the next free strong writer (13 Oct: 3.8 Flash wrote a
-  // 10-minute draft and was busy for every rewrite, so the long draft went out); up to two rounds a minute apart.
-  let usable = false; // a script that could go out is in hand: rewrites stop at REWRITE_BY
-  const rewriteAsk = async (model, prompt) => {
-    const order = first ? [model, ...strong.filter(m => m !== model && !out.has(m))] : [model];
-    let err;
-    // rounds a minute and a half apart while there is time before WRITE_BY (13 Oct redo: eighteen busy refusals in a
-    // row over fourteen minutes, then the unrevised 1,534-word draft went out)
-    for (let round = 0; round === 0 || (round < 8 && Date.now() < (usable ? REWRITE_BY : WRITE_BY) && total < cap); round++) {
-      if (round) await sleep(90000);
-      for (const m of order) {
-        try { const j = await ask(m, prompt, 1); if (m !== model) log(`rewrite by ${m}`); return j; }
-        catch (e) { err = e; log(`rewrite ${m}:`, e.message.split("\n")[0].slice(0, 120)); if (!busy(e)) out.add(m); }
+  let last = [];
+  // the main writer's deadline: first_writer.until IST (about 14:45), and at least ten minutes for a run that starts
+  // later (a retry, the evening), never past WRITE_BY
+  const [uh, um] = String(FW.until || "14:45").split(":").map(Number);
+  const HEAD_BY = Math.min(WRITE_BY, Math.max(istAt(uh, um), t0 + 10 * 60000)), EVERY = (FW.every_s ?? 240) * 1000;
+  const backupReady = { v: false }; // the backup path has a script that can go out: Hydrogen's path stops at HEAD_BY
+
+  // one path: a first answer from `models`, then rewrites by the writer that answered (others in `models` take a
+  // rewrite it is too busy for); returns { best, long } of this path
+  async function path(models, { first: firstOpts, rewriteBy, label }) {
+    let first = null;
+    if (firstOpts.wait) {
+      // the main writer alone, asked again every EVERY while it is busy, until its deadline (Parth, 29 Dec 2026)
+      const m = models[0];
+      for (let k = 0; !first; k++) {
+        if (k) {
+          if (Date.now() + EVERY > firstOpts.until) { log(`${m}: no more tries, its deadline has come`); break; }
+          log(`${m} busy; asking again in ${Math.round(EVERY / 60000)} min (try ${k + 1})`); await sleep(EVERY);
+        }
+        try { first = { model: m, j: await ask(m, base, 1) }; }
+        catch (e) { last = [e.message]; log(`writer ${m}:`, e.message.split("\n")[0].slice(0, 160)); if (!busy(e)) { out.add(m); break; } }
+      }
+    } else {
+      // the rotation: five rounds at least, then more while there is time before WRITE_BY (13 Oct redo: every writer
+      // busy for minutes)
+      // (Flash Lite, the last writer before the plain script: one round, then more only before WRITE_BY; the main writer
+      // in a rehearsal: one request, the second goes to the backups)
+      const minRounds = label === "backup" ? 5 : 1, more = label !== "main";
+      for (let round = 0; (round < minRounds || (more && round < 12 && Date.now() < WRITE_BY)) && !first; round++) {
+        if (models.every(m => out.has(m)) || total >= cap) break;
+        if (round) { log(`every ${label} writer busy; round ${round + 1} in a minute`); await sleep(60000); }
+        for (const m of models) {
+          if (out.has(m)) continue;
+          try { first = { model: m, j: await ask(m, base, 1) }; break; }
+          catch (e) { last = [e.message]; log(`writer ${m}:`, e.message.split("\n")[0].slice(0, 160)); if (!busy(e)) out.add(m); }
+        }
       }
     }
-    throw err;
-  };
-  for (const model of first ? [first.model] : lite) {
+    if (!first) return {};
+    // A rewrite goes to the writer that answered, else to the next free writer of this path (13 Oct: 3.8 Flash wrote a
+    // 10-minute draft and was busy for every rewrite, so the long draft went out); rounds a minute and a half apart
+    let usable = false;
+    const until = () => usable ? rewriteBy() : (label === "main" && backupReady.v ? HEAD_BY : WRITE_BY);
+    const rewriteAsk = async (model, prompt) => {
+      const order = [model, ...models.filter(m => m !== model && !out.has(m))];
+      let err;
+      for (let round = 0; round === 0 || (round < 8 && Date.now() < until() && total < cap); round++) {
+        if (round) await sleep(90000);
+        if (Date.now() > until()) break;
+        for (const m of order) {
+          try { const j = await ask(m, prompt, 1); if (m !== model) log(`rewrite by ${m}`); return j; }
+          catch (e) { err = e; log(`rewrite ${m}:`, e.message.split("\n")[0].slice(0, 120)); if (!busy(e)) out.add(m); }
+        }
+      }
+      throw err || Object.assign(new Error(`${model}: out of time for rewrites`), { http: 0 });
+    };
+    const model = first.model;
     let prompt = base, best = null, long = null;
     const LEN = /^\d+ words \(needs/, wordsIn = t => t.reduce((a, x) => a + String(x.text || "").split(/\s+/).filter(Boolean).length, 0);
     for (let attempt = 0; attempt < 3; attempt++) {
-      if (attempt && usable && Date.now() > REWRITE_BY) { log("no more rewrites: sixteen minutes into the run, the best script so far goes out"); break; }
+      if (attempt && usable && Date.now() > rewriteBy()) { log(`no more rewrites for ${model}: the best script so far stands`); break; }
       try {
-        const j = attempt === 0 && first ? first.j : await rewriteAsk(model, prompt);
+        const j = attempt === 0 ? first.j : await rewriteAsk(model, prompt);
         const turns = turnsOf(j), probs = checkScript(turns, R, P), hard = probs.filter(p => p.hard);
         log(`script by ${model} (try ${attempt + 1}): ${turns.length} turns, ${probs.length ? probs.map(p => (p.hard ? "HARD " : "") + p.msg).slice(0, 8).join("; ") : "no problems"}`);
         // the best: no hard problem, within the length before over it, then the fewest problems; a draft whose only hard
@@ -170,8 +192,9 @@ async function writeScript(R) {
         // (26 Nov 2026) soft problems count by their weight: a figure the paper does not give outweighs a stock phrase
         const isLong = probs.some(p => LEN.test(p.msg)) && wordsIn(turns) > (P.words?.max || 1400), rank = (isLong ? 1000 : 0) + probs.reduce((a, p) => a + (p.w || 1), 0);
         if (!hard.length && (!best || rank < best.rank)) best = { turns, by: model, n: probs.length, rank };
-        if (hard.length && hard.every(p => LEN.test(p.msg)) && wordsIn(turns) > (P.words?.max || 1400) && (!long || wordsIn(turns) < long.w)) long = { turns, by: model, n: probs.length, w: wordsIn(turns) };
+        if (hard.length && hard.every(p => LEN.test(p.msg)) && wordsIn(turns) > (P.words?.max || 1400) && (!long || wordsIn(turns) < long.w)) long = { turns, by: model, n: probs.length, w: wordsIn(turns), rank: 2000 + rank };
         usable = usable || !!best || !!long;
+        if (label === "backup" && usable) backupReady.v = true;
         if (!probs.length) break;
         last = [...probs].sort((a, b) => (b.hard - a.hard) || (b.w || 1) - (a.w || 1)).map(p => p.msg); // the heaviest first
         const cut = cutNote(turns, P);
@@ -181,15 +204,27 @@ async function writeScript(R) {
         if (!best && (e.http || e.name === "TimeoutError" || e.name === "AbortError")) break;
       }
     }
-    if (best) {
-      log(`script chosen: ${model}, ${best.n} soft problem(s) left`);
-      return { turns: best.turns, by: model };
-    }
-    if (long) {
-      log(`script chosen: ${model}, too long at ${long.w} words but every rewrite busy or out of time`);
-      return { turns: long.turns, by: model };
-    }
+    return { best, long };
   }
+
+  const writers = only ? strong.filter(m => only.includes(m)) : strong;
+  const mainOn = writers.includes(head), rest = writers.filter(m => m !== head);
+  const waitsOn = !REHEARSE && mainOn;
+  // the rehearsal keeps its two requests: the main writer once, then the rotation
+  const main = mainOn ? path([head], { first: { wait: waitsOn, until: HEAD_BY }, rewriteBy: () => Math.max(REWRITE_BY, HEAD_BY), label: "main" }) : Promise.resolve({});
+  const backup = rest.length ? (REHEARSE ? main.then(() => path(rest, { first: {}, rewriteBy: () => REWRITE_BY, label: "backup" })) : path(rest, { first: {}, rewriteBy: () => REWRITE_BY, label: "backup" })) : Promise.resolve({});
+  const [a, b] = await Promise.all([main, backup]);
+  const pick = a.best || b.best || a.long || b.long;
+  if (pick) {
+    log(pick.w ? `script chosen: ${pick.by}, too long at ${pick.w} words but every rewrite busy or out of time` : `script chosen: ${pick.by}, ${pick.n} soft problem(s) left`);
+    return { turns: pick.turns, by: pick.by, rank: pick.rank };
+  }
+  if (!only) for (const m of lite) {
+    const l = await path([m], { first: {}, rewriteBy: () => REWRITE_BY, label: "lite" });
+    const p = l.best || l.long;
+    if (p) { log(`script chosen: ${m}, ${p.n} soft problem(s) left`); return { turns: p.turns, by: m, rank: p.rank }; }
+  }
+  if (only) { log(`no script from ${only.join(", ")}`); return { turns: null, by: null }; }
   log("using the plain script made by code; the writer's last problems:", last.slice(0, 4).join("; "));
   return { turns: fallbackScript(R, P), by: "code" };
 }
@@ -440,14 +475,16 @@ async function main() {
   }
   // --force on a published day is a redo: the new take goes up under a new file and episode id (-v2, -v3) and the feed
   // switches to it, so a failed redo leaves the old episode up (Parth, 13 Oct); the old file goes with its day (31 Oct)
-  let prior = null;
+  let prior = null, headOnly = false;
   if (!DRY) {
     // today's record from the index (one read); a store without the index yet is listed as before
     const idx = await readIndex(get);
     let done = idx ? idx.find(e => e.date === date) || null : null;
     if (!idx) { const { blobs } = await list({ prefix: `${folder}/${date}.json`, token: BLOB }); if (blobs.length) { const g = await get(`${folder}/${date}.json`, { access: "private", useCache: false, token: BLOB }).catch(() => null); done = g?.stream ? await new Response(g.stream).json().catch(() => null) || {} : {}; } }
-    if (done && !FORCE && !(UPGRADE && done.by === "code" && upgradable(date))) { log(`episode for ${date} already published`); return; }
-    if (done && !FORCE) log(`episode for ${date} went out on the code's plain script: trying the Gemini writers again`);
+    const FW = P.first_writer || {}, HEAD = (P.text_models || [])[0], evening = date === today ? nowHM >= (FW.evening_from || "18:00") : upgradable(date);
+    headOnly = !!(done && !FORCE && UPGRADE && upgradable(date) && evening && HEAD && done.by && done.by !== "code" && done.by !== HEAD);
+    if (done && !FORCE && !(UPGRADE && done.by === "code" && upgradable(date)) && !headOnly) { log(`episode for ${date} already published`); return; }
+    if (done && !FORCE) log(headOnly ? `episode for ${date} went out on ${done.by}: asking ${HEAD} again` : `episode for ${date} went out on the code's plain script: trying the Gemini writers again`);
     if (done) prior = done;
   }
   const v = prior ? (prior.v || 1) + 1 : 1, file = v > 1 ? `${date}-v${v}.mp3` : `${date}.mp3`;
@@ -463,7 +500,14 @@ async function main() {
   if (!R.lead) { log("the edition has no lead; nothing to say"); return; }
   const KOKORO = process.env.PODCAST_VOICE === "kokoro", saved = existsSync(`${OUT}/script.json`) ? JSON.parse(readFileSync(`${OUT}/script.json`, "utf8")) : null;
   // the Kokoro step (podcast.yml) reuses the script the first step wrote
-  const { turns, by } = KOKORO && saved?.date === date ? saved : DRY && !KEY ? { turns: fallbackScript(R, P), by: "code" } : await writeScript(R);
+  const { turns, by, rank } = KOKORO && saved?.date === date ? saved : DRY && !KEY ? { turns: fallbackScript(R, P), by: "code" } : await writeScript(R, headOnly ? { only: [(P.text_models || [])[0]], headBudget: P.first_writer?.evening_budget ?? 3 } : {});
+  // the evening retry of the main writer: its script replaces the episode only if it passes every hard check, is not
+  // over length, and has fewer faults (weighted, as the writers' own ranking) than the published one
+  if (headOnly) {
+    const better = turns && rank < 1000 && rank < (prior.faults ?? Infinity);
+    if (!better) { log(turns ? `redo: ${by}'s script has ${rank} fault point(s), the published one ${prior.faults ?? "?"}; keeping the published episode` : `redo: no script from ${(P.text_models || [])[0]}; keeping the published episode`); return; }
+    log(`redo: ${by}'s script (${rank} fault points) replaces ${prior.by}'s (${prior.faults ?? "not recorded"})`);
+  }
   writeFileSync(`${OUT}/script.json`, JSON.stringify({ date, by, turns }, null, 1));
   if (REHEARSE) {
     const probs = by === "code" ? [] : checkScript(turns, R, P);
@@ -503,7 +547,7 @@ async function main() {
   const vttFile = file.replace(/\.mp3$/, ".vtt");
   if (vtt) await put(`${folder}/${vttFile}`, vtt, { access: "private", addRandomSuffix: false, allowOverwrite: true, contentType: "text/vtt; charset=utf-8", token: BLOB }).catch(e => { vtt = null; log("transcript: not stored,", e.message); });
   const day = new Date(date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
-  const meta = { date, title: `${day} · ${R.lead.headline}`, description: deepItems(R).map(s => s.headline).join(" · "), url: served(file), v, bytes, seconds, published: new Date().toISOString(), by, voice, voice_model: KOKORO ? "kokoro" : voiceModel, ...(vtt ? { transcript: vttFile } : {}) };
+  const meta = { date, title: `${day} · ${R.lead.headline}`, description: deepItems(R).map(s => s.headline).join(" · "), url: served(file), v, bytes, seconds, published: new Date().toISOString(), by, ...(Number.isFinite(rank) ? { faults: rank } : {}), voice, voice_model: KOKORO ? "kokoro" : voiceModel, ...(vtt ? { transcript: vttFile } : {}) };
   await put(`${folder}/${date}.json`, JSON.stringify(meta), { access: "private", addRandomSuffix: false, allowOverwrite: true, contentType: "application/json", token: BLOB });
   const n = await publishFeed({ put, list, del, get }, meta);
   log(`published ${date}${v > 1 ? ` (take ${v})` : ""} (${n} in the feed)`);
@@ -512,7 +556,7 @@ async function main() {
 
   log(`FEED ${served("feed.xml")}`);
   // a separate Telegram message that the episode is in Apple Podcasts, with its writer and voice (api/notify.js; once a day)
-  await fetch(`${site}/api/notify?podcast=${date}&k=${folder.split("/")[1]}`, { method: "POST", signal: AbortSignal.timeout(30000) })
+  await fetch(`${site}/api/notify?podcast=${date}&k=${folder.split("/")[1]}${headOnly ? "&better=1" : ""}`, { method: "POST", signal: AbortSignal.timeout(30000) })
     .then(r => r.json()).then(j => log("telegram:", j.sent ? "sent" : j.reason)).catch(e => log("telegram: not sent:", e.message));
 }
 // exitCode, not process.exit: exiting at once can drop the last log lines on a pipe

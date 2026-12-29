@@ -601,3 +601,26 @@ test("27 Nov 2026: \"a source said\" is the paper's hedge, not talk about how th
   assert.match(hard("Our sources checked this twice."), /how the show is made/);
   assert.match(hard("We checked a second source before telling you."), /how the show is made/);
 });
+
+test("podcast (29 Dec 2026): Hydrogen and the backup writers side by side; the evening asks Hydrogen again over a backup take", () => {
+  const cfg = JSON.parse(readFileSync(new URL("../config/house.json", import.meta.url), "utf8")).podcast;
+  assert.equal(cfg.text_models[0], "gemini-4-hydrogen");
+  assert.deepEqual(cfg.text_models.slice(1, 5), ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash"]);
+  const fw = cfg.first_writer;
+  assert.equal(fw.until, "14:45");
+  // Hydrogen's day of free requests (20) covers the afternoon and both evening runs
+  assert.ok(fw.budget + 2 * fw.evening_budget <= 20, "the afternoon and evening Hydrogen requests fit in a free day");
+  assert.ok(fw.every_s >= 180);
+  const s = readFileSync(new URL("../scripts/podcast/make.mjs", import.meta.url), "utf8");
+  assert.match(s, /Promise\.all\(\[main, backup\]\)/, "the two paths run at the same time");
+  assert.match(s, /const pick = a\.best \|\| b\.best \|\| a\.long \|\| b\.long/, "Hydrogen's script wins when it has one");
+  assert.match(s, /label === "main" && backupReady\.v \? HEAD_BY : WRITE_BY/, "Hydrogen starts nothing after its deadline once a backup script is ready");
+  assert.match(s, /done\.by !== "code" && done\.by !== HEAD/);
+  assert.match(s, /nowHM >= \(FW\.evening_from \|\| "18:00"\)/, "never in the afternoon");
+  assert.match(s, /rank < 1000 && rank < \(prior\.faults \?\? Infinity\)/, "replaces only with fewer faults");
+  assert.match(s, /faults: rank/, "each episode records its fault points");
+  assert.match(s, /headOnly \? "&better=1" : ""/);
+  const n = readFileSync(new URL("../api/notify.js", import.meta.url), "utf8");
+  assert.match(n, /!url\.searchParams\.has\("better"\)/);
+  assert.match(n, /\(m\.v \|\| 1\) <= \(before\.v \|\| 1\) \|\| m\.by === before\.by/, "never twice for the same take");
+});

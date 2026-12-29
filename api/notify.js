@@ -153,7 +153,7 @@ export function summary(E, origin, run, { cfg = {}, now = Date.now() } = {}) {
 
 // The podcast's message: the episode's own record (written by make.mjs next to the MP3, in the private store), so it can
 // only ever announce an episode that is really in the feed, and only today's, once.
-const MODEL_NAMES = m => String(m || "").replace(/^gemini-/, "Gemini ").replace(/-flash-lite/, " Flash Lite").replace(/-flash-tts/, " Flash TTS").replace(/-flash/, " Flash").replace(/-preview/, " (preview)").replace(/-tts/, " TTS");
+const MODEL_NAMES = m => String(m || "").replace(/^gemini-/, "Gemini ").replace(/-flash-lite/, " Flash Lite").replace(/-flash-tts/, " Flash TTS").replace(/-flash/, " Flash").replace(/-preview/, " (preview)").replace(/-tts/, " TTS").replace(/^Gemini (\d+)-([a-z])([a-z]+)$/, (_, n, a, b) => `Gemini ${n} ${a.toUpperCase()}${b}`);
 async function podcast(url) {
   const d = url.searchParams.get("podcast") || "", dry = url.searchParams.has("dry");
   // the folder: from the job, or the one the feed lives in (api/podcast.js remembers it in Redis)
@@ -163,22 +163,25 @@ async function podcast(url) {
   // (27 Nov 2026) a retry after midnight still announces the day's better take, until noon
   const lateOk = d === yesterday() && hm() < "12:00";
   if (!dry && d !== today() && !lateOk) return Response.json({ ok: true, sent: false, reason: "only today's episode is announced" });
-  // once a day, except that a Gemini-written take replacing a plain-script episode is announced too (26 Nov 2026)
+  // once a day, except that a better take is announced too: a Gemini-written one over a plain-script episode (26 Nov
+  // 2026), or the main writer's evening take over a backup writer's (29 Dec 2026, Parth: "send a Telegram when it
+  // replaces"); never twice for the same take
   const before = dry ? null : await marker(`podcast-${d}`);
-  if (before && before.by !== "code") return Response.json({ ok: true, sent: false, reason: "already sent today" });
+  if (before && before.by !== "code" && !url.searchParams.has("better")) return Response.json({ ok: true, sent: false, reason: "already sent today" });
   let m = null;
   try { const { get } = await import("@vercel/blob"); const r = await get(`podcast/${k}/${d}.json`, { access: "private", useCache: false }); m = r?.stream ? await new Response(r.stream).json() : null; } catch {}
   if (!m) return Response.json({ ok: true, sent: false, reason: "no episode in the feed for that day" });
-  if (before && m.by === "code") return Response.json({ ok: true, sent: false, reason: "already sent today" });
+  if (before && (m.by === "code" || (m.v || 1) <= (before.v || 1) || m.by === before.by)) return Response.json({ ok: true, sent: false, reason: "already sent today" });
   const backupW = /lite/.test(m.by) || m.by === "code", backupV = m.voice === "kokoro" || (m.voice_model && !/3\.8-flash-tts/.test(m.voice_model));
   const writer = m.by === "code" ? "the plain script made by code (every Gemini writer failed)" : `${MODEL_NAMES(m.by)}${backupW ? " (backup writer)" : ""}`;
   const voice = m.voice === "kokoro" ? "Kokoro (backup voice, no Gemini)" : `${MODEL_NAMES(m.voice_model || "gemini-3.8-flash-tts")}${backupV ? " (backup voice)" : ""}`;
   const mins = Number.isFinite(m.seconds) ? `${Math.floor(m.seconds / 60)} min ${String(Math.round(m.seconds % 60)).padStart(2, "0")} s` : null;
-  const text = [before ? `🎧 <b>A better take of today's podcast is in Apple Podcasts</b> (${esc(longDate(d))}), written by Gemini this time` : `🎧 <b>Today's podcast is in Apple Podcasts</b> (${esc(longDate(d))})`, `<i>${esc(String(m.title || "").replace(/^[^·]*·\s*/, ""))}</i>`, "",
+  const text = [before?.by === "code" ? `🎧 <b>A better take of today's podcast is in Apple Podcasts</b> (${esc(longDate(d))}), written by Gemini this time`
+    : before ? `🎧 <b>A better take of today's podcast is in Apple Podcasts</b> (${esc(longDate(d))}), rewritten by ${esc(MODEL_NAMES(m.by))} with fewer slips than ${esc(MODEL_NAMES(before.by))}'s` : `🎧 <b>Today's podcast is in Apple Podcasts</b> (${esc(longDate(d))})`, `<i>${esc(String(m.title || "").replace(/^[^·]*·\s*/, ""))}</i>`, "",
     [mins, `script: ${esc(writer)}`, `voice: ${esc(voice)}`].filter(Boolean).join("\n"), "", `<a href="${esc(m.url)}">Listen here →</a>`].join("\n");
   if (dry) return Response.json({ ok: true, sent: false, text });
   const out = await send(text);
-  if (out.sent) await mark(`podcast-${d}`, { at: new Date().toISOString(), by: m.by, voice: m.voice_model || m.voice });
+  if (out.sent) await mark(`podcast-${d}`, { at: new Date().toISOString(), by: m.by, v: m.v || 1, voice: m.voice_model || m.voice });
   return Response.json({ ok: true, ...out });
 }
 
