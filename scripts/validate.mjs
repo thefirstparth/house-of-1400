@@ -507,8 +507,35 @@ export function validateEdition(E, { ledger = null, schema = read("content/schem
         if (!inTable(n.event)) errors.push(`tennis: ${p.name}'s next event "${n.event}" needs a row in tennis.events (its dates and place)`);
       }
       let pl = null; try { pl = read("ledger/pool.json"); } catch {}
+      // (from the 30 Dec 2026 edition; Parth, 28 Dec: "Why is the Alcaraz match not showing up for today?") a report of
+      // a followed player's match, exhibitions included, is answered by his next_match or last_match printed from it
+      // (or one the feeds list against the same opponent), or a skip; and his note cannot stay yesterday's word for word
+      const NEWS_FROM = "2026-12-30", MATCH_ON = E.date >= NEWS_FROM;
+      const snapOf = n => (E.snapshot?.tennis_players?.value?.players || []).find(x => x.name === n);
+      const sur = n => String(n || "").split(" ").pop().toLowerCase();
+      if (MATCH_ON) for (const p of TP) for (const [k, m] of [["next_match", p.next_match], ["last_match", p.last_match]]) {
+        if (!m || !(m.source || m.url || k === "last_match")) continue; // a next_match from ESPN (no outlet) is checked above
+        const miss = ["text", "event", "opponent", "source", "url"].filter(f => !m[f]);
+        if (k === "last_match" && typeof m.won !== "boolean") miss.push("won (true or false)");
+        if (!m.when_utc && !/^\d{4}-\d{2}-\d{2}$/.test(m.date || "")) miss.push("date (YYYY-MM-DD, IST)");
+        if (miss.length) errors.push(`tennis: ${p.name}'s ${k} from the news needs ${miss.join(", ")}`);
+        if (k === "next_match" && m.event && !inTable(m.event)) errors.push(`tennis: ${p.name}'s next match is at "${m.event}"; give it a row in tennis.events (its dates and place; level "Exhibition" for one)`);
+        if (k === "next_match" && m.when_utc && !((m.time_sources || []).length >= 2)) errors.push(`tennis: ${p.name}'s next_match has a time (${m.when_utc}); print a time only when two outlets agree (time_sources: [two outlets]), else leave when_utc out and say "time TBC"`);
+      }
+      const prevNote = {}, staleSaid = new Set();
+      if (MATCH_ON) { const PEd = (() => { const d = readdirSync(new URL("content/editions/", `file://${root}`)).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f < `${E.date}.json`).sort().pop()?.slice(0, 10); return d ? prevEdition(d) : null; })(); for (const q of PEd?.tennis?.players || []) prevNote[q.name] = q.note || ""; }
       if (pl?.date === E.date) for (const l of pl.tennis_leads || []) {
-        const p = who(l.player); if (p?.next_match) continue; // he has a match in a draw: the report does not change it
+        const p = who(l.player), a0 = ans.find(x => x.id === l.id);
+        if (MATCH_ON && l.kind === "match") {
+          if (a0?.skip && a0.skip.trim().length >= 12) continue;
+          const urls = [p?.next_match?.url, p?.last_match?.url].filter(Boolean);
+          const S = snapOf(l.player), opps = [S?.next?.opponent, S?.last?.opponent, p?.next_match?.opponent, p?.last_match?.opponent].filter(Boolean).map(sur);
+          const fed = opps.some(o => o.length > 2 && String(l.title).toLowerCase().includes(o));
+          if (!urls.includes(l.url) && !fed) errors.push(`tennis: [${l.id}] "${l.title}" (${l.outlet || "?"}) reports a match of ${l.player}'s (exhibitions count); print it as his last_match {text, event, round, opponent, won, score, date, source, url} or next_match {text, event, round, opponent, date, source, url; when_utc only with time_sources from two outlets}, or answer checks.tennis {id: "${l.id}", skip: "why not"}`);
+          if (p && !staleSaid.has(l.player) && prevNote[l.player] != null && (p.note || "") === prevNote[l.player] && (p.note || "") && staleSaid.add(l.player)) errors.push(`tennis: ${l.player}'s note is yesterday's word for word, but [${l.id}] reports a match of his; say his latest result in it`);
+          continue;
+        }
+        if (p?.next_match) continue; // he has a match in a draw: the report does not change it
         if (p?.next_event?.url && p.next_event.url === l.url) continue;
         const a = ans.find(x => x.id === l.id);
         if (a?.skip && a.skip.trim().length >= 12) continue;

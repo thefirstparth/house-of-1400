@@ -160,9 +160,9 @@ const keptToday = (start, n = Date.now()) => start <= n && (istDate(new Date(sta
 const setScore = note => (String(note || "").match(/\)\s*((?:\d+-\d+(?:\s*\(\d+-\d+\))?[\s,]*)+(?:\s*(?:ret\.?|retired|w\/o|walkover))?)\s*$/i)?.[1] || "").trim().replace(/(\d)-(\d)/g, "$1–$2");
 function doneTennis() {
   return (LIVE.tennis_players?.value?.players || []).filter(p => p.last?.when_utc && keptToday(Date.parse(p.last.when_utc))).map(p => {
-    const x = p.last, sc = setScore(x.note);
+    const x = p.last, sc = x.score ? x.score.replace(/(\d)-(\d)/g, "$1–$2") : setScore(x.note);
     return { label: `${lastName(p.name)} v ${x.opponent || "TBC"} · ${x.event}${x.round ? `, ${x.round}` : ""}`, when_utc: new Date(Date.parse(x.when_utc)).toISOString(), minutes: 180,
-      entity: "tennis", player: p.name, source: "ESPN", final: true, event: x.event, round: x.round, opponent: x.opponent,
+      entity: "tennis", player: p.name, source: x.source || "ESPN", final: true, event: x.event, round: x.round, opponent: x.opponent,
       result: `${x.won ? "Won" : "Lost"}${sc ? " " + sc : ""}` };
   });
 }
@@ -172,8 +172,8 @@ function liveTennis() {
     const other = b && p.agree === false && Math.abs(Date.parse(b.when_utc) - start) > 30 * 6e4 ? istTime(b.when_utc) : null;
     // minutes: how long the line stays up; a match that has not started stays "due" while ESPN still lists it.
     return { label: `${lastName(p.name)} v ${x.opponent || "TBC"} · ${x.event}${x.round ? `, ${x.round}` : ""}`, when_utc: new Date(start).toISOString(), minutes: 720,
-      entity: "tennis", player: p.name, live: !!x.live, court: x.court || null, other, source: "ESPN", event: x.event, round: x.round, opponent: x.opponent,
-      held: x.held || null, court_now: x.court_now || null, ahead: x.ahead_on_court || 0 };
+      entity: "tennis", player: p.name, live: !!x.live, court: x.court || null, other, source: x.source || "ESPN", event: x.event, round: x.round, opponent: x.opponent,
+      held: x.held || null, court_now: x.court_now || null, ahead: x.ahead_on_court || 0, ...(x.from_paper && x.tbd ? { time_tbc: true } : {}) };
   }));
 }
 // The edition's fixtures, with the live tennis matches in place of the edition's lines for the same players.
@@ -1528,15 +1528,15 @@ function deuceData() {
     const lv = LT.find(t => t.player === p.name && !t.final), done = LT.find(t => t.player === p.name && t.final), n = Date.now(), st = lv && fixState(lv, n);
     const won = done && /^Won/.test(done.result), sc = done ? done.result.replace(/^(Won|Lost)\s*/, "") : "";
     const todayLine = done ? `<p style="margin:6px 0 4px"><b>${playedDay(done.when_utc)}:</b> <span class="${won ? "up" : "dn"}">${won ? "Beat" : "Lost to"} ${esc(done.opponent || "")}${sc ? " " + esc(sc) : ""}</span> · ${esc([done.event, done.round].filter(Boolean).join(", "))}</p>` : "";
-    const nextLine = lv ? `<p style="margin:6px 0 4px"><b>Next match:</b> ${esc([lv.round, `v ${lv.opponent || "TBC"}`].filter(Boolean).join(" "))} · ${esc(lv.event)} · ${esc(istFull(lv.when_utc))} IST${lv.court ? ` · ${esc(lv.court)}` : ""}${watchTag({ entity: "tennis", event: lv.event, label: lv.label })}.${oddsHTML(oddsFor("tennis", [p.name, lv.opponent], lv.when_utc))}${st === "on" ? ` <span class="live"><i></i>Live</span>` : st === "due" || (st === "next" && lv.held) ? ` <span class="due">${esc(dueWhy(lv))}</span>` : ""}</p>${lv.other ? `<p class="note">Another listing (Tennis Explorer) has it at ${esc(lv.other)} IST, so worth a look nearer the time.</p>` : ""}`
+    const nextLine = lv ? `<p style="margin:6px 0 4px"><b>Next match:</b> ${esc([lv.round, `v ${lv.opponent || "TBC"}`].filter(Boolean).join(" "))} · ${esc(lv.event)} · ${lv.time_tbc ? `${esc(istDay(lv.when_utc))}, time TBC` : `${esc(istFull(lv.when_utc))} IST`}${lv.court ? ` · ${esc(lv.court)}` : ""}${watchTag({ entity: "tennis", event: lv.event, label: lv.label })}.${oddsHTML(oddsFor("tennis", [p.name, lv.opponent], lv.when_utc))}${st === "on" ? ` <span class="live"><i></i>Live</span>` : st === "due" || (st === "next" && lv.held) ? ` <span class="due">${esc(dueWhy(lv))}</span>` : ""}</p>${lv.other ? `<p class="note">Another listing (Tennis Explorer) has it at ${esc(lv.other)} IST, so worth a look nearer the time.</p>` : ""}`
       : p.next_match && !(done && (Math.abs(Date.parse(done.when_utc) - Date.parse(p.next_match.when_utc || 0)) < 12 * 36e5 || (done.opponent && p.next_match.text.includes(lastName(done.opponent))))) ? `<p style="margin:6px 0 4px"><b>Next match:</b> ${esc(p.next_match.text)}</p>` : "";
     // With a live match, the live match says where the player plays next; the edition's line may be out of date.
     // A next event from the news (from 14 Oct 2026) names the outlet that reported it, and is no longer shown once the
     // event has begun with no match for him (it was a report, not a draw; never a wrong line).
     const begun = p.next_event?.starts && !p.next_match && p.next_event.starts < new Date(Date.now() + 5.5 * 36e5).toISOString().slice(0, 10);
-    const ev = p.next_event && !lv && !begun ? `<p style="margin:6px 0 4px"><b>${p.next_match ? "Event" : "Next event"}:</b> ${esc(p.next_event.text)}${p.next_match || /TBD/i.test(p.next_event.text) ? "" : " Match TBD."}${p.next_event.source ? ` <span style="color:var(--muted);font-size:14px">(reported by ${esc(p.next_event.source)})</span>` : ""}</p>` : "";
+    const ev = p.next_event && !lv && !begun ? `<p style="margin:6px 0 4px"><b>${p.next_match && !p.next_match.source ? "Event" : "Next event"}:</b> ${esc(p.next_event.text)}${(p.next_match && !p.next_match.source) || /TBD/i.test(p.next_event.text) ? "" : " Match TBD."}${p.next_event.source ? ` <span style="color:var(--muted);font-size:14px">(reported by ${esc(p.next_event.source)})</span>` : ""}</p>` : "";
     return `<div class="panel"><div class="nm">${esc(p.name)}</div>${todayLine}${nextLine}${ev}${p.note && !lv?.other ? `<p class="note">${esc(p.note)}</p>` : ""}</div>`;
-  }).join("")}</div>${LT.length ? aboutFig("Next matches from ESPN; a time is when the match is listed, and the order of play can shift with the matches before it.") + staleNote("tennis_players") : ""}`;
+  }).join("")}</div>${LT.length ? aboutFig(`Next matches from ESPN${LT.some(t => t.source && t.source !== "ESPN") ? `; ${[...new Set(LT.filter(t => t.source && t.source !== "ESPN").map(t => t.source))].join(", ")} for a match no tour feed lists (an exhibition)` : ""}; a time is when the match is listed, and the order of play can shift with the matches before it.`) + staleNote("tennis_players") : ""}`;
   return h;
 }
 

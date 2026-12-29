@@ -1472,3 +1472,27 @@ missing. Both checked against the editions' snapshots of 3-9 Nov.
   by about 14:55; a rehearsal still makes two writer requests.
 - No entry in ledger/lessons.json: that list is of stories the paper missed, read by every daily run; this was the
   podcast's pipeline, not the paper.
+
+## Tennis: a followed player's match from the news, exhibitions included (29 Dec 2026)
+- Parth (28 Dec): "Why is the Alcaraz match not showing up for today?" Alcaraz and Djokovic were playing the Six Kings
+  Slam exhibition in Riyadh (27 to 30 Dec). Tennis matches came only from ESPN's tour scoreboard, which has no
+  exhibitions (Tennis Explorer either), and the pool's tennis leads caught only reports of plans ("will play", "entry
+  list"), not of matches. So from 26 to 29 Dec Deuce kept Alcaraz's Davis Cup line and Djokovic's "his season is over"
+  word for word, both next items stayed the Australian Open, and neither match was in the Fixture List, on the TV or in
+  the Sport app. The only mentions were a brief in The Sidelines (28 Dec) and in Deuce (29 Dec). Parth: "Fix Alcaraz miss".
+- The fix, from the 30 Dec edition:
+  - lib/pool.js: a headline naming a followed player with match words (beats, lost to, faces, meets, semi-final,
+    final, exhibition...) is a tennis lead, `kind: "match"`; plans reports stay `kind: "plans"`. Checked on the real
+    headlines of 27-29 Dec: the Six Kings reports are leads, the Alcaraz space lab and Federer interview are not.
+  - The run answers each match lead with the player's `last_match` {text, event, round, opponent, won, score, date,
+    source, url} or `next_match` {text, event, round, opponent, date, source, url}, or a skip (docs/DESK.md, EDITORIAL.md
+    Deuce). A time only when two outlets agree (`time_sources`), else "time TBC"; a match to come has a row in
+    tennis.events. A lead about a match the feeds already list against the same opponent is answered by the feed.
+  - The validator refuses a player's note that is yesterday's word for word when a match report about him exists.
+  - lib/trial.js `tennis_players`: where ESPN and Tennis Explorer have no next or newer last match, the paper's
+    `next_match` and `last_match` from the news are used (with their outlet; no agreed time = `tbd`, shown "time TBC"),
+    so the Fixture List, the TV, the Sport app and Page One show them like any other match. ESPN's own match always wins.
+- Checked on a copy of the 29 Dec paper with the two matches filled in: Deuce "Next match: Final v Lorenzo Musetti ·
+  Six Kings Slam · Wed 30 Dec, time TBC"; the Fixture List's Wednesday column "TBC · Djokovic v Lorenzo Musetti"; the
+  Sport app's Alcaraz result (4-6 3-6 Musetti) and Djokovic's final "TBC, Tomorrow"; the TV's first sport line, tbc.
+- Lesson 2026-12-28-six-kings-alcaraz owes both lines until 31 Dec.

@@ -132,6 +132,21 @@
         "until": "2026-10-03",
         "printed_on": "2026-10-02"
       }
+    },
+    {
+      "id": "2026-12-28-six-kings-alcaraz",
+      "reported": "2026-12-28",
+      "missed": "Alcaraz and Djokovic played the Six Kings Slam exhibition in Riyadh from 27 Dec: Musetti beat Alcaraz and Djokovic beat Zverev in the semi-finals on 28 Dec, and Djokovic plays Musetti in Wednesday's final. Deuce kept Alcaraz's Davis Cup line and Djokovic's \"his season is over\" from 26 to 29 Dec, both players' next item stayed the Australian Open, and neither match was in The Fixture List, on the TV or in the Sport app.",
+      "url": "https://www.tennismajors.com/atp/zverev-loses-to-djokovic-again-the-serbian-beats-the-world-no-1-and-meets-musetti-in-the-six-kings-slam-final-868563.html",
+      "sources": [
+        "https://www.tennismajors.com/atp/zverev-beats-ruud-and-sets-up-six-kings-slam-semi-final-with-djokovic-868544.html"
+      ],
+      "why": "Tennis matches came only from ESPN's tour scoreboard, which has no exhibitions, and the pool's tennis leads caught only reports of a player's plans, not of his matches; the players' notes were carried day to day with nothing to make them change.",
+      "fix": "lib/pool.js tennis leads include match reports (kind match); the validator makes each one answered as last_match or next_match (outlet, link; a time only with two outlets) or skipped, and refuses a note copied from yesterday when a match report exists; lib/trial.js tennis_players takes the paper's match where ESPN has none, so The Fixture List, the TV and the Sport app show it. DESK.md and EDITORIAL.md, Deuce.",
+      "owed": {
+        "what": "Deuce: Alcaraz's 28 Dec Six Kings Slam semi-final loss to Musetti as his last_match and note, and Djokovic's final v Musetti (Wednesday 30 Dec) as his next_match, or its result if played, with the note no longer saying his season is over",
+        "until": "2026-12-31"
+      }
     }
   ]
 }
