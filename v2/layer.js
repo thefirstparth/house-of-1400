@@ -1330,8 +1330,9 @@ document.addEventListener("error", e => {
 // the air as a figure beside a small square of its colour. No gradients, no pills.
 function skyChart(o, { w = 640, compact = false } = {}) {
   const W = o.weeks.map((x, i) => ({ l: ["Last week", "This week", "Next week"][i], s: i ? `from ${dmShort(x.from)}` : "measured", hi: x.hi, lo: x.lo, aq: x.aqi, now: i === 1 }));
-  const M = o.months.map(x => ({ l: MONL[+x.month.slice(5) - 1], s: "", hi: x.hi, lo: x.lo, uhi: x.usual_hi, ulo: x.usual_lo, aq: x.usual_aqi, au: 1 }));
-  const P = [...W, ...M], all = P.flatMap(p => [p.hi, p.lo, p.uhi, p.ulo]).filter(x => x != null);
+  // the weeks only: the months are said in words beside it (skyMonths; Parth, 29 Dec 2026: "I'm not able to understand
+  // anything from the 30-year average")
+  const M = [], P = W, all = P.flatMap(p => [p.hi, p.lo]).filter(x => x != null);
   if (!all.length) return "";
   const nW = W.length, t0 = Math.floor(Math.min(...all) - 2), t1 = Math.ceil(Math.max(...all) + 2);
   // the legend sits right of "MONTH TO MONTH" when there is room, else on a line of its own

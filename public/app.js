@@ -1212,45 +1212,76 @@ function sunTimes(lat, lon, ymd) {
 const hmins = m => `${Math.floor(m / 60)}h ${m % 60}m`;
 const aqWord = a => (a <= 50 ? [1, "good"] : a <= 100 ? [2, "moderate"] : a <= 150 ? [3, "poor for sensitive lungs"] : a <= 200 ? [4, "unhealthy"] : [4, "very unhealthy"]);
 const trendArrow = (a, b, t = 0.6) => (a == null || b == null ? "" : b - a > t ? `<span class="ar up" title="up">▲</span>` : a - b > t ? `<span class="ar dn" title="down">▼</span>` : `<span class="ar eq">▬</span>`);
+// The rain in words, counted from today (29 Dec 2026: "a shower from tomorrow" was printed on a day with a 57% chance
+// today), and when it turns dry again
+const wdLong = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", timeZone: "UTC" });
+const onDay = d => { const x = sayDay(d); return /^(today|tomorrow)$/.test(x) ? x : `on ${x}`; };
+const fromDay = d => { const n = aheadDays(d); return n === 1 ? "tomorrow" : n < 7 ? wdLong(d) : `${wdShort(d)} ${dmShort(d)}`; };
 function rainWords(o) {
-  const E2 = (o.days || []).slice(1), wet = E2.filter(e => e.rain_prob >= 60), sh = E2.filter(e => e.rain_prob >= 30);
-  if (wet.length >= 3) return `rain likely most days, ${spanDays(wet[0].date, wet.at(-1).date)}`;
-  if (wet.length) return `rain likely ${wet.slice(0, 3).map(e => sayDay(e.date)).join(" and ")}`;
-  if (sh.length) return `dry, with a chance of a shower ${sh.length === 1 ? "on " + sayDay(sh[0].date) : "from " + sayDay(sh[0].date)}`;
-  return "dry for the next two weeks";
+  const D = (o.days || []).slice(0, 14), spells = [];
+  // the wet days in runs: "today and tomorrow", "Wed 6 to Fri 8 Jan"; a run is rain likely if any day in it is 60%+
+  D.forEach((e, i) => { if (e.rain_prob >= 30) { const last = spells.at(-1); if (last && last.to === i - 1) { last.to = i; last.days.push(e); } else spells.push({ from: i, to: i, days: [e] }); } });
+  if (!spells.length) return "Dry for the next two weeks";
+  if (spells.length > 2) return `Showers possible on and off, ${spanDays(spells[0].days[0].date, spells.at(-1).days.at(-1).date)}${D[0].rain_prob >= 30 ? ` (${D[0].rain_prob}% today)` : ""}`;
+  const say = sp => { const a = sp.days[0].date, b = sp.days.at(-1).date; return sp.days.length === 1 ? onDay(a) : sp.days.length === 2 ? `${sayDay(a)} and ${sayDay(b)}`.replace(/^(\w{3} \d+ \w{3}) and (\w{3}) (\d+) (\w{3})$/, "$1 and $2 $3 $4") : aheadDays(a) <= 1 ? `${sayDay(a)} to ${fromDay(b)}` : spanDays(a, b); };
+  const kind = sp => (sp.days.some(e => e.rain_prob >= 60) ? "rain likely" : "a chance of a shower");
+  const pct = D[0].rain_prob >= 30 ? ` (${D[0].rain_prob}% today)` : "", [A, B] = spells;
+  const dryFrom = D[A.to + 1] && (B ? B.from - A.to > 2 : D.length - A.to > 3) ? `, dry from ${fromDay(D[A.to + 1].date)}` : "";
+  const out = `${kind(A)} ${say(A)}${pct}${dryFrom}${B ? `${dryFrom ? "," : ""} then ${kind(B) === kind(A) ? "another chance" : kind(B)} ${say(B)}` : ""}`;
+  return out[0].toUpperCase() + out.slice(1);
+}
+// A month as it stands: the days already gone as they were once half the month is past (29 Dec 2026: on the 29th
+// December was still shown as a forecast), else the seasonal forecast
+const daysIn = ym => new Date(Date.UTC(+ym.slice(0, 4), +ym.slice(5, 7), 0)).getUTCDate();
+function monthNow(m) {
+  const F = m.so_far;
+  if (F?.days >= 15) return { ...m, hi: F.hi, lo: F.lo, rain: F.rain, measured: true, days: F.days, usual_rain_now: m.usual_rain != null ? m.usual_rain * F.days / daysIn(m.month) : null };
+  return { ...m, measured: false, usual_rain_now: m.usual_rain };
 }
 // How this month leans against its 1991-2020 normal. Rain is only judged in a month that usually has some (15 mm+).
-function monthLean(m) {
-  const oR = m.usual_rain >= 15 ? m.rain / m.usual_rain : 1, oT = m.usual_hi != null ? m.hi - m.usual_hi : 0;
+function monthLean(m0) {
+  const m = monthNow(m0), oR = m.usual_rain >= 15 ? m.rain / Math.max(1, m.usual_rain_now) : 1, oT = m.usual_hi != null ? Math.round(m.hi) - Math.round(m.usual_hi) : 0;
   return [oR < 0.6 ? "much drier" : oR < 0.9 ? "a little drier" : oR > 1.4 ? "much wetter" : oR > 1.1 ? "a little wetter" : "", oT <= -1 ? "cooler" : oT >= 1 ? "warmer" : ""].filter(Boolean);
 }
 // The headline leads with this month; next month joins only for a real turn (nights 3 degrees+ cooler, or the air going bad).
 function skyHeadline(o) {
   const w = o.weeks, m = o.months; if (!w?.[1] || m.length < 2) return "";
-  const Tm = MONL[+m[0].month.slice(5) - 1], Nm = MONL[+m[1].month.slice(5) - 1], lean = monthLean(m[0]);
-  const head = lean.length ? `${Tm} looks ${lean.join(" and ")} than usual` : `A usual ${Tm}, days near ${Math.round(m[0].hi)}° and nights near ${Math.round(m[0].lo)}°`;
+  const m0 = monthNow(m[0]), Tm = MONL[+m[0].month.slice(5) - 1], Nm = MONL[+m[1].month.slice(5) - 1], lean = monthLean(m[0]);
+  const head = lean.length ? `${Tm} ${m0.measured ? "has been" : "looks"} ${lean.join(" and ")} than usual` : `A usual ${Tm}${m0.measured ? " so far" : ""}, days near ${Math.round(m0.hi)}° and nights near ${Math.round(m0.lo)}°`;
   const drop = Math.round(w[1].lo - m[1].lo), ua = m[1].usual_aqi, now = w[1].aqi ?? w[0].aqi;
   const turn = drop >= 3 ? `nights near ${Math.round(m[1].lo)}° by ${Nm}` : ua != null && aqWord(ua)[0] >= 4 && (now == null || aqWord(now)[0] < 4) ? `the air usually turns unhealthy in ${Nm}` : "";
   return turn ? `${head}; ${turn}` : head;
 }
 function skyDek(o, today, short = false) {
-  const w = o.weeks, m = o.months, out = [];
-  out.push(`${(r => r[0].toUpperCase() + r.slice(1))(rainWords(o))}${short || today?.rain_prob == null ? "" : `; ${today.rain_prob}% chance of rain today`}.`.replace(/^Rain likely most days, /, "Rain is likely most days, "));
+  const w = o.weeks, out = [`${rainWords(o)}.`];
   const dT = w[1].hi - w[0].hi;
   out.push(`Days ${Math.abs(dT) < 0.7 ? "hold at" : dT > 0 ? "warm to" : "cool to"} about ${Math.round(w[1].hi)}° this week, feeling like ${Math.round(w[1].feels)}° in the afternoon; nights ${Math.round(w[1].lo)}°.`);
   if (!short && w[1].aqi != null) out.push(`The air is ${aqWord(w[1].aqi)[1]} this week (AQI about ${w[1].aqi}${w[0].aqi != null ? `, ${w[1].aqi > w[0].aqi + 10 ? "up" : w[1].aqi < w[0].aqi - 10 ? "down" : "about level"} from ${w[0].aqi} last week` : ""}).`);
-  if (m[0] && m[1]) {
-    // this month's lean is the headline, so the dek does not repeat it
-    const Nm = MONL[+m[1].month.slice(5) - 1], nT = m[1].usual_hi != null ? m[1].hi - m[1].usual_hi : 0;
-    out.push(`${m[1].usual_hi != null ? `${Nm} usually brings days of ${Math.round(m[1].usual_hi)}° and nights of ${Math.round(m[1].usual_lo)}°${Math.abs(nT) >= 1 ? `; this year leans ${nT > 0 ? "warmer" : "cooler"}` : ""}.` : ""}`);
-  }
-  return out.filter(Boolean).join(" ");
+  return out.join(" ");
+}
+// Month to month in words (29 Dec 2026, Parth: "I'm not able to understand anything from the 30-year average"): each
+// month's days and nights, against a usual year at the city's station, and the difference said outright
+function vsUsual(m) {
+  const dh = Math.round(m.hi) - Math.round(m.usual_hi), dl = Math.round(m.lo) - Math.round(m.usual_lo), d = x => `${Math.abs(x)}° ${x > 0 ? "warmer" : "cooler"}`;
+  if (!dh && !dl) return "about as usual";
+  if (dh === dl) return `${d(dh)} than usual`;
+  return `days ${dh ? d(dh) : "as usual"}, nights ${dl ? d(dl) : "as usual"} than usual`;
+}
+function skyMonths(o) {
+  const rows = (o.months || []).filter(m => m.hi != null && m.usual_hi != null).map(monthNow);
+  if (!rows.length) return "";
+  const li = m => {
+    const name = MONL[+m.month.slice(5) - 1], wet = m.measured ? (m.rain ? `${m.rain} mm of rain so far` : "no rain so far") : m.usual_rain >= 15 ? `about ${m.rain} mm of rain` : "";
+    const usualRain = m.usual_rain >= 5 && wet ? ` (usually ${Math.round(m.usual_rain)} mm in ${name})` : "";
+    return `<li><span class="mn"><b>${esc(name)}</b><small>${m.measured ? `so far, ${m.days} days` : "forecast"}</small></span><span class="mt"><b class="w">${Math.round(m.hi)}°</b> / <b class="c">${Math.round(m.lo)}°</b><small>usual ${Math.round(m.usual_hi)}° / ${Math.round(m.usual_lo)}°</small></span><span class="mx">${esc((s => s[0].toUpperCase() + s.slice(1))(vsUsual(m)))}${wet ? `<small>${esc(wet + usualRain)}</small>` : ""}</span></li>`;
+  };
+  return `<div class="sky-months"><h4 class="subhd">Month to month <span>days / nights, against a usual year</span></h4><ul>${rows.map(li).join("")}</ul></div>`;
 }
 function skyChart(o, { w = 640, compact = false } = {}) {
   const wk = o.weeks, m = o.months;
   const W = wk.map((x, i) => ({ l: ["Last week", "This week", "Next week"][i], s: i ? `from ${dmShort(x.from)}` : "measured", hi: x.hi, lo: x.lo, aq: x.aqi, now: i === 1 }));
-  const M = m.map(x => ({ l: MONL[+x.month.slice(5) - 1], s: "", hi: x.hi, lo: x.lo, uhi: x.usual_hi, ulo: x.usual_lo, aq: x.usual_aqi, au: 1 }));
-  const P = [...W, ...M], all = P.flatMap(p => [p.hi, p.lo, p.uhi, p.ulo]).filter(x => x != null);
+  // the weeks only: the months are said in words beside it (skyMonths; 29 Dec 2026)
+  const M = [], P = W, all = P.flatMap(p => [p.hi, p.lo]).filter(x => x != null);
   if (!all.length) return "";
   const t0 = Math.floor(Math.min(...all) - 2), t1 = Math.ceil(Math.max(...all) + 2), nW = W.length;
   const h = compact ? 226 : 276, top = 46, bot = compact ? 70 : 76, ax = 30, gap = 26, colw = (w - ax - gap) / P.length, y = t => top + (1 - (t - t0) / (t1 - t0)) * (h - top - bot);
@@ -1283,10 +1314,9 @@ function skyFigures(o, { sunset = false } = {}) {
 <tr><td>Rainy days</td>${wk.map((x, i) => td(x.rainy == null ? null : `${x.rainy} of 7${i ? " likely" : ""}`)).join("")}</tr>
 ${sunset ? `<tr><td>Sunset</td>${sd.map(d => td(sunTimes(o.lat, o.lon, d).set)).join("")}</tr>` : ""}</tbody></table>`;
   const months = m.length ? `<table class="tr"><thead><tr><th></th>${m.map(x => `<th>${MONL[+x.month.slice(5) - 1]}</th>`).join("")}</tr></thead><tbody>
-<tr><td>Rain</td>${m.map(x => td(`${x.rain} mm${x.usual_rain != null ? `<small>usual ${x.usual_rain}</small>` : ""}`)).join("")}</tr>
 <tr><td>Daylight</td>${md.map((d, i) => td(hmins(sunTimes(o.lat, o.lon, d).mins), i ? trendArrow(sunTimes(o.lat, o.lon, md[i - 1]).mins, sunTimes(o.lat, o.lon, d).mins, 1) : "")).join("")}</tr>
 ${sunset ? `<tr><td>Sunset</td>${md.map(d => td(sunTimes(o.lat, o.lon, d).set)).join("")}</tr>` : ""}</tbody></table>` : "";
-  return `<div class="sky-figs"><div><h4 class="subhd">Week to week <span>feels like, humidity, rain</span></h4>${weeks}</div>${months ? `<div><h4 class="subhd">Month to month <span>rain likely against usual, daylight mid-month</span></h4>${months}</div>` : ""}</div>`;
+  return `<div class="sky-figs"><div><h4 class="subhd">Week to week <span>feels like, humidity, rain</span></h4>${weeks}</div>${months ? `<div><h4 class="subhd">Month to month <span>daylight mid-month</span></h4>${months}</div>` : ""}</div>`;
 }
 function skyOutlook() {
   const O = LIVE.outlook?.value?.cities, Wx = LIVE.weather?.value?.cities || [];
@@ -1296,13 +1326,13 @@ function skyOutlook() {
   const phone = innerWidth < 720, cw = Math.min(640, innerWidth - 32);
   const nc = nowcastHTML(), al = alertsHTML();
   let h = (nc && !al ? `<div class="wxalerts">${nc}</div>` : al.replace('<div class="wxalerts">', `<div class="wxalerts">${nc}`)) + `<div class="sky-top"><div><p class="kick">${esc(B.name)}</p>${head ? `<h3 class="sky-h">${esc(head)}</h3>` : ""}<p class="sky-dek">${esc(skyDek(B, today(B.name)))}</p></div>
-<figure class="sky-fig">${skyChart(B, { w: phone ? cw : 640 })}<figcaption>Each bar runs from the night's low to the day's high. For the months, the bar is this year's forecast and the dashed outline is the same month's 30-year average at the city's weather station. Air is the US AQI: the week's average, and for the months what that month is usually like.</figcaption></figure></div>
+<div class="sky-right"><figure class="sky-fig">${skyChart(B, { w: phone ? cw : 640 })}<figcaption>Each bar runs from the night's low to the day's high. Air is the US AQI, the week's average.</figcaption></figure>${skyMonths(B)}</div></div>
 <details class="more sky-more"><summary>Week to week and month to month, in figures</summary>${skyFigures(B, { sunset: true })}</details>`;
   h += rainHTML() + airOutlookHTML(); // Bengaluru's rain gauges, under Bengaluru; IMD's air outlook
   if (F.length) h += `<h3 class="subhd famhead">${esc(F.map(x => x.name).join(" and "))} <span>where the family is</span></h3><div class="sky-fam">${F.map(c => { const t = today(c.name), k = cur(c.name);
     return `<div><h4>${esc(c.name)}${k ? `<small>${Math.round(k.temp)}° now${t?.feels_max != null ? ` · feels ${Math.round(t.feels_max)}° by day` : ""}</small>` : ""}</h4>${skyHeadline(c) ? `<p class="l">${esc(skyHeadline(c))}</p>` : ""}<p class="s">${esc(skyDek(c, t, true))}</p>
-<details class="more"><summary>Chart and figures</summary><figure class="sky-fig">${skyChart(c, { w: phone ? cw : 560, compact: true })}</figure>${skyFigures(c)}</details></div>`; }).join("")}</div>`;
-  return h + aboutFig(`Forecasts from Open-Meteo; the months from ECMWF's seasonal forecast (51 runs), corrected by how far it was off last month. A usual month: each city's weather station, 1991 to 2020 (${O.map(c => c.station).filter(Boolean).map(esc).join("; ")}); usual air from Copernicus, 2022 to 2025. Rainy days: 2.5 mm or more, or a 60% chance.`) + staleNote("outlook");
+<details class="more"><summary>Chart and figures</summary><figure class="sky-fig">${skyChart(c, { w: phone ? cw : 560, compact: true })}</figure>${skyMonths(c)}${skyFigures(c)}</details></div>`; }).join("")}</div>`;
+  return h + aboutFig(`Forecasts from Open-Meteo; this month's days so far as they were; the months ahead from ECMWF's seasonal forecast (51 runs), corrected by how far it was off over the last 30 days against the same days as they were: a lean, not a promise. A usual month: each city's weather station, 1991 to 2020 (${O.map(c => c.station).filter(Boolean).map(esc).join("; ")}); usual air from Copernicus, 2022 to 2025. Rainy days: 2.5 mm or more, or a 60% chance.`) + staleNote("outlook");
 }
 // Weather alerts (Parth, 3 Oct: "Let's add weather alerts"): NDMA and IMD warnings from Sachet within 60 km of
 // Bengaluru, Ranchi or Prayagraj, only while they run (lib/trial.js keepAlerts). Nothing shows on a quiet day.

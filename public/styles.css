@@ -1187,6 +1187,18 @@ details.more>summary::after{content:"↓"}
 details.more[open]>summary::after{content:"↑"}
 .sky-figs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 36px}
 .sky-figs .subhd{margin-top:8px}
+/* Month to month in words (29 Dec 2026): name, days / nights against a usual year, the difference said outright */
+.sky-months{margin-top:14px}
+.sky-months .subhd{margin:0 0 4px}
+.sky-months ul{list-style:none;margin:0;padding:0}
+.sky-months li{display:grid;grid-template-columns:minmax(96px,1fr) minmax(120px,1.1fr) minmax(0,2fr);gap:4px 16px;align-items:baseline;padding:9px 0;border-top:1px solid var(--rule2)}
+.sky-months li:first-child{border-top:0}
+.sky-months small{display:block;font:12.5px/1.35 var(--sans);color:var(--muted);margin-top:1px}
+.sky-months .mn b{font:700 15px/1.25 var(--sans)}
+.sky-months .mt{font:700 17px/1.2 var(--sans);font-variant-numeric:lining-nums tabular-nums}
+.sky-months .mt .w{color:var(--warm)}.sky-months .mt .c{color:var(--cool)}
+.sky-months .mx{font:15px/1.35 var(--serif);color:var(--ink)}
+@media (max-width:520px){.sky-months li{grid-template-columns:minmax(88px,1fr) minmax(0,1.4fr)}.sky-months .mx{grid-column:1/-1}}
 table.tr{width:100%;border-collapse:collapse}
 table.tr th{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:right;padding:6px 8px;border-bottom:1.5px solid var(--ink);vertical-align:bottom}
 table.tr th small{display:block;font:500 11px var(--sans);letter-spacing:0;text-transform:none}
