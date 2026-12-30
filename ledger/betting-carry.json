@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-29",
-  "from": "2026-12-28",
+  "date": "2026-12-30",
+  "from": "2026-12-29",
   "carry": [
+    {
+      "id": "pm:us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+      "title": "US-Iran effective ceasefire continues through...?",
+      "since": "2026-12-28",
+      "reason": "#1 by 24h volume"
+    },
     {
       "id": "pm:will-the-us-invade-cuba-in-2026",
       "title": "Will the U.S. invade Cuba in 2026?",
       "since": "2026-12-26",
-      "reason": "#1 by 24h volume"
+      "reason": "#2 by 24h volume"
     },
     {
       "id": "pm:cuban-regime-falls-in-2026",
       "title": "Cuban regime falls by...?",
       "since": "2026-12-26",
-      "reason": "#2 by 24h volume"
-    },
-    {
-      "id": "pm:next-french-presidential-election",
-      "title": "French Presidential Election Winner",
-      "since": "2026-10-09",
-      "reason": "#5 by 24h volume"
+      "reason": "#3 by 24h volume"
     },
     {
       "id": "pm:which-company-has-best-ai-model-end-of-2026",
       "title": "Which company has best AI model end of 2026?",
       "since": "2026-12-16",
-      "reason": "#7 by 24h volume; OpenAI moved 5.2 pts since printed"
+      "reason": "#4 by 24h volume; OpenAI moved 7.7 pts since printed"
     },
     {
-      "id": "pm:us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-      "title": "US-Iran effective ceasefire continues through...?",
-      "since": "2026-12-28",
-      "reason": "#8 by 24h volume"
+      "id": "pm:miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+      "title": "Miguel Díaz-Canel out as leader of Cuba by...?",
+      "since": "2026-12-29",
+      "reason": "#5 by 24h volume"
     },
     {
-      "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-      "title": "Israel x Iran ceasefire continues through...?",
-      "since": "2026-12-23",
-      "reason": "#10 by 24h volume"
+      "id": "pm:next-french-presidential-election",
+      "title": "French Presidential Election Winner",
+      "since": "2026-10-09",
+      "reason": "#6 by 24h volume"
     }
   ],
   "dropped": [
     {
-      "id": "pm:putin-out-before-2027",
-      "title": "Putin out as President of Russia by...?",
-      "why": "cooled: #21 by volume, moved 0.1 pts"
+      "id": "pm:epl-hul-lee-2026-12-29",
+      "title": "Hull City AFC vs. Leeds United FC",
+      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
     },
     {
-      "id": "pm:will-sheikh-hasina-return-to-bangladesh-by-december-17",
-      "title": "Will Sheikh Hasina return to Bangladesh by...?",
-      "why": "cooled: #22 by volume, moved 3.2 pts"
+      "id": "pm:cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
+      "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
+      "why": "carry cap of 6"
     },
     {
-      "id": "pm:will-china-invade-taiwan-by-december-31-2027",
-      "title": "Will China invade Taiwan by December 31, 2027?",
-      "why": "cooled: outside the ranking by volume, moved 1.0 pts"
+      "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+      "title": "Israel x Iran ceasefire continues through...?",
+      "why": "carry cap of 6"
     },
     {
-      "id": "pm:houthis-capture-taiz-byptptpt-castle",
-      "title": "Houthis capture Taiz by...? (castle)",
+      "id": "pm:israel-military-action-against-lebanon-on-december-2026",
+      "title": "Israel military action against Lebanon on...?",
       "why": "carry cap of 6"
     }
   ]
