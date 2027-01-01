@@ -1,17 +1,23 @@
 {
-  "date": "2026-12-31",
-  "from": "2026-12-30",
+  "date": "2027-01-01",
+  "from": "2026-12-31",
   "carry": [
-    {
-      "id": "pm:us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-      "title": "US-Iran effective ceasefire continues through...?",
-      "since": "2026-12-28",
-      "reason": "#1 by 24h volume; Through January 8, 2027 moved 44.0 pts since printed"
-    },
     {
       "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20261126",
       "title": "Israel x Iran ceasefire continues through...?",
       "since": "2026-12-30",
+      "reason": "#1 by 24h volume; Through January 2, 2027 moved 7.0 pts since printed"
+    },
+    {
+      "id": "pm:putin-out-before-2027",
+      "title": "Putin out as President of Russia by...?",
+      "since": "2026-12-31",
+      "reason": "#2 by 24h volume"
+    },
+    {
+      "id": "pm:will-china-invade-taiwan-by-december-31-2027",
+      "title": "Will China invade Taiwan by December 31, 2027?",
+      "since": "2026-12-31",
       "reason": "#3 by 24h volume"
     },
     {
@@ -21,44 +27,38 @@
       "reason": "#4 by 24h volume"
     },
     {
+      "id": "pm:us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+      "title": "US-Iran effective ceasefire continues through...?",
+      "since": "2026-12-28",
+      "reason": "next in line; #5 by 24h volume"
+    },
+    {
       "id": "pm:cuban-regime-falls-in-2026",
       "title": "Cuban regime falls by...?",
       "since": "2026-12-26",
-      "reason": "#6 by 24h volume"
-    },
-    {
-      "id": "pm:cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
-      "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
-      "since": "2026-12-30",
-      "reason": "#12 by 24h volume"
-    },
-    {
-      "id": "pm:cricbbl-sth-psc-2027-01-02",
-      "title": "Big Bash League: Sydney Thunder vs Perth Scorchers",
-      "since": "2026-12-30",
-      "reason": "next in line; Sydney Thunder moved 7.5 pts since printed"
+      "reason": "#7 by 24h volume"
     }
   ],
   "dropped": [
+    {
+      "id": "pm:cricbbl-sth-psc-2027-01-02",
+      "title": "Big Bash League: Sydney Thunder vs Perth Scorchers",
+      "why": "cooled: outside the ranking by volume, moved 1.5 pts"
+    },
     {
       "id": "pm:will-the-us-invade-cuba-in-2026",
       "title": "Will the U.S. invade Cuba in 2026?",
       "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:which-company-has-best-ai-model-end-of-2026",
-      "title": "Which company has best AI model end of 2026?",
-      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
+      "id": "pm:iran-leadership-change-by",
+      "title": "Iran leadership change by...?",
+      "why": "carry cap of 6"
     },
     {
-      "id": "pm:miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
-      "title": "Miguel Díaz-Canel out as leader of Cuba by...?",
-      "why": "ended or decided, no next market in the same line"
-    },
-    {
-      "id": "pm:itf-bax1-matsud1-2026-12-30",
-      "title": "M25 Bali: Florent Bax vs Ryuki Matsuda",
-      "why": "ended or decided, no next market in the same line"
+      "id": "pm:cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
+      "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
+      "why": "carry cap of 6"
     }
   ]
 }

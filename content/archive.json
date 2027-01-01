@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "edition_no": 99,
+      "lead": "Oil jumps 7% as reports of new US strikes on Iran spread, and Trump says \"nothing imminent, but Iran is misbehaving\""
+    },
+    {
       "date": "2026-12-31",
       "edition_no": 98,
       "lead": "An avalanche buries a whole village in Gurez near the LoC, and Omar Abdullah says about 60 people may be dead"
