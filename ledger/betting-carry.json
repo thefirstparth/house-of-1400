@@ -1,18 +1,12 @@
 {
-  "date": "2027-01-01",
-  "from": "2026-12-31",
+  "date": "2027-01-02",
+  "from": "2027-01-01",
   "carry": [
     {
       "id": "pm:israel-x-iran-ceasefire-continues-throughptptpt-20261126",
       "title": "Israel x Iran ceasefire continues through...?",
       "since": "2026-12-30",
-      "reason": "#1 by 24h volume; Through January 2, 2027 moved 7.0 pts since printed"
-    },
-    {
-      "id": "pm:putin-out-before-2027",
-      "title": "Putin out as President of Russia by...?",
-      "since": "2026-12-31",
-      "reason": "#2 by 24h volume"
+      "reason": "#1 by 24h volume"
     },
     {
       "id": "pm:will-china-invade-taiwan-by-december-31-2027",
@@ -21,44 +15,49 @@
       "reason": "#3 by 24h volume"
     },
     {
-      "id": "pm:next-french-presidential-election",
-      "title": "French Presidential Election Winner",
-      "since": "2026-10-09",
+      "id": "pm:cuban-regime-falls-in-2026",
+      "title": "Cuban regime falls by...?",
+      "since": "2026-12-26",
       "reason": "#4 by 24h volume"
     },
     {
       "id": "pm:us-iran-effective-ceasefire-continues-throughptptpt-20261130",
       "title": "US-Iran effective ceasefire continues through...?",
       "since": "2026-12-28",
-      "reason": "next in line; #5 by 24h volume"
+      "reason": "next in line; #7 by 24h volume"
     },
     {
-      "id": "pm:cuban-regime-falls-in-2026",
-      "title": "Cuban regime falls by...?",
-      "since": "2026-12-26",
-      "reason": "#7 by 24h volume"
+      "id": "pm:next-french-presidential-election",
+      "title": "French Presidential Election Winner",
+      "since": "2026-10-09",
+      "reason": "#8 by 24h volume"
     }
   ],
   "dropped": [
     {
-      "id": "pm:cricbbl-sth-psc-2027-01-02",
-      "title": "Big Bash League: Sydney Thunder vs Perth Scorchers",
-      "why": "cooled: outside the ranking by volume, moved 1.5 pts"
+      "id": "pm:putin-out-before-2027",
+      "title": "Putin out as President of Russia by...?",
+      "why": "cooled: outside the ranking by volume, moved 0.2 pts"
     },
     {
-      "id": "pm:will-the-us-invade-cuba-in-2026",
-      "title": "Will the U.S. invade Cuba in 2026?",
+      "id": "pm:russia-military-action-against-eu-country-byptptpt",
+      "title": "Russia military action against EU country by...?",
+      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
+    },
+    {
+      "id": "pm:uefa-champions-league-league-phase-last-place",
+      "title": "UEFA Champions League: League Phase Last Place",
+      "why": "cooled: #21 by volume, moved 0.2 pts"
+    },
+    {
+      "id": "pm:bkkbl-mob-seo-2027-01-01",
+      "title": "Mobis Phoebus vs. Seoul Knights",
       "why": "ended or decided, no next market in the same line"
     },
     {
-      "id": "pm:iran-leadership-change-by",
-      "title": "Iran leadership change by...?",
-      "why": "carry cap of 6"
-    },
-    {
-      "id": "pm:cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
-      "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
-      "why": "carry cap of 6"
+      "id": "pm:cricbbl-mre-sys-2027-01-01",
+      "title": "Big Bash League: Melbourne Renegades vs Sydney Sixers",
+      "why": "cooled: outside the ranking by volume, moved 0.0 pts"
     }
   ]
 }

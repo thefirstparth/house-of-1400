@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T08:35:47.429Z",
-  "last_edition": "2027-01-01",
+  "last_updated": "2027-01-02T08:35:55.158Z",
+  "last_edition": "2027-01-02",
   "threads": [
     {
       "thread_id": "tata-sons-listing-2026",
@@ -77,7 +77,7 @@
     },
     {
       "thread_id": "ukraine-war-2026",
-      "title": "Russia and Ukraine begin a 48-hour New Year truce and swap 700 more prisoners to end the war's largest exchange",
+      "title": "Ukraine says Russia broke the New Year truce 5,276 times and killed six, as the 48-hour ceasefire ends",
       "entities": [],
       "facts": {
         "dead": "at least five, Obolon",
@@ -144,11 +144,12 @@
         "without heat": "at least 3,000 Kyiv buildings",
         "missiles": "FP-5, Neptune, Sapsan, FP-7",
         "swap": "700 prisoners, 350 each",
-        "total": "more than 3,400 this month"
+        "total": "more than 3,400 this month",
+        "violations": "5,276, Ukraine says"
       },
       "first_printed": "2026-10-07",
-      "last_printed": "2027-01-01",
-      "last_change": "2027-01-01",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -739,27 +740,6 @@
       "section": "back"
     },
     {
-      "thread_id": "zakir-naik-2026",
-      "title": "A Mumbai court declares preacher Zakir Naik a fugitive economic offender in a ₹193.06 crore money laundering case",
-      "entities": [],
-      "facts": {
-        "ban": "five more years under the UAPA",
-        "first banned": "2016",
-        "extensions": "third",
-        "status": "fugitive economic offender",
-        "next hearing": "19 January"
-      },
-      "first_printed": "2026-11-13",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
       "thread_id": "bilkis-bano-2026",
       "title": "The Supreme Court throws out a Bilkis Bano convict's review plea, citing an unexplained delay of 1,431 days",
       "entities": [],
@@ -834,27 +814,6 @@
         "down": 0
       },
       "section": "back"
-    },
-    {
-      "thread_id": "tata-steel-2026",
-      "title": "Tata Steel scraps its ₹28,000 crore plan to transfer its tubes businesses to APL Apollo, whose shares jump 5.5%",
-      "entities": [],
-      "facts": {
-        "stake": "26.38% for up to ₹15,511 crore",
-        "open offer": "up to 26% at ₹2,301.40",
-        "APL Apollo shares": "down 20%",
-        "deal": "scrapped",
-        "value": "₹28,000 crore"
-      },
-      "first_printed": "2026-11-23",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ledger"
     },
     {
       "thread_id": "ai-safety-2026",
@@ -1041,7 +1000,7 @@
     },
     {
       "thread_id": "f1-2026",
-      "title": "Lando Norris is made an MBE in the New Year Honours for services to motorsport and charity",
+      "title": "Verstappen says his new Red Bull deal \"could well be my last one in F1\"",
       "entities": [],
       "facts": {
         "2016": "Spanish Grand Prix",
@@ -1074,11 +1033,12 @@
         "when": "early 2026",
         "overtakes": "352",
         "status": "not solved",
-        "honour": "MBE"
+        "honour": "MBE",
+        "until": "2030"
       },
       "first_printed": "2026-11-26",
-      "last_printed": "2027-01-01",
-      "last_change": "2027-01-01",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -1316,14 +1276,16 @@
     },
     {
       "thread_id": "oil-2026",
-      "title": "Brent rises above $90 a barrel on attacks on tankers and oil facilities in the Middle East, after a 6% jump last week",
+      "title": "US crude jumps nearly 8% in weekend trading as the war on Iran resumes, after Brent's 7% rise on the year's last day",
       "entities": [],
       "facts": {
-        "Brent": "$90.50 a barrel"
+        "Brent": "$90.50 a barrel",
+        "WTI": "up nearly 8% in weekend trade",
+        "Brent 2026": "up about 48%"
       },
       "first_printed": "2026-11-30",
-      "last_printed": "2026-12-21",
-      "last_change": "2026-12-21",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -1468,234 +1430,6 @@
       "section": "desh"
     },
     {
-      "thread_id": "tmc-2026",
-      "title": "21 of the Trinamool's 28 MPs vote for the delimitation bill, against Mamata Banerjee's line, exposing a split in her party",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "desh"
-    },
-    {
-      "thread_id": "michael-caine-2026",
-      "title": "Sir Michael Caine, star of The Italian Job, Get Carter and Alfie and a two-time Oscar winner, dies at 93",
-      "entities": [],
-      "facts": {
-        "died": "aged 93, at home",
-        "Oscars": "1987 and 2000"
-      },
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-southern-california-floods-a-72-year",
-      "title": "Southern California floods: a 72-year-old man is missing at Lake Sherwood after more than 10in of rain fell on Thousand Oaks",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-estonia-closes-all-five-crossings-on",
-      "title": "Estonia closes all five crossings on its border with Russia after a spate of attacks it blames on Moscow",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-the-us-house-passes-a-sweeping",
-      "title": "The US House passes a sweeping energy permitting bill 249-176, sending it to Trump",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "line-orange-county-votes-3-2-to",
-      "title": "Orange County votes 3-2 to strip John Wayne's name from its airport over his 1971 Playboy remarks",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "videsh"
-    },
-    {
-      "thread_id": "meta-muse-2026",
-      "title": "Meta puts its $299 Muse Charm AI gadget on sale, and buyers can order one by asking the assistant",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ai"
-    },
-    {
-      "thread_id": "google-schools-2026",
-      "title": "Parents from eight US states sue Google to strip its Gemini AI out of the education products used in schools",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "ai"
-    },
-    {
-      "thread_id": "ios-27-2026",
-      "title": "Apple's iOS 27.3 beta lets developers build actions for Siri, and tests usage limits for Apple Intelligence",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
-      "thread_id": "line-a-leak-says-the-iphone-18",
-      "title": "A leak says the iPhone 18 and iPhone 18e will both have 9GB of RAM",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
-      "thread_id": "line-googles-december-android-update-brings-new",
-      "title": "Google's December Android update brings new theme colour settings to Android 17",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "tech"
-    },
-    {
-      "thread_id": "coventry-2026",
-      "title": "Brandon Thomas-Asante scores twice as Coventry beat Ipswich 2-0 and climb to 14th",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "pitch"
-    },
-    {
-      "thread_id": "mlb-2026",
-      "title": "Major League Baseball locks out its players after talks on a new labour deal fail, putting the 2027 season in doubt",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "sidelines"
-    },
-    {
-      "thread_id": "college-tennis-2026",
-      "title": "Nine players in the WTA top 100 now have US college ties, up from two in 2016, as British women follow the men's route",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "sidelines"
-    },
-    {
-      "thread_id": "bellingham-red-card-2026",
-      "title": "Real Madrid's appeal fails and Jude Bellingham is suspended for tonight's game at Real Sociedad, at 23:30 IST",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "madrid"
-    },
-    {
       "thread_id": "verstappen-2026",
       "title": "Verstappen says getting used to a spotter's radio calls will be the main challenge of his Daytona 24 Hours debut",
       "entities": [],
@@ -1712,66 +1446,6 @@
         "down": 0
       },
       "section": "paddock"
-    },
-    {
-      "thread_id": "bengaluru-science-2026",
-      "title": "K. VijayRaghavan becomes the first Indian scientist to be the Royal Society's foreign secretary",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "namma"
-    },
-    {
-      "thread_id": "ranchi-health-2026",
-      "title": "RIMS says at least 15% of 293 new HIV patients at its Ranchi centre were infected through sex between men",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
-    },
-    {
-      "thread_id": "jharkhand-health-2026",
-      "title": "Health minister Irfan Ansari orders a probe into claims a rat nibbled a teenager's body in a Jamshedpur hospital mortuary",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
-    },
-    {
-      "thread_id": "prayagraj-housing-2026",
-      "title": "Prayagraj's development authority plans three townships on about 1,300 hectares at Malaka, Jhunsi and Iradatganj",
-      "entities": [],
-      "facts": {},
-      "first_printed": "2026-12-02",
-      "last_printed": "2026-12-02",
-      "last_change": "2026-12-02",
-      "status": "active",
-      "votes": {
-        "up": 0,
-        "down": 0
-      },
-      "section": "back"
     },
     {
       "thread_id": "delimitation-cross-voting-2026",
@@ -4025,17 +3699,18 @@
     },
     {
       "thread_id": "nz-australia-tests-2026",
-      "title": "Steve Smith dismisses rumours he will retire after the Sydney Test: \"It's all news to me\"",
+      "title": "Travis Head says he has no ambition to be Australia's next full-time Test captain, worried about the workload",
       "entities": [],
       "facts": {
         "Cummins": "out of the Adelaide Test",
         "out": "Renshaw and Starc",
         "Australia": "228 all out",
-        "scores": "27 and 84"
+        "scores": "27 and 84",
+        "role": "vice-captain"
       },
       "first_printed": "2026-12-10",
-      "last_printed": "2026-12-30",
-      "last_change": "2026-12-30",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -4643,20 +4318,21 @@
     },
     {
       "thread_id": "india-odi-2026",
-      "title": "Subramaniam Badrinath says India will reach the 2027 World Cup semi-finals but lack the team to win it",
+      "title": "Rohit Sharma plays his 300th ODI against Zimbabwe at Eden Gardens on Sunday, the ground of his 264",
       "entities": [],
       "facts": {
-        "prediction": "semi-finals, no title"
+        "prediction": "semi-finals, no title",
+        "milestone": "300th ODI"
       },
       "first_printed": "2026-12-12",
-      "last_printed": "2026-12-31",
-      "last_change": "2026-12-31",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
         "down": 0
       },
-      "section": "sidelines"
+      "section": "crease"
     },
     {
       "thread_id": "mbappe-2026",
@@ -5486,16 +5162,17 @@
     },
     {
       "thread_id": "psl-2026",
-      "title": "ECB chief Richard Gould says he has \"no idea\" how the PSL is paying for its big signings",
+      "title": "Shoaib Akhtar tells the ECB's Richard Gould that England \"are getting your money from India\" after he questioned PSL funding",
       "entities": [],
       "facts": {
         "offer": "$50 million over three years",
         "Smith": "$2.9 million",
-        "PCB revenue": "about $60 million"
+        "PCB revenue": "about $60 million",
+        "speaker": "Shoaib Akhtar"
       },
       "first_printed": "2026-12-15",
-      "last_printed": "2026-12-27",
-      "last_change": "2026-12-27",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -6796,16 +6473,17 @@
     },
     {
       "thread_id": "space-science-2026",
-      "title": "Any life on Mars could be hiding a millimetre or two under a salt crust, active for fewer than 100 hours a Martian year",
+      "title": "Artemis III, orbital refuelling tests and India's push to its first human spaceflight top 2027's space missions",
       "entities": [],
       "facts": {
         "mass": "up to twice Earth's",
         "status": "hypothetical",
-        "depth": "one or two millimetres"
+        "depth": "one or two millimetres",
+        "Artemis III": "Earth-orbit docking test"
       },
       "first_printed": "2026-12-19",
-      "last_printed": "2026-12-31",
-      "last_change": "2026-12-31",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -6849,10 +6527,10 @@
     },
     {
       "thread_id": "man-united-2026",
-      "title": "Mainoo says Pochettino's methods have \"clicked\" after a 2-0 win over Sunderland gives United their first back-to-back wins of the season",
+      "title": "Pochettino thanks Pogba for defending United's players from Keane and Neville, but says they must accept criticism",
       "entities": [],
       "facts": {
-        "position": "bottom at Christmas",
+        "position": "15th",
         "first since": "1936",
         "Toney": "20 Saudi league goals",
         "record": "five defeats in six",
@@ -6861,8 +6539,8 @@
         "run": "two straight wins"
       },
       "first_printed": "2026-12-19",
-      "last_printed": "2027-01-01",
-      "last_change": "2027-01-01",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -6989,15 +6667,17 @@
     },
     {
       "thread_id": "us-politics-2028",
-      "title": "Vance is booed by protesters against the Iran war at Turning Point's AmericaFest, and dares one to come up on stage",
+      "title": "Trump releases declassified intelligence on alleged Iranian plots to justify the war, as Democrats promise to rein him in",
       "entities": [],
       "facts": {
         "event": "Turning Point USA's AmericaFest, Arizona",
-        "hecklers": "chanted against the Iran war"
+        "hecklers": "chanted against the Iran war",
+        "document": "four pages, two assessments",
+        "caveat": "mainly open-source reporting"
       },
       "first_printed": "2026-12-20",
-      "last_printed": "2026-12-20",
-      "last_change": "2026-12-20",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -7958,12 +7638,15 @@
     },
     {
       "thread_id": "bengaluru-transport-2026",
-      "title": "The Centre says no consultations were held with Karnataka, BMTC or BMRCL before announcing Bharat Taxi",
+      "title": "Karnataka caps cab surge pricing at 20% above base fare and sets new minimum fares for hatchbacks, sedans and SUVs",
       "entities": [],
-      "facts": {},
+      "facts": {
+        "cap": "20% above base fare",
+        "minimum": "₹100 to ₹130 for 4km"
+      },
       "first_printed": "2026-12-24",
-      "last_printed": "2026-12-24",
-      "last_change": "2026-12-24",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8031,7 +7714,7 @@
     },
     {
       "thread_id": "cuba-2026",
-      "title": "Havana sees in 2027 with anti-aircraft guns in its centre, as Trump says the Castros \"would be leaving\"",
+      "title": "Reporters tour Havana's bombed shipyard among crushed stoves and fridges, as Cuba says its drones there were only defensive",
       "entities": [],
       "facts": {
         "Trump": "the Castros would be leaving",
@@ -8046,11 +7729,13 @@
         "talks": "Rubio speaking to Cuban officials daily",
         "Díaz-Canel": "will not kneel",
         "Germany": "doubts the strike was lawful",
-        "Havana": "anti-aircraft guns in the centre"
+        "Havana": "anti-aircraft guns in the centre",
+        "destroyed": "four warehouses",
+        "drones": "up to 30 aerial and 50 naval, Cuba says"
       },
       "first_printed": "2026-12-25",
-      "last_printed": "2027-01-01",
-      "last_change": "2027-01-01",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8268,7 +7953,7 @@
     },
     {
       "thread_id": "jk-weather-2026",
-      "title": "An avalanche buries a whole village in Gurez near the LoC, and Omar Abdullah says about 60 people may be dead",
+      "title": "At least 72 are dead in Gurez after an avalanche that went undetected for days, and 10 people are still missing",
       "entities": [],
       "facts": {
         "Gurez": "three dead, girl missing",
@@ -8280,11 +7965,13 @@
         "killed": "four soldiers in Kupwara",
         "toll": "13 since Friday",
         "feared dead": "about 60, 63 missing",
-        "village": "Gund Gul Sheikh, Tulail, Gurez"
+        "village": "Gund Gul Sheikh, Tulail, Gurez",
+        "dead": "at least 72",
+        "missing": "10, eight in Gund Gul Sheikh"
       },
       "first_printed": "2026-12-26",
-      "last_printed": "2026-12-31",
-      "last_change": "2026-12-31",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -8983,7 +8670,7 @@
     },
     {
       "thread_id": "anthropic-privacy-2026",
-      "title": "Anthropic's CTO Rahul Patil apologises for two privacy incidents and promises an audit of its data collection",
+      "title": "Anthropic says Claude chat titles and some location data were sent to a fraud-detection vendor by mistake",
       "entities": [],
       "facts": {
         "module": "Umber Finch",
@@ -8991,11 +8678,13 @@
         "scope": "fewer than 10% of personal accounts",
         "data": "being deleted",
         "audit": "data collection and vendors",
-        "Amodei": "attempted hack blocked"
+        "Amodei": "attempted hack blocked",
+        "vendor": "Sift",
+        "period": "June 2024 to December 2026"
       },
       "first_printed": "2026-12-29",
-      "last_printed": "2027-01-01",
-      "last_change": "2027-01-01",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9240,15 +8929,16 @@
     },
     {
       "thread_id": "samsung-2026",
-      "title": "Samsung may raise Galaxy S27 prices by about 10%, with the Ultra at $1,400, a Korean report says",
+      "title": "Leaked memory options for Samsung's Galaxy Z Fold9, Flip9 and TriFold2 suggest few changes from this year's models",
       "entities": [],
       "facts": {
         "date": "17 February",
-        "Ultra": "$1,400"
+        "Ultra": "$1,400",
+        "models": "Fold9, Flip9, TriFold2"
       },
       "first_printed": "2026-12-30",
-      "last_printed": "2027-01-01",
-      "last_change": "2027-01-01",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9365,17 +9055,19 @@
     },
     {
       "thread_id": "us-iran-2026",
-      "title": "Oil jumps 7% as reports of new US strikes on Iran spread, and Trump says \"nothing imminent, but Iran is misbehaving\"",
+      "title": "The US and Israel launch a new wave of strikes on Iran, and Tehran fires back across the region",
       "entities": [],
       "facts": {
         "meeting": "Mar-a-Lago, Wednesday",
         "decision": "not yet made",
         "Brent": "up 7% to $90",
-        "Trump": "nothing imminent"
+        "Trump": "nothing imminent",
+        "strikes": "US and Israel, from Friday night",
+        "bomb": "a GBU-43 on an Iranian island"
       },
       "first_printed": "2026-12-31",
-      "last_printed": "2027-01-01",
-      "last_change": "2027-01-01",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
@@ -9674,6 +9366,191 @@
       "first_printed": "2027-01-01",
       "last_printed": "2027-01-01",
       "last_change": "2027-01-01",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "back"
+    },
+    {
+      "thread_id": "india-gulf-2026",
+      "title": "An Indian is killed in Dubai by debris from an intercepted missile, as Modi calls a security cabinet meeting and Gulf flights are cancelled",
+      "entities": [],
+      "facts": {
+        "killed": "one Indian in Dubai's Nad Al Sheba",
+        "Modi": "chairs a CCS meeting"
+      },
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "rozgar-mela-2026",
+      "title": "Modi hands out more than 71,000 government appointment letters and says India has grown over 7% for six straight years",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "sovereign-tech-2026",
+      "title": "Ashwini Vaishnaw says an Indian alternative to WhatsApp and Telegram could arrive in 2027",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "desh"
+    },
+    {
+      "thread_id": "line-britain-withdraws-embassy-staff-from-iran",
+      "title": "Britain withdraws embassy staff from Iran.",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "line-israeli-strikes-kill-at-least-18",
+      "title": "Israeli strikes kill at least 18 Palestinians in Gaza as the new year begins.",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "line-a-box-truck-explosion-in-new",
+      "title": "A box truck explosion in New York City injures eight people.",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "line-china-vows-retaliation-as-the-us",
+      "title": "China vows retaliation as the US ban on Chinese cars takes effect.",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "videsh"
+    },
+    {
+      "thread_id": "fabregas-2026",
+      "title": "Cesc Fàbregas, now 39, has taken Como into the Champions League and is one of Europe's most exciting young coaches",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "pitch"
+    },
+    {
+      "thread_id": "football-deaths-2026",
+      "title": "Mamelodi Sundowns striker Arthur Sales dies at 24 after a head injury in a training collision",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "sidelines"
+    },
+    {
+      "thread_id": "rune-2026",
+      "title": "Holger Rune, now ranked 322nd, beats world No. 7 Flavio Cobolli in Perth 14 months after rupturing his Achilles",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "deuce"
+    },
+    {
+      "thread_id": "karnataka-lokayukta-2026",
+      "title": "The Lokayukta serves a show-cause notice on a former GBA joint commissioner who accused it of pressing him over khatas",
+      "entities": [],
+      "facts": {},
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
+      "status": "active",
+      "votes": {
+        "up": 0,
+        "down": 0
+      },
+      "section": "namma"
+    },
+    {
+      "thread_id": "ranchi-civic-2026",
+      "title": "Ranchi will get 10 new parks, a dog hospital at Bada Gai and indoor stadiums at Sirmatoli and Purani Ranchi in 2027",
+      "entities": [],
+      "facts": {
+        "parks": "10"
+      },
+      "first_printed": "2027-01-02",
+      "last_printed": "2027-01-02",
+      "last_change": "2027-01-02",
       "status": "active",
       "votes": {
         "up": 0,
